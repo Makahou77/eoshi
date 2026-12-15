@@ -465,6 +465,22 @@ for (const m of matches) if (!events[m.eventId]) events[m.eventId] = { id: m.eve
       if (/^[A-Za-z0-9_]{3,25}$/.test(tw)) { p.twitch = tw.toLowerCase(); n++; }
       const yt = get("youtube");
       if (yt) p.youtube = yt;
+      // 入力デバイス（Apex の input=）とコントローラーの製品名（controller=）
+      const ib = (t.match(/\{\{\s*Infobox player[\s\S]*?\n\}\}/i) || [t])[0];
+      const iget = (k) => ((ib.match(new RegExp("\\|\\s*" + k + "\\s*=\\s*([^\\n|}]*)")) || [])[1] || "").trim();
+      const inp = iget("input").toLowerCase();
+      const INPUT = { controller: "パッド", pad: "パッド", gamepad: "パッド", mnk: "キーマウ", "mouse & keyboard": "キーマウ", kbm: "キーマウ", hybrid: "パッド＋キーマウ" };
+      if (INPUT[inp]) p.input = INPUT[inp];
+      const ctl = iget("controller");
+      if (ctl) p.controller = ctl;
+      // 所属遍歴：Infobox の history= に {{TH|期間|チーム}} が並んでいるタイトル（Apex・OW・スト6）だけ。ないタイトルは出さない
+      const hs = [...ib.matchAll(/\{\{\s*TH\s*\|([^|}]*)\|([^}]*)\}\}/g)].map((m) => {
+        const ym = (s) => /present/i.test(s) ? "現在" : ((s.match(/(\d{4})-(\d{2})/) || []).slice(1).join("/") || "?");
+        const [from, to = ""] = m[1].split(/\s+[—–]+\s+/);
+        const team = m[2].replace(/\[\[([^\]|]*\|)?([^\]]*)\]\]/g, "$2").replace(/'''?|<[^>]*>/g, "").split("|")[0].trim();
+        return { period: ym(from) + "〜" + (to ? ym(to) : ""), team };
+      }).filter((x) => x.team);
+      if (hs.length) { p.history = hs.reverse(); p.historyFull = true; }
     }
   }
   log(`twitch channels: ${n}`);

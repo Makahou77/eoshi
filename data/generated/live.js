@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T10:00:33.312Z",
+ "fetchedAt": "2026-12-15T10:33:00.272Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -1698,7 +1698,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "phonyhead",
-   "youtube": "channel/UCg4RRJVz0P1dson_mR4zV3w"
+   "youtube": "channel/UCg4RRJVz0P1dson_mR4zV3w",
+   "input": "パッド"
   },
   {
    "id": "apex-genburten",
@@ -1715,7 +1716,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "genburten",
-   "youtube": "channel/UCvbsmO-lljcY5IEBFcpv6lA"
+   "youtube": "channel/UCvbsmO-lljcY5IEBFcpv6lA",
+   "input": "パッド"
   },
   {
    "id": "apex-koyful",
@@ -1732,7 +1734,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "koyful",
-   "youtube": "@koyful"
+   "youtube": "@koyful",
+   "input": "パッド"
   },
   {
    "id": "apex-stuhni",
@@ -1749,7 +1752,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "stuhnii",
-   "youtube": "user/Marccisi302"
+   "youtube": "user/Marccisi302",
+   "input": "パッド"
   },
   {
    "id": "apex-liuq",
@@ -1778,14 +1782,15 @@ window.EOSHI.live = {
    "lpPage": "HeeSang",
    "history": [
     {
-     "period": "2024/04〜",
-     "team": "Crazy Raccoon"
+     "period": "?〜2019/11",
+     "team": "EM Academy"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "heesang_ow"
+   "twitch": "heesang_ow",
+   "historyFull": true
   },
   {
    "id": "overwatch-stalk3r",
@@ -1799,14 +1804,19 @@ window.EOSHI.live = {
    "lpPage": "Stalk3r",
    "history": [
     {
-     "period": "2026/03〜",
-     "team": "Crazy Raccoon"
+     "period": "2018/09〜2018/10",
+     "team": "WildCat"
+    },
+    {
+     "period": "?〜2018/09",
+     "team": "Team BM"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "ow_stalk3r"
+   "twitch": "ow_stalk3r",
+   "historyFull": true
   },
   {
    "id": "overwatch-junbin",
@@ -1820,14 +1830,19 @@ window.EOSHI.live = {
    "lpPage": "JunBin",
    "history": [
     {
-     "period": "2024/04〜",
-     "team": "Crazy Raccoon"
+     "period": "2021/01〜2021/02",
+     "team": "SLT Rookie"
+    },
+    {
+     "period": "2020/07〜2021/01",
+     "team": "VCP"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "junbin105"
+   "twitch": "junbin105",
+   "historyFull": true
   },
   {
    "id": "overwatch-max",
@@ -1841,14 +1856,19 @@ window.EOSHI.live = {
    "lpPage": "MAX",
    "history": [
     {
-     "period": "2024/04〜",
-     "team": "Crazy Raccoon"
+     "period": "2020/04〜2020/05",
+     "team": "Ares Gaming"
+    },
+    {
+     "period": "2019/12〜2020/04",
+     "team": "NTP"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "max_ow04"
+   "twitch": "max_ow04",
+   "historyFull": true
   },
   {
    "id": "overwatch-ch0r0ng",
@@ -1862,15 +1882,24 @@ window.EOSHI.live = {
    "lpPage": "CH0R0NG",
    "history": [
     {
-     "period": "2024/04〜",
-     "team": "Crazy Raccoon"
+     "period": "2019/07〜?",
+     "team": "Mono Frog"
+    },
+    {
+     "period": "2019/04〜2019/05",
+     "team": "WGS Armament"
+    },
+    {
+     "period": "?〜2019/04",
+     "team": "GZA"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "ch0r0ng_ow",
-   "youtube": "@CH0R0NG-f4j"
+   "youtube": "@CH0R0NG-f4j",
+   "historyFull": true
   },
   {
    "id": "overwatch-vigilante",
@@ -1884,14 +1913,15 @@ window.EOSHI.live = {
    "lpPage": "Vigilante",
    "history": [
     {
-     "period": "2026/02〜",
-     "team": "Crazy Raccoon"
+     "period": "?〜?",
+     "team": "Team IMPERIAL"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "vi9ilante"
+   "twitch": "vi9ilante",
+   "historyFull": true
   },
   {
    "id": "overwatch-rlg5656",
@@ -2032,7 +2062,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "reyzygg",
-   "youtube": "channel/UCKGgWsuwN93OOpuf07XvfcQ"
+   "youtube": "channel/UCKGgWsuwN93OOpuf07XvfcQ",
+   "input": "パッド"
   },
   {
    "id": "apex-taida",
@@ -2066,7 +2097,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "lullyru11",
-   "youtube": "@LullyRu11"
+   "youtube": "@LullyRu11",
+   "input": "パッド"
   },
   {
    "id": "apex-aochason",
@@ -2082,7 +2114,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "aochason"
+   "twitch": "aochason",
+   "input": "パッド"
   },
   {
    "id": "apex-wasaking",
@@ -2098,7 +2131,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "wasakingttv"
+   "twitch": "wasakingttv",
+   "input": "パッド"
   },
   {
    "id": "apex-amejiman",
@@ -2130,7 +2164,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "sumiyoshii_7"
+   "twitch": "sumiyoshii_7",
+   "input": "パッド"
   },
   {
    "id": "apex-izzxxv",
@@ -2146,7 +2181,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "izzxxv"
+   "twitch": "izzxxv",
+   "input": "パッド"
   },
   {
    "id": "apex-nefudoll",
@@ -2163,7 +2199,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "nefudoll",
-   "youtube": "@NefuDoll"
+   "youtube": "@NefuDoll",
+   "input": "パッド"
   },
   {
    "id": "apex-983kuma",
@@ -2180,7 +2217,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "983kuma",
-   "youtube": "@983kuma3"
+   "youtube": "@983kuma3",
+   "input": "パッド"
   },
   {
    "id": "apex-kuroton",
@@ -2197,7 +2235,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "kuroton",
-   "youtube": "channel/UCunhF0MSp5lHEEXw12bo6JQ"
+   "youtube": "channel/UCunhF0MSp5lHEEXw12bo6JQ",
+   "input": "パッド"
   },
   {
    "id": "apex-maron",
@@ -2214,7 +2253,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "maronnv",
-   "youtube": "@Riddle_Maron"
+   "youtube": "@Riddle_Maron",
+   "input": "パッド"
   },
   {
    "id": "apex-yulariman",
@@ -2231,7 +2271,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "yulariman33",
-   "youtube": "@yulariman33"
+   "youtube": "@yulariman33",
+   "input": "パッド"
   },
   {
    "id": "apex-xtsuvi",
@@ -2248,7 +2289,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "xtsuvi_",
-   "youtube": "@Xtsuvi-18"
+   "youtube": "@Xtsuvi-18",
+   "input": "パッド"
   },
   {
    "id": "apex-peace",
@@ -2281,7 +2323,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "chappy252525"
+   "twitch": "chappy252525",
+   "input": "パッド"
   },
   {
    "id": "apex-damadao",
@@ -2298,7 +2341,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "damadaooo",
-   "youtube": "@DAMADAO"
+   "youtube": "@DAMADAO",
+   "input": "パッド"
   },
   {
    "id": "apex-moyashii-9",
@@ -2315,7 +2359,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "moyashii9",
-   "youtube": "@myashii_9"
+   "youtube": "@myashii_9",
+   "input": "パッド"
   },
   {
    "id": "apex-astrofrogyy",
@@ -2347,7 +2392,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "aaa_tama"
+   "twitch": "aaa_tama",
+   "input": "パッド"
   },
   {
    "id": "apex-sho",
@@ -2364,7 +2410,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "sho_san__4",
-   "youtube": "@sho-shi_YouTube"
+   "youtube": "@sho-shi_YouTube",
+   "input": "パッド"
   },
   {
    "id": "apex-katsuking",
@@ -2380,7 +2427,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "katsuking_"
+   "twitch": "katsuking_",
+   "input": "パッド"
   },
   {
    "id": "apex-ienaga",
@@ -2413,7 +2461,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "ail3is__"
+   "twitch": "ail3is__",
+   "input": "パッド"
   },
   {
    "id": "apex-leah",
@@ -2429,7 +2478,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "rreaa_"
+   "twitch": "rreaa_",
+   "input": "パッド"
   },
   {
    "id": "apex-koron",
@@ -2445,7 +2495,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "korooonx"
+   "twitch": "korooonx",
+   "input": "パッド"
   },
   {
    "id": "apex-onnelu",
@@ -2462,7 +2513,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "onnelu3yu",
-   "youtube": "@onnelu1019"
+   "youtube": "@onnelu1019",
+   "input": "パッド"
   },
   {
    "id": "apex-co2",
@@ -2479,7 +2531,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "co2_toa",
-   "youtube": "@co2_toa"
+   "youtube": "@co2_toa",
+   "input": "パッド"
   },
   {
    "id": "apex-yukaf",
@@ -2513,7 +2566,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "immikeyyyz",
-   "youtube": "@ImMikeyyyz"
+   "youtube": "@ImMikeyyyz",
+   "input": "パッド"
   },
   {
    "id": "apex-satuki",
@@ -2530,7 +2584,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "satuking_",
-   "youtube": "channel/UCTZpXjY6MIwH-7e03Un9U_g"
+   "youtube": "channel/UCTZpXjY6MIwH-7e03Un9U_g",
+   "input": "パッド"
   },
   {
    "id": "apex-aqbajapan",
@@ -2547,7 +2602,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "aqba_japan_",
-   "youtube": "@@AQBA_JAPAN"
+   "youtube": "@@AQBA_JAPAN",
+   "input": "パッド"
   },
   {
    "id": "apex-juxo",
@@ -2563,7 +2619,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "like_this_juzo"
+   "twitch": "like_this_juzo",
+   "input": "パッド"
   },
   {
    "id": "apex-lykq",
@@ -2580,7 +2637,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "lykq8don",
-   "youtube": "channel/UCt81WIkhkWl9u8eJqpa6wzw"
+   "youtube": "channel/UCt81WIkhkWl9u8eJqpa6wzw",
+   "input": "パッド"
   },
   {
    "id": "apex-kanon",
@@ -2614,7 +2672,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "yukaperodator",
-   "youtube": "channel/UCM62B_7hp9RKawrKvCBEhOA"
+   "youtube": "channel/UCM62B_7hp9RKawrKvCBEhOA",
+   "input": "パッド"
   },
   {
    "id": "apex-saku",
@@ -2647,7 +2706,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "miaknightley"
+   "twitch": "miaknightley",
+   "input": "パッド"
   },
   {
    "id": "apex-kakigoori7",
@@ -2663,7 +2723,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "kakigoori7"
+   "twitch": "kakigoori7",
+   "input": "パッド"
   },
   {
    "id": "apex-gavomk",
@@ -2680,7 +2741,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "gavom_k",
-   "youtube": "@gavom6788"
+   "youtube": "@gavom6788",
+   "input": "パッド"
   },
   {
    "id": "apex-788",
@@ -2714,7 +2776,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "konpotq",
-   "youtube": "@KonPotq77"
+   "youtube": "@KonPotq77",
+   "input": "パッド"
   },
   {
    "id": "apex-taniko",
@@ -2730,7 +2793,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "bdtaniko"
+   "twitch": "bdtaniko",
+   "input": "パッド"
   },
   {
    "id": "apex-tano",
@@ -2762,7 +2826,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "imnaok1",
-   "youtube": "imnaoki--3932"
+   "youtube": "imnaoki--3932",
+   "input": "パッド"
   },
   {
    "id": "apex-s0chan",
@@ -2796,7 +2861,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "rost33333",
-   "youtube": "@Rosty3"
+   "youtube": "@Rosty3",
+   "input": "パッド"
   },
   {
    "id": "apex-meltstera",
@@ -2829,7 +2895,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "accavvip"
+   "twitch": "accavvip",
+   "input": "パッド"
   },
   {
    "id": "apex-egoist",
@@ -2846,7 +2913,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "egoist222_",
-   "youtube": "@egoist2227"
+   "youtube": "@egoist2227",
+   "input": "パッド"
   },
   {
    "id": "apex-euriece",
@@ -2880,7 +2948,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "4rufq",
-   "youtube": "channel/UCxPTJ95UyyhY22w5u7L6V8w"
+   "youtube": "channel/UCxPTJ95UyyhY22w5u7L6V8w",
+   "input": "パッド"
   },
   {
    "id": "apex-axis",
@@ -2897,7 +2966,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "axiss311",
-   "youtube": "@nnanakusa"
+   "youtube": "@nnanakusa",
+   "input": "パッド"
   },
   {
    "id": "apex-cinap",
@@ -2999,7 +3069,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "umichanloveti",
-   "youtube": "channel/UCIFgDcYAhrBYYkHrW8aYr_A"
+   "youtube": "channel/UCIFgDcYAhrBYYkHrW8aYr_A",
+   "input": "パッド"
   },
   {
    "id": "apex-pinotr",
@@ -3016,7 +3087,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "pinotr_",
-   "youtube": "channel/UCrFKwK6gtVnsqoYJFcV6d_g"
+   "youtube": "channel/UCrFKwK6gtVnsqoYJFcV6d_g",
+   "input": "パッド"
   },
   {
    "id": "apex-wayachang",
@@ -3049,7 +3121,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "lible_ace3"
+   "twitch": "lible_ace3",
+   "input": "キーマウ"
   },
   {
    "id": "apex-mo-mon",
@@ -3066,7 +3139,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "momon______",
-   "youtube": "channel/UC1ou6maC2LOYPvcbLlIxHMg"
+   "youtube": "channel/UC1ou6maC2LOYPvcbLlIxHMg",
+   "input": "パッド"
   },
   {
    "id": "apex-5cg",
@@ -3099,7 +3173,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "wqtagashi_"
+   "twitch": "wqtagashi_",
+   "input": "パッド"
   },
   {
    "id": "apex-right",
@@ -3115,7 +3190,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "rightfeariess"
+   "twitch": "rightfeariess",
+   "input": "パッド"
   },
   {
    "id": "apex-sizu",
@@ -3132,7 +3208,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "sizu3333",
-   "youtube": "@sizu333"
+   "youtube": "@sizu333",
+   "input": "パッド"
   },
   {
    "id": "apex-simubo",
@@ -3148,7 +3225,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "simuboo"
+   "twitch": "simuboo",
+   "input": "パッド"
   },
   {
    "id": "apex-n1ght",
@@ -3164,7 +3242,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "fa_inkya"
+   "twitch": "fa_inkya",
+   "input": "パッド"
   },
   {
    "id": "apex-inkya",
@@ -3181,7 +3260,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "fa_inkya",
-   "youtube": "@FA_inkya"
+   "youtube": "@FA_inkya",
+   "input": "キーマウ"
   },
   {
    "id": "apex-vicky",
@@ -3197,7 +3277,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "vlckq"
+   "twitch": "vlckq",
+   "input": "パッド"
   },
   {
    "id": "apex-re1qz",
@@ -3214,7 +3295,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "re1qz1",
-   "youtube": "channel/UCd_o_nrKNnQO-M5gTOIzW6w"
+   "youtube": "channel/UCd_o_nrKNnQO-M5gTOIzW6w",
+   "input": "パッド＋キーマウ"
   },
   {
    "id": "apex-kumaryu",
@@ -3230,7 +3312,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "kumaryu17"
+   "twitch": "kumaryu17",
+   "input": "パッド"
   },
   {
    "id": "apex-fia",
@@ -3246,7 +3329,8 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "fiachan"
+   "twitch": "fiachan",
+   "input": "パッド"
   },
   {
    "id": "apex-rye",
@@ -3280,7 +3364,8 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "datch7",
-   "youtube": "@datch_YT"
+   "youtube": "@datch_YT",
+   "input": "パッド"
   },
   {
    "id": "overwatch-nico",
@@ -3294,15 +3379,48 @@ window.EOSHI.live = {
    "lpPage": "Nico",
    "history": [
     {
-     "period": "2021/05〜",
+     "period": "2021/05〜現在",
      "team": "VARREL"
+    },
+    {
+     "period": "2021/04〜2021/05",
+     "team": "Garnet"
+    },
+    {
+     "period": "2020/08〜2021/04",
+     "team": "Connect Gaming"
+    },
+    {
+     "period": "2019/02〜2019/09",
+     "team": "Luminance"
+    },
+    {
+     "period": "2018/08〜?",
+     "team": "RimseRera"
+    },
+    {
+     "period": "2018/01〜2018/08",
+     "team": "Naturals Hokkaido"
+    },
+    {
+     "period": "2017/06〜2017/10",
+     "team": "CYCLOPS athlete gaming"
+    },
+    {
+     "period": "2016/11〜2017/05",
+     "team": "Naturals Hokkaido"
+    },
+    {
+     "period": "?〜2016/08",
+     "team": "TeamFV Stargazer"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "nico_ov",
-   "youtube": "channel/UCZuu-H5_wHNCbt6zIT2tMmQ"
+   "youtube": "channel/UCZuu-H5_wHNCbt6zIT2tMmQ",
+   "historyFull": true
   },
   {
    "id": "overwatch-qki",
@@ -3381,14 +3499,39 @@ window.EOSHI.live = {
    "lpPage": "Qloud",
    "history": [
     {
-     "period": "2022/04〜",
+     "period": "2022/04〜現在",
      "team": "VARREL"
+    },
+    {
+     "period": "2019/06〜2020/06",
+     "team": "Green Leaves"
+    },
+    {
+     "period": "2019/03〜2019/06",
+     "team": "Green Leaves"
+    },
+    {
+     "period": "2018/08〜2018/09",
+     "team": "Green Leaves"
+    },
+    {
+     "period": "2018/01〜2018/05",
+     "team": "Nora-Rengo"
+    },
+    {
+     "period": "2017/09〜2017/11",
+     "team": "SunSister"
+    },
+    {
+     "period": "?〜2017/08",
+     "team": "ONE LIGHT"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "qloud715"
+   "twitch": "qloud715",
+   "historyFull": true
   },
   {
    "id": "overwatch-sley",
@@ -3402,15 +3545,44 @@ window.EOSHI.live = {
    "lpPage": "Sley",
    "history": [
     {
-     "period": "2025/05〜",
+     "period": "現在〜",
      "team": "VARREL"
+    },
+    {
+     "period": "2023/03〜",
+     "team": "PANTHERA"
+    },
+    {
+     "period": "2022/10〜2022/11",
+     "team": "Team 815"
+    },
+    {
+     "period": "2022/06〜",
+     "team": "Talon Esports"
+    },
+    {
+     "period": "2022/04〜",
+     "team": "WGS Phoenix"
+    },
+    {
+     "period": "2021/08〜",
+     "team": "WGS Academy"
+    },
+    {
+     "period": "2021/04〜",
+     "team": "Ground Zero Gaming"
+    },
+    {
+     "period": "2020/07〜2021/03",
+     "team": "VCP"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "sley1206",
-   "youtube": "@김재환-y3y"
+   "youtube": "@김재환-y3y",
+   "historyFull": true
   },
   {
    "id": "overwatch-ky0n",
@@ -3446,13 +3618,14 @@ window.EOSHI.live = {
    "lpPage": "Viper",
    "history": [
     {
-     "period": "2026/05〜",
-     "team": "MURASH GAMING"
+     "period": "?〜2020/07",
+     "team": "BM Academy"
     }
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "historyFull": true
   },
   {
    "id": "overwatch-epic",
@@ -3608,14 +3781,15 @@ window.EOSHI.live = {
    "lpPage": "KNIFE",
    "history": [
     {
-     "period": "2026/02〜",
-     "team": "ZETA DIVISION"
+     "period": "2020/07〜2021/01",
+     "team": "VCP"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "ow_knife22"
+   "twitch": "ow_knife22",
+   "historyFull": true
   },
   {
    "id": "overwatch-proper",
@@ -3650,15 +3824,16 @@ window.EOSHI.live = {
    "lpPage": "Bernar",
    "history": [
     {
-     "period": "2024/06〜",
-     "team": "ZETA DIVISION"
+     "period": "2016/09〜2017/06",
+     "team": "BK Stars"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "bernarow",
-   "youtube": "@bernar.52"
+   "youtube": "@bernar.52",
+   "historyFull": true
   },
   {
    "id": "overwatch-mealgaru",
@@ -3715,15 +3890,16 @@ window.EOSHI.live = {
    "lpPage": "Viol2t",
    "history": [
     {
-     "period": "2026/02〜",
-     "team": "ZETA DIVISION"
+     "period": "?〜2017/02",
+     "team": "Luminous Solar"
     }
    ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "viol2t_ow",
-   "youtube": "@viol2t417"
+   "youtube": "@viol2t417",
+   "historyFull": true
   },
   {
    "id": "sf6-mago",
@@ -3735,12 +3911,26 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Mago",
-   "history": [],
+   "history": [
+    {
+     "period": "2024/04〜現在",
+     "team": "VARREL"
+    },
+    {
+     "period": "2020/03〜2024/04",
+     "team": "GyoGun"
+    },
+    {
+     "period": "2011/06〜2016/03",
+     "team": "Mad Catz"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "mago2dgod",
-   "youtube": "@magolong3"
+   "youtube": "@magolong3",
+   "historyFull": true
   },
   {
    "id": "sf6-tokido",
@@ -3752,12 +3942,42 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Tokido",
-   "history": [],
+   "history": [
+    {
+     "period": "現在〜",
+     "team": "VARREL"
+    },
+    {
+     "period": "2023/07〜2026/04",
+     "team": "REJECT"
+    },
+    {
+     "period": "2023/08〜2026/03",
+     "team": "Hit Box Arcade"
+    },
+    {
+     "period": "2019/03〜2026/03",
+     "team": "Rohto"
+    },
+    {
+     "period": "2017/01〜2019/01",
+     "team": "Echo Fox"
+    },
+    {
+     "period": "2011/06〜2016/03",
+     "team": "Mad Catz"
+    },
+    {
+     "period": "2010/12〜2011/06",
+     "team": "The Traveling Circus"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "tokidoki77",
-   "youtube": "@Tokido"
+   "youtube": "@Tokido",
+   "historyFull": true
   },
   {
    "id": "sf6-mizuha",
@@ -3769,11 +3989,21 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Mizuha",
-   "history": [],
+   "history": [
+    {
+     "period": "2024/04〜現在",
+     "team": "VARREL"
+    },
+    {
+     "period": "2020/03〜2024/04",
+     "team": "GyoGun"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "youtube": "@mizuha3015"
+   "youtube": "@mizuha3015",
+   "historyFull": true
   },
   {
    "id": "sf6-wabiichi",
@@ -3785,11 +4015,29 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Wabiichi",
-   "history": [],
+   "history": [
+    {
+     "period": "2026/07〜現在",
+     "team": "VARREL"
+    },
+    {
+     "period": "2025/10〜2026/07",
+     "team": "SBI e-Sports"
+    },
+    {
+     "period": "2025/04〜2025/08",
+     "team": "VRIGHTZ"
+    },
+    {
+     "period": "2024/03〜2025/03",
+     "team": "EVA:e"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "wabiichi_fgc"
+   "twitch": "wabiichi_fgc",
+   "historyFull": true
   },
   {
    "id": "sf6-gachikun",
@@ -3801,12 +4049,26 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "gachikun",
-   "history": [],
+   "history": [
+    {
+     "period": "2024/07〜現在",
+     "team": "PUNK WORKSHOP"
+    },
+    {
+     "period": "2021/05〜現在",
+     "team": "Good 8 Squad"
+    },
+    {
+     "period": "2018/11〜現在",
+     "team": "Red Bull eSports"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "gachikun0423",
-   "youtube": "@gachikun6540"
+   "youtube": "@gachikun6540",
+   "historyFull": true
   },
   {
    "id": "sf6-kawano",
@@ -3818,12 +4080,22 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Kawano",
-   "history": [],
+   "history": [
+    {
+     "period": "2021/05〜現在",
+     "team": "Good 8 Squad"
+    },
+    {
+     "period": "2020/10〜現在",
+     "team": "Hit Box Arcade"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "kawanochannn",
-   "youtube": "channel/UCzRzPAT-AjlPyec5yXG974g"
+   "youtube": "channel/UCzRzPAT-AjlPyec5yXG974g",
+   "historyFull": true
   },
   {
    "id": "sf6-pugera",
@@ -3835,10 +4107,20 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "pugera",
-   "history": [],
+   "history": [
+    {
+     "period": "2024/09〜現在",
+     "team": "PUNK WORKSHOP"
+    },
+    {
+     "period": "2021/05〜現在",
+     "team": "Good 8 Squad"
+    }
+   ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "historyFull": true
   },
   {
    "id": "sf6-sahara",
@@ -3850,12 +4132,18 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Sahara",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/01〜現在",
+     "team": "Good 8 Squad"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "saharatvt",
-   "youtube": "@さはら-p6p"
+   "youtube": "@さはら-p6p",
+   "historyFull": true
   },
   {
    "id": "sf6-dogura",
@@ -3867,12 +4155,26 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Dogura",
-   "history": [],
+   "history": [
+    {
+     "period": "2023/06〜現在",
+     "team": "Crazy Raccoon"
+    },
+    {
+     "period": "2016/11〜2023/04",
+     "team": "CYCLOPS athlete gaming"
+    },
+    {
+     "period": "2016/04〜2016/11",
+     "team": "Hail Mary"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "cyclops_dogura",
-   "youtube": "@ikoma_dogura"
+   "youtube": "@ikoma_dogura",
+   "historyFull": true
   },
   {
    "id": "sf6-bonchan",
@@ -3884,12 +4186,22 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Bonchan",
-   "history": [],
+   "history": [
+    {
+     "period": "2024/06〜現在",
+     "team": "Crazy Raccoon"
+    },
+    {
+     "period": "2015/09〜現在",
+     "team": "Red Bull eSports"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "bonchan0311",
-   "youtube": "channel/UCJn2kguDu7hLn8rQGCUMgXQ"
+   "youtube": "channel/UCJn2kguDu7hLn8rQGCUMgXQ",
+   "historyFull": true
   },
   {
    "id": "sf6-kazunoko",
@@ -3901,12 +4213,34 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Kazunoko",
-   "history": [],
+   "history": [
+    {
+     "period": "2026/04〜現在",
+     "team": "PUNK WORKSHOP"
+    },
+    {
+     "period": "2024/05〜現在",
+     "team": "Crazy Raccoon"
+    },
+    {
+     "period": "2019/03〜2024/05",
+     "team": "Burning Core Toyama"
+    },
+    {
+     "period": "2016/01〜2019/04",
+     "team": "Team Godsgarden"
+    },
+    {
+     "period": "2015/07〜2015/08",
+     "team": "Zeveron"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "kazunokon",
-   "youtube": "KazunokoChannel"
+   "youtube": "KazunokoChannel",
+   "historyFull": true
   },
   {
    "id": "sf6-shuto",
@@ -3918,11 +4252,29 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Shuto",
-   "history": [],
+   "history": [
+    {
+     "period": "2024/02〜現在",
+     "team": "Crazy Raccoon"
+    },
+    {
+     "period": "2024/02〜現在",
+     "team": "PUNK WORKSHOP"
+    },
+    {
+     "period": "2022/08〜2024/02",
+     "team": "Saishunkan Sol Kumamoto"
+    },
+    {
+     "period": "2019/04〜2022/08",
+     "team": "AXIZ"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "shuto_fgc"
+   "twitch": "shuto_fgc",
+   "historyFull": true
   },
   {
    "id": "sf6-cosa",
@@ -3934,12 +4286,22 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "cosa",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/04〜現在",
+     "team": "Saishunkan Sol Kumamoto"
+    },
+    {
+     "period": "2023/04〜2025/03",
+     "team": "IBUSHIGIN"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "mementomorimori64",
-   "youtube": "@mementomorimori64"
+   "youtube": "@mementomorimori64",
+   "historyFull": true
   },
   {
    "id": "sf6-machabo",
@@ -3951,11 +4313,25 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Machabo",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/04〜現在",
+     "team": "Saishunkan Sol Kumamoto"
+    },
+    {
+     "period": "2020/03〜2024/04",
+     "team": "GyoGun"
+    },
+    {
+     "period": "2019/02〜2020/01",
+     "team": "YOSHIMOTO Gaming"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "mcb0726"
+   "twitch": "mcb0726",
+   "historyFull": true
   },
   {
    "id": "sf6-kobayan",
@@ -3967,12 +4343,22 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Kobayan",
-   "history": [],
+   "history": [
+    {
+     "period": "2026/04〜現在",
+     "team": "Saishunkan Sol Kumamoto"
+    },
+    {
+     "period": "2020/04〜2026/04",
+     "team": "Answer.M.Gaming"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "kobayan0222",
-   "youtube": "@user-mz5so2iw7m"
+   "youtube": "@user-mz5so2iw7m",
+   "historyFull": true
   },
   {
    "id": "sf6-kincho",
@@ -3984,12 +4370,26 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Kincho",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/09〜現在",
+     "team": "SCARZ"
+    },
+    {
+     "period": "2025/03〜2025/08",
+     "team": "AREA310"
+    },
+    {
+     "period": "2023/04〜2025/01",
+     "team": "SETOUCHI SPARKS"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "kincho0211",
-   "youtube": "@kincho0211"
+   "youtube": "@kincho0211",
+   "historyFull": true
   },
   {
    "id": "sf6-takagi",
@@ -4001,11 +4401,21 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Takagi",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/06〜現在",
+     "team": "RIDDLE"
+    },
+    {
+     "period": "2023/07〜2025/06",
+     "team": "RIDDLE"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "takagitv"
+   "twitch": "takagitv",
+   "historyFull": true
   },
   {
    "id": "sf6-adelie",
@@ -4017,11 +4427,17 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Adelie",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/02〜現在",
+     "team": "RIDDLE"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "adelie54"
+   "twitch": "adelie54",
+   "historyFull": true
   },
   {
    "id": "sf6-jr",
@@ -4033,11 +4449,17 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Jr.",
-   "history": [],
+   "history": [
+    {
+     "period": "2024/06〜現在",
+     "team": "RIDDLE"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "juniorzangief"
+   "twitch": "juniorzangief",
+   "historyFull": true
   },
   {
    "id": "sf6-hikaru",
@@ -4049,11 +4471,29 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Hikaru",
-   "history": [],
+   "history": [
+    {
+     "period": "2026/04〜現在",
+     "team": "RIDDLE"
+    },
+    {
+     "period": "2025/04〜2026/04",
+     "team": "ZETA DIVISION"
+    },
+    {
+     "period": "2023/05〜2025/03",
+     "team": "EVA:e"
+    },
+    {
+     "period": "2021/08〜2023/05",
+     "team": "IBUSHIGIN"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "hikaru_shiftne"
+   "twitch": "hikaru_shiftne",
+   "historyFull": true
   },
   {
    "id": "sf6-momochi",
@@ -4065,12 +4505,34 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Momochi",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/04〜現在",
+     "team": "ZETA DIVISION"
+    },
+    {
+     "period": "2020/03〜2025/02",
+     "team": "Shinobism Gaming"
+    },
+    {
+     "period": "2019/02〜2025/04",
+     "team": "Victrix Pro"
+    },
+    {
+     "period": "2017/01〜2018/10",
+     "team": "Echo Fox"
+    },
+    {
+     "period": "2011/07〜2017/01",
+     "team": "Evil Geniuses"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "momochoco",
-   "youtube": "@momochi"
+   "youtube": "@momochi",
+   "historyFull": true
   },
   {
    "id": "sf6-higuchi",
@@ -4082,12 +4544,30 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Higuchi",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/04〜現在",
+     "team": "ZETA DIVISION"
+    },
+    {
+     "period": "2022/05〜2025/03",
+     "team": "Saishunkan Sol Kumamoto"
+    },
+    {
+     "period": "2020/03〜2022/05",
+     "team": "Shinobism Gaming"
+    },
+    {
+     "period": "2018/03〜2020/03",
+     "team": "Fudoh"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "higuchi2001",
-   "youtube": "@higuchi2001"
+   "youtube": "@higuchi2001",
+   "historyFull": true
   },
   {
    "id": "sf6-yamaguchi",
@@ -4099,10 +4579,24 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Yamaguchi",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/04〜現在",
+     "team": "ZETA DIVISION"
+    },
+    {
+     "period": "2020/03〜2025/02",
+     "team": "Shinobism Gaming"
+    },
+    {
+     "period": "2018/03〜2020/03",
+     "team": "Fudoh"
+    }
+   ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "historyFull": true
   },
   {
    "id": "sf6-menard",
@@ -4114,12 +4608,46 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "MenaRD",
-   "history": [],
+   "history": [
+    {
+     "period": "2026/03〜現在",
+     "team": "Bandits Gaming"
+    },
+    {
+     "period": "2025/03〜現在",
+     "team": "Weibo Gaming"
+    },
+    {
+     "period": "2024/07〜現在",
+     "team": "Red Bull eSports"
+    },
+    {
+     "period": "2024/06〜2025/01",
+     "team": "Team Falcons"
+    },
+    {
+     "period": "2019/09〜2024/06",
+     "team": "Bandits Gaming"
+    },
+    {
+     "period": "2017/05〜2019/05",
+     "team": "Rise Nation"
+    },
+    {
+     "period": "?〜2017/05",
+     "team": "Magitek eSports"
+    },
+    {
+     "period": "2016/11〜2017/01",
+     "team": "REFORCE eSports"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "menard_fgc",
-   "youtube": "@saulmenard"
+   "youtube": "@saulmenard",
+   "historyFull": true
   },
   {
    "id": "sf6-itabashi-zangief",
@@ -4131,11 +4659,25 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Itabashi Zangief",
-   "history": [],
+   "history": [
+    {
+     "period": "2022/12〜現在",
+     "team": "DetonatioN FocusMe"
+    },
+    {
+     "period": "2016/06〜2022/12",
+     "team": "DetonatioN Gaming"
+    },
+    {
+     "period": "2012/04〜2015/09",
+     "team": "Team Razer"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "itazan0429"
+   "twitch": "itazan0429",
+   "historyFull": true
   },
   {
    "id": "sf6-kei-b",
@@ -4147,11 +4689,25 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "KEI.B",
-   "history": [],
+   "history": [
+    {
+     "period": "2026/04〜現在",
+     "team": "DetonatioN FocusMe"
+    },
+    {
+     "period": "2023/05〜2026/04",
+     "team": "Nagoya OJA"
+    },
+    {
+     "period": "2019/04〜2021/07",
+     "team": "Panda"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "bnbbn_0215"
+   "twitch": "bnbbn_0215",
+   "historyFull": true
   },
   {
    "id": "sf6-nauman",
@@ -4163,11 +4719,25 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Nauman",
-   "history": [],
+   "history": [
+    {
+     "period": "2022/12〜現在",
+     "team": "DetonatioN FocusMe"
+    },
+    {
+     "period": "2019/06〜2022/12",
+     "team": "DetonatioN Gaming"
+    },
+    {
+     "period": "2018/01〜2019/05",
+     "team": "Team Godsgarden"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "naumanzoh"
+   "twitch": "naumanzoh",
+   "historyFull": true
   },
   {
    "id": "sf6-john-takeuchi",
@@ -4179,11 +4749,25 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "John Takeuchi",
-   "history": [],
+   "history": [
+    {
+     "period": "2022/12〜現在",
+     "team": "DetonatioN FocusMe"
+    },
+    {
+     "period": "2021/04〜2022/12",
+     "team": "DetonatioN Gaming"
+    },
+    {
+     "period": "2018/03〜2021/04",
+     "team": "Team Liquid"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "john_takeuchi"
+   "twitch": "john_takeuchi",
+   "historyFull": true
   },
   {
    "id": "sf6-seiya",
@@ -4195,10 +4779,16 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Seiya",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/06〜現在",
+     "team": "Nagoya OJA"
+    }
+   ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "historyFull": true
   },
   {
    "id": "sf6-raoyamu",
@@ -4225,11 +4815,25 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Otani",
-   "history": [],
+   "history": [
+    {
+     "period": "2019/03〜現在",
+     "team": "Burning Core Toyama"
+    },
+    {
+     "period": "2020/03〜2023/02",
+     "team": "Shinobism Gaming"
+    },
+    {
+     "period": "2018/03〜2020/03",
+     "team": "Fudoh"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "otani_bc"
+   "twitch": "otani_bc",
+   "historyFull": true
   },
   {
    "id": "sf6-mocchii",
@@ -4241,11 +4845,17 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Mocchii",
-   "history": [],
+   "history": [
+    {
+     "period": "2022/01〜現在",
+     "team": "JOZ"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "youtube": "channel/UC_75taxqky1744t4lgdVLGA"
+   "youtube": "channel/UC_75taxqky1744t4lgdVLGA",
+   "historyFull": true
   },
   {
    "id": "sf6-popolinlin",
@@ -4272,12 +4882,18 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Yanai",
-   "history": [],
+   "history": [
+    {
+     "period": "2022/07〜現在",
+     "team": "IBUSHIGIN"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "yanai_0213",
-   "youtube": "@yanai2763"
+   "youtube": "@yanai2763",
+   "historyFull": true
   },
   {
    "id": "sf6-johnny",
@@ -4289,10 +4905,24 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Johnny",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/04〜現在",
+     "team": "IBUSHIGIN"
+    },
+    {
+     "period": "2020/03〜2025/02",
+     "team": "Shinobism Gaming"
+    },
+    {
+     "period": "2018/03〜2020/03",
+     "team": "Fudoh"
+    }
+   ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "historyFull": true
   },
   {
    "id": "sf6-torimeshi",
@@ -4304,11 +4934,25 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Torimeshi",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/04〜現在",
+     "team": "IBUSHIGIN"
+    },
+    {
+     "period": "2024/06〜2025/04",
+     "team": "REJECT"
+    },
+    {
+     "period": "2019/06〜2024/06",
+     "team": "Creative Gaming"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "cg_torimeshi"
+   "twitch": "cg_torimeshi",
+   "historyFull": true
   },
   {
    "id": "sf6-2bassa",
@@ -4320,11 +4964,21 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "2BASSA",
-   "history": [],
+   "history": [
+    {
+     "period": "2026/01〜現在",
+     "team": "IBUSHIGIN"
+    },
+    {
+     "period": "2024/09〜2026/01",
+     "team": "SETOUCHI SPARKS"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "2bassa"
+   "twitch": "2bassa",
+   "historyFull": true
   },
   {
    "id": "sf6-ryukichi",
@@ -4336,11 +4990,17 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Ryukichi",
-   "history": [],
+   "history": [
+    {
+     "period": "2024/03〜現在",
+     "team": "FAV gaming"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "ryukichi_"
+   "twitch": "ryukichi_",
+   "historyFull": true
   },
   {
    "id": "sf6-sako",
@@ -4352,11 +5012,25 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "sako",
-   "history": [],
+   "history": [
+    {
+     "period": "2018/06〜現在",
+     "team": "FAV gaming"
+    },
+    {
+     "period": "2017/03〜2018/04",
+     "team": "SCARZ"
+    },
+    {
+     "period": "2011/04〜2025/06",
+     "team": "HORI"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "sakonoko_game"
+   "twitch": "sakonoko_game",
+   "historyFull": true
   },
   {
    "id": "sf6-fujimura",
@@ -4368,10 +5042,32 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Fujimura",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/03〜現在",
+     "team": "FAV gaming"
+    },
+    {
+     "period": "2020/03〜2025/02",
+     "team": "Shinobism Gaming"
+    },
+    {
+     "period": "2018/03〜2020/03",
+     "team": "Fudoh"
+    },
+    {
+     "period": "2017/03〜2017/10",
+     "team": "Team Grapht"
+    },
+    {
+     "period": "2016/08〜2018/03",
+     "team": "YOUDEAL"
+    }
+   ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "historyFull": true
   },
   {
    "id": "sf6-moke",
@@ -4383,12 +5079,34 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "moke",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/03〜現在",
+     "team": "FAV gaming"
+    },
+    {
+     "period": "2024/04〜2025/03",
+     "team": "VARREL"
+    },
+    {
+     "period": "2020/03〜2024/04",
+     "team": "GyoGun"
+    },
+    {
+     "period": "2019/03〜2019/11",
+     "team": "Rex Regum Qeon"
+    },
+    {
+     "period": "2017/09〜2019/03",
+     "team": "PONOS"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "lllmokelll",
-   "youtube": "@mokeasobi"
+   "youtube": "@mokeasobi",
+   "historyFull": true
   },
   {
    "id": "sf6-",
@@ -4415,11 +5133,37 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Daigo",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/05〜現在",
+     "team": "REJECT"
+    },
+    {
+     "period": "2022/08〜現在",
+     "team": "Hit Box Arcade"
+    },
+    {
+     "period": "2020/04〜現在",
+     "team": "Team Beast"
+    },
+    {
+     "period": "2016/05〜現在",
+     "team": "Red Bull eSports"
+    },
+    {
+     "period": "2017/03〜2020/03",
+     "team": "Team Beast"
+    },
+    {
+     "period": "2010/04〜2016/05",
+     "team": "Mad Catz"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "daigothebeastv"
+   "twitch": "daigothebeastv",
+   "historyFull": true
   },
   {
    "id": "sf6-fuudo",
@@ -4431,10 +5175,36 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Fuudo",
-   "history": [],
+   "history": [
+    {
+     "period": "2025/05〜現在",
+     "team": "REJECT"
+    },
+    {
+     "period": "2020/04〜2025/05",
+     "team": "Team Beast"
+    },
+    {
+     "period": "2019/10〜2025/05",
+     "team": "Team Razer"
+    },
+    {
+     "period": "2018/03〜2020/03",
+     "team": "Team Beast"
+    },
+    {
+     "period": "2016/11〜2017/11",
+     "team": "Team Grapht"
+    },
+    {
+     "period": "2012/04〜?",
+     "team": "Team Razer"
+    }
+   ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "historyFull": true
   },
   {
    "id": "sf6-yas",
@@ -4446,12 +5216,22 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "YAS",
-   "history": [],
+   "history": [
+    {
+     "period": "現在〜",
+     "team": "REJECT"
+    },
+    {
+     "period": "2025/08〜2026/05",
+     "team": "REJECT"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
    "twitch": "yas_jittyoku",
-   "youtube": "@yas-jittyoku"
+   "youtube": "@yas-jittyoku",
+   "historyFull": true
   },
   {
    "id": "sf6-hinao",
@@ -4463,11 +5243,21 @@ window.EOSHI.live = {
    "captain": false,
    "joinDate": null,
    "lpPage": "Hinao",
-   "history": [],
+   "history": [
+    {
+     "period": "現在〜",
+     "team": "REJECT"
+    },
+    {
+     "period": "2025/10〜",
+     "team": "REJECT"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": [],
-   "twitch": "hinatoo02"
+   "twitch": "hinatoo02",
+   "historyFull": true
   },
   {
    "id": "valorant-misaya",

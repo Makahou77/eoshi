@@ -241,7 +241,7 @@
   function playerCard(p) {
     var on = state.players.indexOf(p.id) >= 0;
     var team = TEAMS[p.teamId];
-    var sub = (team ? h(team.short) : h(p.teamName || "")) + (p.role ? " ・ " + h(p.role) : "") + " ・ " + h(nation(p));
+    var sub = (team ? h(team.short) : h(p.teamName || "")) + (p.input ? " ・ " + h(p.input) : "") + " ・ " + h(nation(p));
     return '<a class="card' + (on ? " is-oshi" : "") + '" style="--c:' + h(team ? team.color : "#888") + '" href="#/player/' + h(p.id) + '">' +
       '<span class="avatar sm" style="--c:' + h(team ? team.color : "#888") + '">' + h(p.handle.charAt(0)) + "</span>" +
       '<div><div class="t">' + h(p.handle) + (on ? ' <span class="star">推し</span>' : "") + '</div><div class="s">' + sub + "</div></div></a>";
@@ -576,6 +576,16 @@
     var src = x.sourceUrl ? '<a href="' + h(x.sourceUrl) + '" target="_blank" rel="noopener">' + h(x.sourceLabel || "出典") + "</a>" : h(x.sourceLabel || "—");
     return "<td>" + h(x.checkedAt || "—") + "</td><td>" + src + "</td>";
   }
+  // デバイス：Liquipedia の選手ページに書かれているもの（Apex の入力方式・コントローラー）だけ。推測では埋めない
+  function deviceBlock(p, titleId) {
+    var rows = [];
+    if (p.input) rows.push(["入力", '<b class="input-badge">' + h(p.input) + "</b>"]);
+    if (p.controller) rows.push(["コントローラー", h(p.controller)]);
+    var src = p.lpPage ? '<a href="' + h(lpUrl(titleId, p.lpPage)) + '" target="_blank" rel="noopener">Liquipedia</a>' : "Liquipedia";
+    if ((p.devices || []).length) return deviceTable(p, titleId);
+    if (!rows.length) return '<div class="empty">Liquipedia に記載がありません。</div>';
+    return '<dl class="facts">' + rows.map(function (r) { return "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>"; }).join("") + '</dl><p class="small">出典：' + src + "（選手ページ）</p>";
+  }
   function deviceTable(p, titleId) {
     var types = (CFG.deviceTypes || {})[titleId] || [];
     var hasAff = false;
@@ -631,27 +641,21 @@
       (team ? '<a class="back" href="#/team/' + h(team.id) + '">← ' + h(team.name) + "</a>" : '<a class="back" href="#/teams">← チーム一覧</a>') +
       '<section class="hero" style="--c:' + h(team ? team.color : "#888") + '">' +
         '<span class="avatar">' + h(p.handle.charAt(0)) + "</span>" +
-        '<div class="info"><h1>' + h(p.handle) + flagBadge(p) + "</h1>" + (p.name ? '<div class="sub">' + h(p.name) + "</div>" : "") +
-        '<div class="sub"><span class="tag ' + h(titleId) + '">' + h(ti ? ti.short : "") + "</span> " + (p.role ? h(p.role) + " ・ " : "") + teamLink + (p.captain ? " ・ キャプテン" : "") + "</div>" +
+        '<div class="info"><h1>' + h(p.handle) + flagBadge(p) + "</h1>" +
+        '<div class="sub"><span class="tag ' + h(titleId) + '">' + h(ti ? ti.short : "") + "</span> " + teamLink + (p.captain ? " ・ キャプテン" : "") + "</div>" +
         (p.sample ? '<div class="sub">※ モック用の架空選手です</div>' : "") + "</div>" +
         oshiBtn("players", id) + "</section>" +
 
       "<h2>基本情報</h2>" +
-      '<dl class="facts"><dt>所属</dt><dd>' + teamLink + "</dd><dt>本名</dt><dd>" + h(p.name || "不明") + "</dd><dt>ロール</dt><dd>" + h(p.role || "不明") + "</dd><dt>国籍</dt><dd>" + h(nation(p)) + "</dd><dt>加入日</dt><dd>" + h(p.joinDate || "不明") + "</dd><dt>タイトル</dt><dd>" + h(ti ? ti.name : "不明") + "</dd></dl>" +
+      '<dl class="facts"><dt>所属</dt><dd>' + teamLink + "</dd><dt>国籍</dt><dd>" + h(nation(p)) + "</dd><dt>タイトル</dt><dd>" + h(ti ? ti.name : "不明") + "</dd></dl>" +
 
-      "<h2>所属と遍歴</h2>" +
-      (hist.length ? '<ol class="timeline">' + hist.map(function (x) { return '<li><span class="when">' + h(x.period) + "</span>" + h(x.team) + "</li>"; }).join("") + "</ol>" : '<div class="empty">記録はまだありません。</div>') +
+      (p.historyFull && hist.length ? "<h2>所属遍歴</h2>" + '<ol class="timeline">' + hist.map(function (x) { return '<li><span class="when">' + h(x.period) + "</span>" + h(x.team) + "</li>"; }).join("") + "</ol>" : "") +
 
       "<h2>次の試合</h2>" + matchList(upcoming, { showDate: true }, "予定されている試合はありません。") +
 
       "<h2>大会成績（チーム）</h2>" + eventRecordTable(teamKey) +
 
-      "<h2>使用デバイス</h2>" + deviceTable(p, titleId) +
-      "<h2>設定</h2>" + settingTable(p, titleId) +
-      '<p class="small">確認できた項目だけを、確認日と出典つきで載せています。分からない項目は推測で埋めず「不明」としています。</p>' +
-
-      "<h2>変更履歴</h2>" +
-      ((p.changes || []).length ? '<ol class="timeline">' + p.changes.map(function (c) { return '<li><span class="when">' + h(c.date) + "</span>" + h(c.text) + "</li>"; }).join("") + "</ol>" : '<div class="empty">記録はまだありません。</div>') +
+      "<h2>デバイス</h2>" + deviceBlock(p, titleId) +
 
       sourceNote(titleId, p.lpPage, p.handle);
   }
