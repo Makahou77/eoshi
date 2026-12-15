@@ -50,6 +50,23 @@ jobs:
           cp -r index.html css js dist/
           cp -r data/config.js data/live-adapter.js data/overseas.js data/generated dist/data/
 
+      # 値は出さずに、トークンとアカウント ID が噛み合っているかだけ確かめる
+      - name: Cloudflare の認証を確認
+        env:
+          T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          echo "トークンの長さ: ${#T} / 前後の空白: $([ "$T" = "$(echo "$T" | xargs)" ] && echo なし || echo あり)"
+          echo "アカウント ID の長さ: ${#A} / 前後の空白: $([ "$A" = "$(echo "$A" | xargs)" ] && echo なし || echo あり)"
+          V=$(curl -s -H "Authorization: Bearer $T" https://api.cloudflare.com/client/v4/user/tokens/verify)
+          echo "ユーザートークンとしての確認: $(echo "$V" | jq -c '{success, status: .result.status, errors: [.errors[]?.message]}')"
+          V2=$(curl -s -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/tokens/verify")
+          echo "アカウントトークンとしての確認: $(echo "$V2" | jq -c '{success, status: .result.status, errors: [.errors[]?.message]}')"
+          L=$(curl -s -H "Authorization: Bearer $T" https://api.cloudflare.com/client/v4/accounts)
+          echo "見えるアカウント数: $(echo "$L" | jq '.result | length') / 入れた ID が含まれる: $(echo "$L" | jq --arg a "$A" '[.result[]?.id] | index($a) != null')"
+          P=$(curl -s -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/pages/projects")
+          echo "Pages 一覧の取得: $(echo "$P" | jq -c '{success, errors: [.errors[]? | {code, message}]}')"
+
       - name: Cloudflare Pages に公開
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
