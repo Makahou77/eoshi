@@ -49,7 +49,7 @@ window.EOSHI_CONFIG = {
   },
 
   // モック表示中は true（公開時に false）
-  sampleMode: true,
+  sampleMode: false, // true で「試作版」の表示を出す
 
   // 推し登録の保存先（ブラウザの localStorage のみ・ログインなし）
   storageKey: "eoshi:v1"

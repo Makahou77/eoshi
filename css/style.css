@@ -411,3 +411,11 @@ a.aff-shop:hover, a.aff-amz:hover { color: #fff; filter: none; text-decoration: 
 .xlink.youtube:hover { color: #ff4e45; }
 .xlink.twitch:hover { color: #a970ff; }
 .w-btn.live.yt { background: #ff0033; border-color: #ff0033; box-shadow: 0 0 10px #ff0033; }
+/* 静的ページ（プライバシーポリシー・運営者情報） */
+.doc { max-width: 820px; padding-top: 24px; padding-bottom: 40px; line-height: 1.9; }
+.doc h1 { font-size: 28px; margin: 8px 0 16px; }
+.doc p, .doc li { color: var(--ink, #eef0f7); font-size: 15px; }
+.doc ul { padding-left: 1.4em; }
+.doc a { color: var(--oshi); }
+.about-table th { width: 9em; }
+.site-footer .links a { margin-right: 1em; }
