@@ -359,3 +359,17 @@ table.rec td.unk { color: var(--dim); }
 .main-nav::-webkit-scrollbar { display: none; }
 .main-nav a { white-space: nowrap; flex: none; }
 @media (max-width: 640px) { .main-nav a { padding: 0 9px; font-size: 13px; } }
+/* 配信中の選手：ゲームごとに1列の横スクロール、小さめのカード */
+.streamers { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 210px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 6px; gap: 8px; margin-bottom: 10px; }
+.streamer { scroll-snap-align: start; padding: 6px 8px; gap: 2px 8px; }
+.streamer .thumb { margin: -6px -8px 4px; }
+.streamer .face { width: 28px; height: 28px; }
+.streamer .t { font-size: 13px; }
+.streamer .s { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.streamer .w-btn { padding: 2px 8px; font-size: 11px; }
+.streamer .ttl { font-size: 11px; }
+@media (max-width: 640px) { .streamers { grid-auto-columns: 70%; } }
+.st-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 8px; }
+.st-tab { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border: 1px solid rgba(255, 255, 255, .15); background: transparent; color: var(--muted); font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.st-tab.on { color: #fff; border-color: #e8202a; background: rgba(232, 32, 42, .15); }
+.st-tab .tag { font-size: 10px; }

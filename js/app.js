@@ -297,6 +297,14 @@
   // トップの一番上：配信中・今日の配信（なければ次に配信がある日）
   // ---------- 配信中の選手（/api/live：Cloudflare 側で Twitch を確認） ----------
   var LIVE = null; // null = まだ分からない / 使えない
+  var LIVE_TAB = "all";
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-livetab]");
+    if (!b) return;
+    LIVE_TAB = b.getAttribute("data-livetab");
+    var el = document.getElementById("liveStreamers");
+    if (el) el.innerHTML = streamersHtml();
+  });
   function streamersHtml() {
     if (!LIVE) return "";
     var ids = state.players;
@@ -317,14 +325,19 @@
         '<div class="ttl">' + h(r.x.title) + "</div>" +
         '<a class="w-btn live" href="' + h(tw) + '" target="_blank" rel="noopener">▶ Twitch</a></div>';
     };
-    // ゲームごとに分ける（選手の所属タイトルで。並びはタイトルの順）
-    var html = '<div class="onair-sub is-live">配信中の選手</div>';
+    // ゲームごとのタブ（すべて／VALO 2／Apex 6…）。表示は1列の横スクロールだけなので、人数が多くても縦に長くならない
+    var tabs = [{ id: "all", short: "すべて", n: rows.length }];
     SEASON.titles.forEach(function (ti) {
-      var rs = rows.filter(function (r) { return TEAMS[r.p.teamId].titleId === ti.id; });
-      if (!rs.length) return;
-      html += '<div class="st-group"><div class="st-head"><span class="tag ' + h(ti.id) + '">' + h(ti.short) + "</span> " + h(ti.name) + '<span class="muted">　' + rs.length + "人</span></div>" +
-        '<div class="streamers">' + rs.map(card).join("") + "</div></div>";
+      var n = rows.filter(function (r) { return TEAMS[r.p.teamId].titleId === ti.id; }).length;
+      if (n) tabs.push({ id: ti.id, short: ti.short, n: n });
     });
+    if (!tabs.some(function (x) { return x.id === LIVE_TAB; })) LIVE_TAB = "all";
+    var shown = LIVE_TAB === "all" ? rows : rows.filter(function (r) { return TEAMS[r.p.teamId].titleId === LIVE_TAB; });
+    var html = '<div class="onair-sub is-live">配信中の選手 <span class="muted">' + rows.length + "人</span></div>" +
+      (tabs.length > 2 ? '<div class="st-tabs">' + tabs.map(function (x) {
+        return '<button type="button" class="st-tab' + (x.id === LIVE_TAB ? " on" : "") + '" data-livetab="' + h(x.id) + '">' + (x.id === "all" ? "" : '<span class="tag ' + h(x.id) + '">' + h(x.short) + "</span> ") + (x.id === "all" ? "すべて " : "") + x.n + "</button>";
+      }).join("") + "</div>" : "") +
+      '<div class="streamers">' + shown.map(card).join("") + "</div>";
     return html;
   }
   function fetchLive() {
