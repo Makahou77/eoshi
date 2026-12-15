@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T14:52:40.492Z",
+ "fetchedAt": "2026-12-15T15:27:34.135Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -9491,11 +9491,34 @@ window.EOSHI.live = {
      "team": "Team Razer"
     }
    ],
-   "devices": [],
+   "devices": [
+    {
+     "checkedAt": "2026-08-19",
+     "sourceUrl": "https://better-buy.jp/itabashizangief-device/",
+     "sourceLabel": "Better Buy",
+     "type": "アケコン",
+     "product": "ネオ・ガフロコン（ガフロ製）"
+    },
+    {
+     "checkedAt": "2026-08-19",
+     "sourceUrl": "https://better-buy.jp/itabashizangief-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Logicool G PRO G-PPD-002"
+    },
+    {
+     "checkedAt": "2026-08-19",
+     "sourceUrl": "https://better-buy.jp/itabashizangief-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "ASTRO Gaming A50"
+    }
+   ],
    "settings": [],
    "changes": [],
    "twitch": "itazan0429",
-   "historyFull": true
+   "historyFull": true,
+   "gearManual": "2026-12-15"
   },
   {
    "id": "sf6-kei-b",
@@ -10053,11 +10076,27 @@ window.EOSHI.live = {
      "team": "Mad Catz"
     }
    ],
-   "devices": [],
+   "devices": [
+    {
+     "checkedAt": "2026-08-19",
+     "sourceUrl": "https://better-buy.jp/umehara-device/",
+     "sourceLabel": "Better Buy",
+     "type": "アケコン",
+     "product": "BEAST BOX（ウメハラ選手の公式モデル）"
+    },
+    {
+     "checkedAt": "2026-08-19",
+     "sourceUrl": "https://better-buy.jp/umehara-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud Earbuds"
+    }
+   ],
    "settings": [],
    "changes": [],
    "twitch": "daigothebeastv",
-   "historyFull": true
+   "historyFull": true,
+   "gearManual": "2026-12-15"
   },
   {
    "id": "sf6-fuudo",
@@ -11550,11 +11589,91 @@ window.EOSHI.live = {
      "team": "MURASH GAMING"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "VSPO! GEAR 小雀とと マウス"
+    },
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "VSPO! GEAR 小雀とと"
+    },
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "VSPO! GEAR 小雀ととEdition"
+    },
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2546K"
+    },
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "Logicool G PRO X G-PHS-004"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "400"
+    },
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "164"
+    },
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.41"
+    },
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "1"
+    },
+    {
+     "checkedAt": "2026-06-27",
+     "sourceUrl": "https://better-buy.jp/tenzouez-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "1"
+    }
+   ],
    "changes": [],
    "twitch": "mrtenzouez",
-   "youtube": "@mrtenzouez2501"
+   "youtube": "@mrtenzouez2501",
+   "gearManual": "2026-12-15"
   },
   {
    "id": "valorant-caedye",
