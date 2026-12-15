@@ -239,6 +239,7 @@ const bracketRaw = [];
 const pageWikitext = {};  // 大会ページ → wikitext（参加者・配信の読み取り用）
 // "watchEvents" は日本の大会ではないが日本チームが出る大会（VCT Pacific など）。日本チームの試合だけ使う（Bo・配信のため）
 const brRaw = [];
+const deepWatch = new Set(); // 検索で見つけた海外大会は、下位ページ（地域・ステージ）まで読む
 // "japanEventSearch": { "apex": { "prefix": "…/2026/", "match": "/APAC North$" } } … 前方一致で大会を探して japanEvents に足す
 for (const s of Object.values(LINEUP.seasons)) {
   for (const [titleId, qs] of Object.entries(s.japanEventSearch || {})) for (const q of [].concat(qs)) {
@@ -247,6 +248,7 @@ for (const s of Object.values(LINEUP.seasons)) {
     const bucket = q.watch ? "watchEvents" : "japanEvents";
     s[bucket] = s[bucket] || {};
     s[bucket][titleId] = [...new Set([...(s[bucket][titleId] || []), ...found])];
+    if (q.watch) for (const p of found) deepWatch.add(p);
     log(`   ${titleId} の日本向け大会: ${found.length}件`);
   }
 }
@@ -254,9 +256,14 @@ for (const s of Object.values(LINEUP.seasons)) {
   for (const [titleId, roots, jpOnly] of [...Object.entries(s.japanEvents || {}).map(([k, v]) => [k, v, false]), ...Object.entries(s.watchEvents || {}).map(([k, v]) => [k, v, true])]) {
     const wiki = TITLE[titleId].wiki;
     const br = !!TITLE[titleId].br;
+    // 日本の大会として別に読むページ（海外大会の下にある Japan 地域など）は、海外大会側では読まない
+    const jpRoots = Object.values(LINEUP.seasons).flatMap((x) => (x.japanEvents || {})[titleId] || []);
     for (const root of roots) {
-      // 日本以外の大会は本体ページだけ（地域予選などの下位ページは見ない）
-      const subs = jpOnly && !br ? [] : (await prefix(wiki, root + "/", 300, AGE.leagues)).filter((p) => !/\/(Statistics|Player Stats|Champion Stats)$/i.test(p));
+      // 日本以外の大会は、オープン予選のページは見ない（日本チームがいない試合ばかりで重い）
+      // 別の大会ページの下位ページ（例：Asia/Stage 1 の下の Japan）は、親のほうで読むので二重に読まない
+      if (roots.some((r) => r !== root && root.startsWith(r + "/"))) continue;
+      const shallow = jpOnly && !br && !deepWatch.has(root);
+      const subs = shallow ? [] : (await prefix(wiki, root + "/", 300, AGE.leagues)).filter((p) => !/\/(Statistics|Player Stats|Champion Stats|Hero Stats)$/i.test(p) && !(jpOnly && /Open Qualifier/i.test(p)) && !(jpOnly && jpRoots.some((r) => p === r || p.startsWith(r + "/"))));
       const pages = [root, ...subs];
       const wt = await wikitextMany(wiki, pages, AGE.events);
       const rootWt = wt[root]?.text || "";
@@ -319,7 +326,9 @@ function sideId(o, x) {
   if (!a.short && o.short) a.short = o.short;
   return id;
 }
-const bracketMatches = bracketRaw.filter((x) => !x.jpOnly || knownId(x.a, x) || knownId(x.b, x)).map((x) => ({
+// 同じトーナメント表が2つのページに載っていることがある（例：入れ替え戦＝次のステージのオープン予選）。最初の1つだけ使う
+const seenBr = new Set();
+const bracketMatches = bracketRaw.filter((x) => { const k = x.titleId + "|" + x.ts + "|" + [x.a.name, x.b.name].sort().join("|"); if (seenBr.has(k)) return false; seenBr.add(k); return true; }).filter((x) => !x.jpOnly || knownId(x.a, x) || knownId(x.b, x)).map((x) => ({
   ts: x.ts, titleId: x.titleId, eventId: x.wiki + ":" + x.evPage, evPage: x.evPage, wiki: x.wiki,
   a: sideId(x.a, x), b: sideId(x.b, x), bo: x.bo,
   score: x.finished && x.a.score != null && x.b.score != null ? [x.a.score, x.b.score] : null,

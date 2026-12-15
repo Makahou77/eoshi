@@ -22,6 +22,13 @@
       "wiki": "apexlegends",
       "color": "#f0642a",
       "br": true
+    },
+    {
+      "id": "overwatch",
+      "name": "Overwatch 2",
+      "short": "OW",
+      "wiki": "overwatch",
+      "color": "#f99e1a"
     }
   ],
   "teams": {
@@ -97,6 +104,18 @@
       "short": "CRT",
       "color": "#e5397a",
       "note": "Crazy Raccoon × 100 Thieves（北米リーグ）"
+    },
+    "ove-crazy-raccoon": {
+      "title": "overwatch",
+      "page": "Crazy_Raccoon",
+      "short": "CR",
+      "color": "#e5397a"
+    },
+    "ove-please-not-hero-ban": {
+      "title": "overwatch",
+      "page": "Please_Not_Hero_Ban",
+      "short": "PNHB",
+      "color": "#7c5cff"
     }
   },
   "seasons": {
@@ -154,6 +173,26 @@
             "ape-crazy-thieves"
           ],
           "noAuto": true
+        },
+        {
+          "id": "owcs-jp",
+          "title": "overwatch",
+          "name": "OWCS Asia（Japan）",
+          "sources": [
+            "Overwatch Champions Series/2026/Asia/Stage 3/Japan",
+            "Overwatch Champions Series/2026/Asia/Stage 2/Japan"
+          ],
+          "teams": []
+        },
+        {
+          "id": "owcs-kr",
+          "title": "overwatch",
+          "name": "OWCS Asia（Korea）",
+          "sources": [
+            "Overwatch Champions Series/2026/Asia/Stage 3/Korea",
+            "Overwatch Champions Series/2026/Asia/Stage 2/Korea"
+          ],
+          "teams": []
         }
       ],
       "japanEventSearch": {
@@ -165,6 +204,17 @@
           {
             "prefix": "Apex Legends Global Series/2026/",
             "match": "/Pro League/Americas$",
+            "watch": true
+          }
+        ],
+        "overwatch": [
+          {
+            "prefix": "Overwatch Champions Series/2026/Asia/",
+            "match": "/Japan$"
+          },
+          {
+            "prefix": "Overwatch Champions Series/2026/",
+            "match": "(Asia/Stage \\d|Champions Clash|Midseason Championship|World Finals)$",
             "watch": true
           }
         ]
@@ -227,7 +277,18 @@
         "lol": {
           "prefix": "LJL/2027/",
           "match": "^LJL/2027/Split \\d+$"
-        }
+        },
+        "overwatch": [
+          {
+            "prefix": "Overwatch Champions Series/2027/Asia/",
+            "match": "/Japan$"
+          },
+          {
+            "prefix": "Overwatch Champions Series/2027/",
+            "match": "(Asia/Stage \\d|Champions Clash|Midseason Championship|World Finals)$",
+            "watch": true
+          }
+        ]
       }
     }
   },

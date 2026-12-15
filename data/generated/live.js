@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T08:33:18.648Z",
+ "fetchedAt": "2026-12-15T09:25:35.945Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -25,6 +25,13 @@ window.EOSHI.live = {
    "short": "Apex",
    "lpWiki": "apexlegends",
    "color": "#f0642a"
+  },
+  {
+   "id": "overwatch",
+   "name": "Overwatch 2",
+   "short": "OW",
+   "lpWiki": "overwatch",
+   "color": "#f99e1a"
   }
  ],
  "seasons": {
@@ -108,6 +115,36 @@ window.EOSHI.live = {
       "ape-crazy-thieves"
      ],
      "noAuto": true
+    },
+    {
+     "id": "owcs-jp",
+     "title": "overwatch",
+     "name": "OWCS Asia（Japan）",
+     "sources": [
+      "Overwatch Champions Series/2026/Asia/Stage 3/Japan",
+      "Overwatch Champions Series/2026/Asia/Stage 2/Japan"
+     ],
+     "teams": [
+      "ove-varrel",
+      "ove-murash-gaming",
+      "ove-enter-force-36",
+      "ove-uwinks",
+      "ove-please-not-hero-ban",
+      "ove-lazuli"
+     ]
+    },
+    {
+     "id": "owcs-kr",
+     "title": "overwatch",
+     "name": "OWCS Asia（Korea）",
+     "sources": [
+      "Overwatch Champions Series/2026/Asia/Stage 3/Korea",
+      "Overwatch Champions Series/2026/Asia/Stage 2/Korea"
+     ],
+     "teams": [
+      "ove-zeta-division",
+      "ove-crazy-raccoon"
+     ]
     }
    ],
    "japanEventSearch": {
@@ -121,6 +158,17 @@ window.EOSHI.live = {
       "match": "/Pro League/Americas$",
       "watch": true
      }
+    ],
+    "overwatch": [
+     {
+      "prefix": "Overwatch Champions Series/2026/Asia/",
+      "match": "/Japan$"
+     },
+     {
+      "prefix": "Overwatch Champions Series/2026/",
+      "match": "(Asia/Stage \\d|Champions Clash|Midseason Championship|World Finals)$",
+      "watch": true
+     }
     ]
    },
    "watchEvents": {
@@ -128,6 +176,13 @@ window.EOSHI.live = {
      "Apex Legends Global Series/2027/Championship",
      "Apex Legends Global Series/2026/Split 1/Pro League/Americas",
      "Apex Legends Global Series/2026/Split 2/Pro League/Americas"
+    ],
+    "overwatch": [
+     "Overwatch Champions Series/2026/Asia/Stage 1",
+     "Overwatch Champions Series/2026/Asia/Stage 3",
+     "Overwatch Champions Series/2026/Champions Clash",
+     "Overwatch Champions Series/2026/Midseason Championship",
+     "Overwatch Champions Series/2026/World Finals"
     ]
    },
    "japanEvents": {
@@ -153,6 +208,11 @@ window.EOSHI.live = {
      "Apex Legends Global Series/2026/Split 2/Challenger Circuits/APAC North",
      "Apex Legends Global Series/2026/Split 2/Pro League/APAC North",
      "Apex Legends Global Series/2026/Split 2/Pro League/Qualifiers/APAC North"
+    ],
+    "overwatch": [
+     "Overwatch Champions Series/2026/Asia/Stage 1/Japan",
+     "Overwatch Champions Series/2026/Asia/Stage 2/Japan",
+     "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
     ]
    }
   },
@@ -213,12 +273,14 @@ window.EOSHI.live = {
      "LJL/2027/Split 1",
      "LJL/2027/Split 2",
      "LJL/2027/Split 3"
-    ]
+    ],
+    "overwatch": []
    },
    "watchEvents": {
     "valorant": [
      "VCT/2027/Pacific/Kickoff"
-    ]
+    ],
+    "overwatch": []
    },
    "japanEventSearch": {
     "apex": {
@@ -228,7 +290,18 @@ window.EOSHI.live = {
     "lol": {
      "prefix": "LJL/2027/",
      "match": "^LJL/2027/Split \\d+$"
-    }
+    },
+    "overwatch": [
+     {
+      "prefix": "Overwatch Champions Series/2027/Asia/",
+      "match": "/Japan$"
+     },
+     {
+      "prefix": "Overwatch Champions Series/2027/",
+      "match": "(Asia/Stage \\d|Champions Clash|Midseason Championship|World Finals)$",
+      "watch": true
+     }
+    ]
    }
   }
  },
@@ -236,12 +309,14 @@ window.EOSHI.live = {
   "2026": {
    "valorant": "2026-01-22",
    "lol": "2026-01-16",
-   "apex": "2026-02-28"
+   "apex": "2026-02-28",
+   "overwatch": "2026-02-13"
   },
   "2027": {
    "valorant": "2026-11-22",
    "lol": "2026-11-10",
-   "apex": "2027-01-28"
+   "apex": "2027-01-28",
+   "overwatch": null
   }
  },
  "teams": {
@@ -340,6 +415,22 @@ window.EOSHI.live = {
    "short": "CRT",
    "color": "#e5397a",
    "lpPage": "Crazy_Thieves"
+  },
+  "ove-crazy-raccoon": {
+   "id": "ove-crazy-raccoon",
+   "titleId": "overwatch",
+   "name": "Crazy Raccoon",
+   "short": "CR",
+   "color": "#e5397a",
+   "lpPage": "Crazy_Raccoon"
+  },
+  "ove-please-not-hero-ban": {
+   "id": "ove-please-not-hero-ban",
+   "titleId": "overwatch",
+   "name": "Please Not Hero Ban",
+   "short": "PNHB",
+   "color": "#7c5cff",
+   "lpPage": "Please_Not_Hero_Ban"
   },
   "ape-reignite": {
    "id": "ape-reignite",
@@ -540,6 +631,54 @@ window.EOSHI.live = {
    "short": "RED",
    "color": "#e05cff",
    "lpPage": "RED_Rams"
+  },
+  "ove-varrel": {
+   "id": "ove-varrel",
+   "titleId": "overwatch",
+   "name": "VARREL",
+   "short": "VARREL",
+   "color": "#22d3ff",
+   "lpPage": "VARREL"
+  },
+  "ove-murash-gaming": {
+   "id": "ove-murash-gaming",
+   "titleId": "overwatch",
+   "name": "MURASH GAMING",
+   "short": "MURASH",
+   "color": "#22d3ff",
+   "lpPage": "MURASH_GAMING"
+  },
+  "ove-enter-force-36": {
+   "id": "ove-enter-force-36",
+   "titleId": "overwatch",
+   "name": "ENTER FORCE.36",
+   "short": "ENTER",
+   "color": "#ff2e88",
+   "lpPage": "ENTER_FORCE.36"
+  },
+  "ove-uwinks": {
+   "id": "ove-uwinks",
+   "titleId": "overwatch",
+   "name": "Uwinks",
+   "short": "UWINKS",
+   "color": "#ff2e88",
+   "lpPage": "Uwinks"
+  },
+  "ove-lazuli": {
+   "id": "ove-lazuli",
+   "titleId": "overwatch",
+   "name": "Lazuli",
+   "short": "LAZULI",
+   "color": "#ff6b3d",
+   "lpPage": "Lazuli"
+  },
+  "ove-zeta-division": {
+   "id": "ove-zeta-division",
+   "titleId": "overwatch",
+   "name": "ZETA DIVISION",
+   "short": "ZETA",
+   "color": "#2ee6a6",
+   "lpPage": "ZETA_DIVISION"
   },
   "val-qt-dig": {
    "id": "val-qt-dig",
@@ -1497,6 +1636,257 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Liuq",
    "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "overwatch-heesang",
+   "teamId": "ove-crazy-raccoon",
+   "handle": "HeeSang",
+   "name": "Chae Hee-sang",
+   "role": "DPS",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2024-04-07",
+   "lpPage": "HeeSang",
+   "history": [
+    {
+     "period": "2024/04〜",
+     "team": "Crazy Raccoon"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "heesang_ow"
+  },
+  {
+   "id": "overwatch-stalk3r",
+   "teamId": "ove-crazy-raccoon",
+   "handle": "Stalk3r",
+   "name": "Jeong Hak-yong",
+   "role": "DPS",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-03-08",
+   "lpPage": "Stalk3r",
+   "history": [
+    {
+     "period": "2026/03〜",
+     "team": "Crazy Raccoon"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "ow_stalk3r"
+  },
+  {
+   "id": "overwatch-junbin",
+   "teamId": "ove-crazy-raccoon",
+   "handle": "JunBin",
+   "name": "Park Jun-bin",
+   "role": "Tank",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2024-04-07",
+   "lpPage": "JunBin",
+   "history": [
+    {
+     "period": "2024/04〜",
+     "team": "Crazy Raccoon"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "junbin105"
+  },
+  {
+   "id": "overwatch-max",
+   "teamId": "ove-crazy-raccoon",
+   "handle": "MAX",
+   "name": "Choi Su-min",
+   "role": "Tank",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2024-04-07",
+   "lpPage": "MAX",
+   "history": [
+    {
+     "period": "2024/04〜",
+     "team": "Crazy Raccoon"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "max_ow04"
+  },
+  {
+   "id": "overwatch-ch0r0ng",
+   "teamId": "ove-crazy-raccoon",
+   "handle": "CH0R0NG",
+   "name": "Sung Yoo-min",
+   "role": "Support",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2024-04-07",
+   "lpPage": "CH0R0NG",
+   "history": [
+    {
+     "period": "2024/04〜",
+     "team": "Crazy Raccoon"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "ch0r0ng_ow",
+   "youtube": "@CH0R0NG-f4j"
+  },
+  {
+   "id": "overwatch-vigilante",
+   "teamId": "ove-crazy-raccoon",
+   "handle": "vigilante",
+   "name": "Kim Joon",
+   "role": "Support",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-02-09",
+   "lpPage": "Vigilante",
+   "history": [
+    {
+     "period": "2026/02〜",
+     "team": "Crazy Raccoon"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "vi9ilante"
+  },
+  {
+   "id": "overwatch-rlg5656",
+   "teamId": "ove-please-not-hero-ban",
+   "handle": "RLG5656",
+   "name": null,
+   "role": "DPS",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-08-05",
+   "lpPage": "RLG5656",
+   "history": [
+    {
+     "period": "2026/08〜",
+     "team": "Please Not Hero Ban"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "korokoro_ow"
+  },
+  {
+   "id": "overwatch-suraimu",
+   "teamId": "ove-please-not-hero-ban",
+   "handle": "Suraimu",
+   "name": null,
+   "role": "DPS",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-08-05",
+   "lpPage": "Suraimu",
+   "history": [
+    {
+     "period": "2026/08〜",
+     "team": "Please Not Hero Ban"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "overwatch-uyou",
+   "teamId": "ove-please-not-hero-ban",
+   "handle": "UYOU",
+   "name": "Eom Ho-yong",
+   "role": "Tank",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-08-05",
+   "lpPage": "UYOU",
+   "history": [
+    {
+     "period": "2026/08〜",
+     "team": "Please Not Hero Ban"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "uy0u2"
+  },
+  {
+   "id": "overwatch-neivis",
+   "teamId": "ove-please-not-hero-ban",
+   "handle": "Neivis",
+   "name": null,
+   "role": "Support",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2025-04-04",
+   "lpPage": "Neivis",
+   "history": [
+    {
+     "period": "2025/04〜",
+     "team": "Please Not Hero Ban"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "neivisfps",
+   "youtube": "@neivis603"
+  },
+  {
+   "id": "overwatch-secret-korean-player",
+   "teamId": "ove-please-not-hero-ban",
+   "handle": "Secret",
+   "name": "Yoo Jae-hyun",
+   "role": "Support",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-08-05",
+   "lpPage": "Secret_(Korean_player)",
+   "history": [
+    {
+     "period": "2026/08〜",
+     "team": "Please Not Hero Ban"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "overwatch-langley",
+   "teamId": "ove-please-not-hero-ban",
+   "handle": "Langley",
+   "name": null,
+   "role": "Support",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-08-21",
+   "lpPage": "Langley",
+   "history": [
+    {
+     "period": "2026/08〜",
+     "team": "Please Not Hero Ban"
+    }
+   ],
    "devices": [],
    "settings": [],
    "changes": []
@@ -2767,6 +3157,449 @@ window.EOSHI.live = {
    "youtube": "@datch_YT"
   },
   {
+   "id": "overwatch-nico",
+   "teamId": "ove-varrel",
+   "handle": "Nico",
+   "name": "Daisuke Fujikawa",
+   "role": "DPS",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2021-05-17",
+   "lpPage": "Nico",
+   "history": [
+    {
+     "period": "2021/05〜",
+     "team": "VARREL"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "nico_ov",
+   "youtube": "channel/UCZuu-H5_wHNCbt6zIT2tMmQ"
+  },
+  {
+   "id": "overwatch-qki",
+   "teamId": "ove-varrel",
+   "handle": "qki",
+   "name": "Nariaki Hirayama",
+   "role": "DPS",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2021-09-14",
+   "lpPage": "Qki",
+   "history": [
+    {
+     "period": "2021/09〜",
+     "team": "VARREL"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "qki_ow"
+  },
+  {
+   "id": "overwatch-topdragon",
+   "teamId": "ove-varrel",
+   "handle": "TOPDRAGON",
+   "name": "Jeong Seung-yong",
+   "role": "DPS",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2025-05-08",
+   "lpPage": "TOPDRAGON",
+   "history": [
+    {
+     "period": "2025/05〜",
+     "team": "VARREL"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "topdragon",
+   "youtube": "@TOPDRAGON0103"
+  },
+  {
+   "id": "overwatch-ksg",
+   "teamId": "ove-varrel",
+   "handle": "KSG",
+   "name": "Tomoharu Inoue",
+   "role": "Tank",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2021-05-17",
+   "lpPage": "KSG",
+   "history": [
+    {
+     "period": "2021/05〜",
+     "team": "VARREL"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "ksg_1912",
+   "youtube": "@KSG1912"
+  },
+  {
+   "id": "overwatch-qloud",
+   "teamId": "ove-varrel",
+   "handle": "Qloud",
+   "name": "Takashi Umeda",
+   "role": "Support",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2022-04-24",
+   "lpPage": "Qloud",
+   "history": [
+    {
+     "period": "2022/04〜",
+     "team": "VARREL"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "qloud715"
+  },
+  {
+   "id": "overwatch-sley",
+   "teamId": "ove-varrel",
+   "handle": "Sley",
+   "name": "Kim Jae-hwan",
+   "role": "Support",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2025-05-08",
+   "lpPage": "Sley",
+   "history": [
+    {
+     "period": "2025/05〜",
+     "team": "VARREL"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "sley1206",
+   "youtube": "@김재환-y3y"
+  },
+  {
+   "id": "overwatch-ky0n",
+   "teamId": "ove-murash-gaming",
+   "handle": "ky0n",
+   "name": null,
+   "role": "DPS",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-05-31",
+   "lpPage": "Ky0n",
+   "history": [
+    {
+     "period": "2026/05〜",
+     "team": "MURASH GAMING"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "ky0n_kimi",
+   "youtube": "@Ky0n_kimi"
+  },
+  {
+   "id": "overwatch-viper",
+   "teamId": "ove-murash-gaming",
+   "handle": "Viper",
+   "name": "Lee Jung-woong",
+   "role": "DPS",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-05-31",
+   "lpPage": "Viper",
+   "history": [
+    {
+     "period": "2026/05〜",
+     "team": "MURASH GAMING"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "overwatch-epic",
+   "teamId": "ove-murash-gaming",
+   "handle": "epic",
+   "name": "Takumi Ohta",
+   "role": "Support",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-05-31",
+   "lpPage": "Epic",
+   "history": [
+    {
+     "period": "2026/05〜",
+     "team": "MURASH GAMING"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "ep1c_ow"
+  },
+  {
+   "id": "overwatch-orca",
+   "teamId": "ove-murash-gaming",
+   "handle": "orca",
+   "name": "Sagesaka Mitsuki",
+   "role": "Support",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-05-31",
+   "lpPage": "Orca",
+   "history": [
+    {
+     "period": "2026/05〜",
+     "team": "MURASH GAMING"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "overwatch-kurulenedamon",
+   "teamId": "ove-enter-force-36",
+   "handle": "KuruLenedamon",
+   "name": null,
+   "role": "Translator (Translator)",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-01-23",
+   "lpPage": null,
+   "history": [
+    {
+     "period": "2026/01〜",
+     "team": "ENTER FORCE.36"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "overwatch-xzahyo",
+   "teamId": "ove-uwinks",
+   "handle": "Xzahyo",
+   "name": null,
+   "role": "Tank",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2025-08-13",
+   "lpPage": null,
+   "history": [
+    {
+     "period": "2025/08〜",
+     "team": "Uwinks"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "overwatch-euclideuc",
+   "teamId": "ove-uwinks",
+   "handle": "EuclidEUC",
+   "name": null,
+   "role": "Support",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2025-08-13",
+   "lpPage": "EuclidEUC",
+   "history": [
+    {
+     "period": "2025/08〜",
+     "team": "Uwinks"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "overwatch-dra",
+   "teamId": "ove-lazuli",
+   "handle": "dra",
+   "name": null,
+   "role": "DPS",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-08-24",
+   "lpPage": "Dra",
+   "history": [
+    {
+     "period": "2026/08〜",
+     "team": "Lazuli"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "overwatch-amateru",
+   "teamId": "ove-lazuli",
+   "handle": "Amateru",
+   "name": null,
+   "role": "Support",
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-08-24",
+   "lpPage": "Amateru",
+   "history": [
+    {
+     "period": "2026/08〜",
+     "team": "Lazuli"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "amateru_7"
+  },
+  {
+   "id": "overwatch-knife",
+   "teamId": "ove-zeta-division",
+   "handle": "KNIFE",
+   "name": "Lee Seon-woo",
+   "role": "DPS",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-02-28",
+   "lpPage": "KNIFE",
+   "history": [
+    {
+     "period": "2026/02〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "ow_knife22"
+  },
+  {
+   "id": "overwatch-proper",
+   "teamId": "ove-zeta-division",
+   "handle": "Proper",
+   "name": "Kim Dong-hyun",
+   "role": "DPS",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-02-28",
+   "lpPage": "Proper",
+   "history": [
+    {
+     "period": "2026/02〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "proper_ow"
+  },
+  {
+   "id": "overwatch-bernar",
+   "teamId": "ove-zeta-division",
+   "handle": "Bernar",
+   "name": "Shin Se-won",
+   "role": "Tank",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2024-06-13",
+   "lpPage": "Bernar",
+   "history": [
+    {
+     "period": "2024/06〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "bernarow",
+   "youtube": "@bernar.52"
+  },
+  {
+   "id": "overwatch-mealgaru",
+   "teamId": "ove-zeta-division",
+   "handle": "Mealgaru",
+   "name": "Lee Jeong-hwan",
+   "role": "Tank",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-02-28",
+   "lpPage": "Mealgaru",
+   "history": [
+    {
+     "period": "2026/02〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "youtube": "@Mealgaru"
+  },
+  {
+   "id": "overwatch-shu",
+   "teamId": "ove-zeta-division",
+   "handle": "shu",
+   "name": "Kim Jin-seo",
+   "role": "Support",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-02-28",
+   "lpPage": "Shu",
+   "history": [
+    {
+     "period": "2026/02〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "owl_shu",
+   "youtube": "@shu0712"
+  },
+  {
+   "id": "overwatch-viol2t",
+   "teamId": "ove-zeta-division",
+   "handle": "Viol2t",
+   "name": "Park Min-ki",
+   "role": "Support",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-02-28",
+   "lpPage": "Viol2t",
+   "history": [
+    {
+     "period": "2026/02〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "viol2t_ow",
+   "youtube": "@viol2t417"
+  },
+  {
    "id": "valorant-misaya",
    "teamId": "val-qt-dig",
    "handle": "misaya",
@@ -3302,6 +4135,276 @@ window.EOSHI.live = {
   }
  ],
  "amateurs": [
+  {
+   "id": "am-ove-99divine",
+   "titleId": "overwatch",
+   "name": "99DIVINE",
+   "short": "99D",
+   "lpPage": "99DIVINE",
+   "active": true,
+   "members": [
+    {
+     "handle": "Hry",
+     "flag": null
+    },
+    {
+     "handle": "solace",
+     "flag": null
+    },
+    {
+     "handle": "SORI",
+     "flag": null
+    },
+    {
+     "handle": "harutoon",
+     "flag": null
+    },
+    {
+     "handle": "Ichi",
+     "flag": null
+    },
+    {
+     "handle": "D4IJIN",
+     "flag": null
+    },
+    {
+     "handle": "Supreme",
+     "flag": null
+    }
+   ],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan",
+    "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-nyam-gaming",
+   "titleId": "overwatch",
+   "name": "Nyam Gaming",
+   "short": "NG",
+   "lpPage": "Nyam_Gaming",
+   "active": true,
+   "members": [
+    {
+     "handle": "APDO",
+     "flag": null
+    },
+    {
+     "handle": "Daisy",
+     "flag": null
+    },
+    {
+     "handle": "Undersea",
+     "flag": null
+    },
+    {
+     "handle": "Roxy",
+     "flag": null
+    },
+    {
+     "handle": "orca",
+     "flag": "jp"
+    },
+    {
+     "handle": "Mint",
+     "flag": null
+    }
+   ],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-hayabusa-gaming",
+   "titleId": "overwatch",
+   "name": "Hayabusa Gaming",
+   "short": "HYB",
+   "lpPage": "Hayabusa_Gaming",
+   "active": true,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-blue-bees",
+   "titleId": "overwatch",
+   "name": "BLUE BEES",
+   "short": "BB",
+   "lpPage": null,
+   "active": true,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-xenesis-e-sports",
+   "titleId": "overwatch",
+   "name": "Xenesis e-sports",
+   "short": "XEN",
+   "lpPage": null,
+   "active": true,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-lostnever-gaming",
+   "titleId": "overwatch",
+   "name": "LostNever Gaming",
+   "short": "LNG",
+   "lpPage": "LostNever_Gaming",
+   "active": true,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan",
+    "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-stomachache",
+   "titleId": "overwatch",
+   "name": "Stomachache",
+   "short": "STM",
+   "lpPage": null,
+   "active": true,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-revati",
+   "titleId": "overwatch",
+   "name": "REVATI",
+   "short": "REV",
+   "lpPage": "REVATI",
+   "active": true,
+   "members": [
+    {
+     "handle": "BreadTurtle",
+     "flag": null
+    },
+    {
+     "handle": "Anarchy",
+     "flag": "kr"
+    },
+    {
+     "handle": "Vosa1q",
+     "flag": null
+    },
+    {
+     "handle": "Elysia",
+     "flag": null
+    },
+    {
+     "handle": "Azue1recker",
+     "flag": "jp"
+    }
+   ],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan",
+    "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-congeries",
+   "titleId": "overwatch",
+   "name": "Congeries",
+   "short": "CONG",
+   "lpPage": null,
+   "active": true,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-oecu",
+   "titleId": "overwatch",
+   "name": "OECU",
+   "short": "OECU",
+   "lpPage": null,
+   "active": true,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-ragestar",
+   "titleId": "overwatch",
+   "name": "Ragestar",
+   "short": "RGS",
+   "lpPage": null,
+   "active": true,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-restart",
+   "titleId": "overwatch",
+   "name": "Re:Start",
+   "short": "RS",
+   "lpPage": null,
+   "active": true,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-arise-project",
+   "titleId": "overwatch",
+   "name": "Arise Project",
+   "short": "AP",
+   "lpPage": "Arise_Project",
+   "active": false,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-ham-seed",
+   "titleId": "overwatch",
+   "name": "Ham Seed",
+   "short": "HS",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-la-suerte",
+   "titleId": "overwatch",
+   "name": "La Suerte",
+   "short": "LS",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
+   ]
+  },
+  {
+   "id": "am-ove-rumor",
+   "titleId": "overwatch",
+   "name": "Rumor",
+   "short": "RMR",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
+   ]
+  },
   {
    "id": "am-val-雨のち晴れ",
    "titleId": "valorant",
@@ -4978,6 +6081,329 @@ window.EOSHI.live = {
     "cr",
     "val-qt-dig"
    ]
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Stage_1/Pre-Season_Bootcamp",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Stage_1/Pre-Season_Bootcamp",
+   "name": "Overwatch Champions Series 2026 Pre-Season Bootcamp",
+   "sdate": "2026-02-13",
+   "edate": "2026-02-15",
+   "tier": "1",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "name": "Overwatch Champions Series 2026 - Japan Stage 1 Open Qualifier",
+   "sdate": "2026-02-21",
+   "edate": "2026-02-22",
+   "tier": "2",
+   "streams": [],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "name": "Overwatch Champions Series 2026 - Japan Stage 1",
+   "sdate": "2026-03-16",
+   "edate": "2026-04-14",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "name": "Overwatch Champions Series 2026 - Korea Stage 1",
+   "sdate": "2026-03-20",
+   "edate": "2026-05-03",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "name": "Overwatch Champions Series 2026 - Asia Stage 1",
+   "sdate": "2026-05-05",
+   "edate": "2026-05-10",
+   "tier": "1",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "name": "Overwatch Champions Series 2026 - Japan Stage 2 Open Qualifiers",
+   "sdate": "2026-05-12",
+   "edate": "2026-05-14",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Champions_Clash",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Champions_Clash",
+   "name": "Overwatch Champions Series 2026 Champions Clash",
+   "sdate": "2026-05-22",
+   "edate": "2026-05-24",
+   "tier": "1",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "name": "Overwatch Champions Series 2026 - Japan Stage 2",
+   "sdate": "2026-06-01",
+   "edate": "2026-06-30",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "name": "Overwatch Champions Series 2026 - Korea Stage 2",
+   "sdate": "2026-06-05",
+   "edate": "2026-07-12",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Midseason_Championship",
+   "name": "Overwatch Champions Series 2026 Midseason Championship",
+   "sdate": "2026-07-29",
+   "edate": "2026-08-02",
+   "tier": "1",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Deltan_gaming/2026/DG_Cup",
+   "titleId": "overwatch",
+   "lpPage": "Deltan_gaming/2026/DG_Cup",
+   "name": "DG Cup",
+   "sdate": "2026-08-08",
+   "edate": "2026-08-08",
+   "tier": "4",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "name": "Overwatch Champions Series 2026 - Japan Stage 3 Open Qualifiers",
+   "sdate": "2026-08-28",
+   "edate": "2026-08-30",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "name": "Overwatch Champions Series 2026 - Japan Stage 3",
+   "sdate": "2026-09-21",
+   "edate": "2026-10-20",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "name": "Overwatch Champions Series 2026 - Korea Stage 3",
+   "sdate": "2026-10-02",
+   "edate": "2026-11-08",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "name": "Overwatch Champions Series 2026 - Asia Stage 3",
+   "sdate": "2026-11-11",
+   "edate": "2026-11-22",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/World_Finals",
+   "name": "Overwatch Champions Series 2026 World Finals",
+   "sdate": "2026-12-02",
+   "edate": "2026-12-06",
+   "tier": "1",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "titleId": "overwatch",
+   "lpPage": "Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "name": "Overwatch Champions Series 2026 - Japan Stage 2 Open Qualifiers",
+   "sdate": "2026-05-12",
+   "edate": "2026-05-14",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
   },
   {
    "id": "apexlegends:Apex_Legends_Global_Series/2026/Championship/Last_Chance_Qualifier/APAC_North",
@@ -6807,6 +8233,23 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1770972600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Stage_1/Pre-Season_Bootcamp",
+   "stage": null,
+   "tourText": "OWCS Pre-Season Bootcamp",
+   "tier": "Showmatch",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "Team Falcons",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
    "ts": 1771048800,
    "titleId": "lol",
    "eventId": "leagueoflegends:LCP/2026/Split_1",
@@ -6821,6 +8264,23 @@ window.EOSHI.live = {
     3
    ],
    "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1771048800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Stage_1/Pre-Season_Bootcamp",
+   "stage": null,
+   "tourText": "OWCS Pre-Season Bootcamp",
+   "tier": "Showmatch",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Peps",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
    "bo": 5
   },
   {
@@ -6839,6 +8299,244 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1771135800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Stage_1/Pre-Season_Bootcamp",
+   "stage": null,
+   "tourText": "OWCS Pre-Season Bootcamp",
+   "tier": "Showmatch",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771155600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Stage_1/Pre-Season_Bootcamp",
+   "stage": null,
+   "tourText": "OWCS Pre-Season Bootcamp",
+   "tier": "Showmatch",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Twisted Minds",
+   "score": [
+    1,
+    4
+   ],
+   "result": "loss",
+   "bo": 7
+  },
+  {
+   "ts": 1771578000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Group C",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Group C",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "Arise Project",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771578000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Group C",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Group C",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "Xenesis e-sports",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771583400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Group C",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Group C",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771588800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Group C",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Group C",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "Xenesis e-sports",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771588800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Group C",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Group C",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "Arise Project",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771632000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771632000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "Nyam Gaming",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771632000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "Hayabusa Gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771632000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "Enjoy Delivery",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771632000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "Stomachache",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771632000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "SixBall",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771632000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "JKOT",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1771660800,
@@ -6909,6 +8607,57 @@ window.EOSHI.live = {
    "bo": 1
   },
   {
+   "ts": 1771718400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "Nyam Gaming",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771718400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1771718400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "LostNever Gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1771747200,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Winter_Series",
@@ -6975,6 +8724,46 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 1
+  },
+  {
+   "ts": 1771761600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "am-ove-nyam-gaming",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "streams": [],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1771767000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Asia Japan Stage 1 Open Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "am-ove-nyam-gaming",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
   },
   {
    "ts": 1771840800,
@@ -9585,6 +11374,91 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1773652200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "Telomere",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1773658800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "Nyam Gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1773664200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "Tokyo Ta1yo's",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1773738600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "99DIVINE",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1773742800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-varrel",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
    "ts": 1773914400,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -9619,6 +11493,23 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1774000500,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
    "ts": 1774000800,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -9634,6 +11525,23 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1774082700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ZAN Esports",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1774090200,
@@ -10301,6 +12209,23 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1774172700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1774173600,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -10424,6 +12349,91 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1774257000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1774267200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-enter-force-36",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1774343400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "Telomere",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1774348200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "Tokyo Ta1yo's",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1774355400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "99DIVINE",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1774508400,
@@ -10613,6 +12623,91 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1774863600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "99DIVINE",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1774867500,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "Telomere",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1774871700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "Nyam Gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1774948200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1774958400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "Tokyo Ta1yo's",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
    "ts": 1775037600,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -10662,6 +12757,57 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1775208600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Poker Face",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1775213700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ONSIDE GAMING",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1775292300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Cheeseburger",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1775293200,
@@ -10800,6 +12946,23 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1775374200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "ZAN Esports",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1775379600,
@@ -11065,6 +13228,23 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1775472300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "Telomere",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1775473200,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -11080,6 +13260,57 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1775476500,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1775553000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "Nyam Gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1775557800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "Tokyo Ta1yo's",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1775620800,
@@ -11099,6 +13330,23 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1775639400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-enter-force-36",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
    "ts": 1775642400,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -11114,6 +13362,40 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1775644800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "Nyam Gaming",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1775652900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "99DIVINE",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1775728800,
@@ -11148,6 +13430,23 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1775819700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1775880000,
@@ -11335,6 +13634,23 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 1
+  },
+  {
+   "ts": 1775892300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "ONSIDE GAMING",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1775898000,
@@ -12138,6 +14454,23 @@ window.EOSHI.live = {
    "bo": 1
   },
   {
+   "ts": 1775979900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Poker Face",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1775980800,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_1",
@@ -12274,6 +14607,23 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1775985000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "New Era",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1776031200,
@@ -12492,6 +14842,122 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1776071400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-please-not-hero-ban",
+   "score": [
+    4,
+    0
+   ],
+   "result": "win",
+   "bo": 7,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1776076800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "ove-varrel",
+   "b": "am-ove-99divine",
+   "score": [
+    4,
+    0
+   ],
+   "result": "win",
+   "bo": 7,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1776157800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-99divine",
+   "score": [
+    4,
+    0
+   ],
+   "result": "win",
+   "bo": 7,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1776162600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-varrel",
+   "score": [
+    0,
+    4
+   ],
+   "result": "loss",
+   "bo": 7,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1776247200,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -12523,6 +14989,40 @@ window.EOSHI.live = {
     3
    ],
    "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1776419100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1776425700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "New Era",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
    "bo": 5
   },
   {
@@ -12694,6 +15194,40 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 1
+  },
+  {
+   "ts": 1776498000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Cheeseburger",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1776503400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 1 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1776507600,
@@ -12936,6 +15470,57 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1777024200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 1 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "ONSIDE GAMING",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1777031400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 1 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1777105800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 1 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1777107600,
    "titleId": "lol",
    "eventId": "leagueoflegends:LCP/2026/Split_2",
@@ -12951,6 +15536,23 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1777113000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 1 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ONSIDE GAMING",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1777116600,
@@ -13618,6 +16220,23 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1777188600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 1 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
    "ts": 1777190400,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_1",
@@ -14140,6 +16759,130 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1777701600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 1 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    4,
+    2
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/JcuUVHh21QA?si=Ie3rOlk7-trO3XXe&t=2286"
+   ],
+   "bo": 7,
+   "jpEvent": false
+  },
+  {
+   "ts": 1777709700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 1 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    1,
+    4
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/JcuUVHh21QA?si=gvb6fyBMGIJ6urKA&t=11509"
+   ],
+   "bo": 7,
+   "jpEvent": false
+  },
+  {
+   "ts": 1777788600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 1 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    4,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/hn5QTd-Nmzw?si=gaTl_UuVScLeKdoc&t=2535"
+   ],
+   "bo": 7,
+   "jpEvent": false
+  },
+  {
+   "ts": 1777797600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 1 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Falcons",
+   "score": [
+    4,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/hn5QTd-Nmzw?si=uEx1BV_EjNgexl8H&t=10805"
+   ],
+   "bo": 7,
+   "jpEvent": false
+  },
+  {
    "ts": 1777798800,
    "titleId": "lol",
    "eventId": "leagueoflegends:LCP/2026/Split_2",
@@ -14420,6 +17163,40 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1777960800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 1",
+   "tourText": "OWCS Asia Stage 1 - Day 1",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3
+  },
+  {
+   "ts": 1777966200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 1",
+   "tourText": "OWCS Asia Stage 1 - Day 1",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3
+  },
+  {
    "ts": 1777968000,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Spring_Series",
@@ -14429,6 +17206,23 @@ window.EOSHI.live = {
    "type": null,
    "a": "lgg",
    "b": "DetonatioN FocusMe Academy",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3
+  },
+  {
+   "ts": 1777969800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 1",
+   "tourText": "OWCS Asia Stage 1 - Day 1",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "The Gatos Guapos",
    "score": [
     2,
     0
@@ -14454,6 +17248,40 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1777973400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 1",
+   "tourText": "OWCS Asia Stage 1 - Day 1",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-varrel",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3
+  },
+  {
+   "ts": 1777976400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 1",
+   "tourText": "OWCS Asia Stage 1 - Day 1",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-zeta-division",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3
+  },
+  {
    "ts": 1777978800,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Spring_Series",
@@ -14463,6 +17291,57 @@ window.EOSHI.live = {
    "type": null,
    "a": "fennel",
    "b": "newmeta",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3
+  },
+  {
+   "ts": 1777979400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 1",
+   "tourText": "OWCS Asia Stage 1 - Day 1",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "Team Falcons",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3
+  },
+  {
+   "ts": 1778051400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Stage 1 - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-please-not-hero-ban",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3
+  },
+  {
+   "ts": 1778053800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Stage 1 - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "The Gatos Guapos",
    "score": [
     2,
     0
@@ -14488,6 +17367,23 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1778056800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Stage 1 - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "Team Falcons",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3
+  },
+  {
    "ts": 1778058000,
    "titleId": "lol",
    "eventId": "leagueoflegends:Esports_World_Cup/2026/APAC",
@@ -14502,6 +17398,40 @@ window.EOSHI.live = {
     0
    ],
    "result": "win",
+   "bo": 3
+  },
+  {
+   "ts": 1778059500,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Stage 1 - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "T1",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3
+  },
+  {
+   "ts": 1778062800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Stage 1 - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-varrel",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
    "bo": 3
   },
   {
@@ -14539,6 +17469,33 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1778307600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Asia Stage 1 - Playoffs",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-zeta-division",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/l5BEUM6Inhg?si=kNRDldKrcPZDT0NU&t=2614"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
    "ts": 1778313600,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_1",
@@ -14554,6 +17511,141 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1778315400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Asia Stage 1 - Playoffs",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/l5BEUM6Inhg?si=OgEVbs0UuvpiYr3m&t=10345"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1778323500,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Asia Stage 1 - Playoffs",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/l5BEUM6Inhg?si=F7PkrIvwymXx3Y0d&t=18834"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1778394000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Asia Stage 1 - Playoffs",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "T1",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/jW1qyTsfl-A?si=ZZSJE5aCBaURx9LD&t=2221"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1778398200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Asia Stage 1 - Playoffs",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/jW1qyTsfl-A?si=WtSpITJiejCJWGar&t=6984"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1778403300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Asia Stage 1 - Playoffs",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    3,
+    4
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/jW1qyTsfl-A?si=L0NXRB4Ka_S6BJXk&t=12505"
+   ],
+   "bo": 7,
+   "jpEvent": false
   },
   {
    "ts": 1778403600,
@@ -14743,6 +17835,23 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1778576400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Group F",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Group F",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "Nyam Gaming",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1778579640,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2/Advance_Stage",
@@ -14758,6 +17867,40 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1778581800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Group E",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Group E",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "POMERANIANS",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1778581800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Group F",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Group F",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "Astral (Japanese team)",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1778581800,
@@ -14794,6 +17937,40 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1778587200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Group E",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Group E",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "Xenesis e-sports",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1778587200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Group F",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Group F",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "げきおこぷんぷんまる",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1778657400,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2/Advance_Stage",
@@ -14826,6 +18003,209 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1778662800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Group B",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-oecu",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778662800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Group B",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "am-ove-ragestar",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778662800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-hayabusa-gaming",
+   "b": "am-ove-nyam-gaming",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1778662800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-blue-bees",
+   "b": "am-ove-xenesis-e-sports",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1778662800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-lostnever-gaming",
+   "b": "am-ove-stomachache",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1778662800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-revati",
+   "b": "am-ove-congeries",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1778668200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Group B",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-revati",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
   },
   {
    "ts": 1778668200,
@@ -14879,6 +18259,93 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1778670000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-nyam-gaming",
+   "b": "am-ove-blue-bees",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1778673600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Group B",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "am-ove-revati",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778675400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-blue-bees",
+   "b": "am-ove-lostnever-gaming",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1778745600,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Spring_Series",
@@ -14913,6 +18380,238 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1778749200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-restart",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778749200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "am-ove-blue-bees",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778749200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "am-ove-nyam-gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778749200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-revati",
+   "b": "am-ove-lostnever-gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1778752800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-revati",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778752800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "ove-lazuli",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778752800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-nyam-gaming",
+   "b": "am-ove-blue-bees",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1778752800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Relegation",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-restart",
+   "b": "am-ove-lostnever-gaming",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1778756400,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Spring_Series",
@@ -14928,6 +18627,180 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1778756400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-restart",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778756400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "am-ove-blue-bees",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778756400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "am-ove-revati",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778760000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778763600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1778767200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 2 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-revati",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
   },
   {
    "ts": 1778842800,
@@ -15032,6 +18905,68 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1779424200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Champions_Clash",
+   "stage": null,
+   "tourText": "OWCS Champions Clash",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Spacestation Gaming",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/YnRIen4ewz8"
+   ],
+   "bo": 3,
+   "jpEvent": false
+  },
+  {
+   "ts": 1779427800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Champions_Clash",
+   "stage": null,
+   "tourText": "OWCS Champions Clash",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Dallas Fuel",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/qEeRX0FYIMg"
+   ],
+   "bo": 3,
+   "jpEvent": false
+  },
+  {
    "ts": 1779436800,
    "titleId": "valorant",
    "eventId": "valorant:Esports_World_Cup/2026/Pacific",
@@ -15081,6 +19016,68 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1779505200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Champions_Clash",
+   "stage": null,
+   "tourText": "OWCS Champions Clash",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Twisted Minds",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/2eaD-hKLacU?t=2296"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1779510000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Champions_Clash",
+   "stage": null,
+   "tourText": "OWCS Champions Clash",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Virtus.pro",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/2eaD-hKLacU?t=7348"
+   ],
+   "bo": 5,
+   "jpEvent": false
   },
   {
    "ts": 1779526800,
@@ -15202,6 +19199,37 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1779591600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Champions_Clash",
+   "stage": null,
+   "tourText": "OWCS Champions Clash",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/jS8r0kqgoV4?t=1489"
+   ],
+   "bo": 5,
+   "jpEvent": false
   },
   {
    "ts": 1779591600,
@@ -15637,6 +19665,37 @@ window.EOSHI.live = {
   },
   {
    "ts": 1779602400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Champions_Clash",
+   "stage": null,
+   "tourText": "OWCS Champions Clash",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Twisted Minds",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/jS8r0kqgoV4?t=12965"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1779602400,
    "end": 1779613200,
    "titleId": "apex",
    "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
@@ -16005,6 +20064,38 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1779613500,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Champions_Clash",
+   "stage": null,
+   "tourText": "OWCS Champions Clash",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Twisted Minds",
+   "score": [
+    4,
+    3
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/jS8r0kqgoV4?t=22990",
+    "https://youtu.be/sFSEn7SpKJo"
+   ],
+   "bo": 7,
+   "jpEvent": false
   },
   {
    "ts": 1779616800,
@@ -16605,6 +20696,108 @@ window.EOSHI.live = {
    "jpEvent": false
   },
   {
+   "ts": 1780305000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "REVATI",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1780310700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-uwinks",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1780318500,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-varrel",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1780391400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "99DIVINE",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1780398000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1780405800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-murash-gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1780473600,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Spring_Series",
@@ -16705,6 +20898,40 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1780652400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1780657800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1780801200,
@@ -17355,6 +21582,40 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1780817400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Cheeseburger",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1780822800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Poker Face",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1780823700,
    "end": 1780844220,
    "titleId": "apex",
@@ -17692,6 +21953,108 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1780909800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "99DIVINE",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1780914600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1780922400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-enter-force-36",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1780996200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "REVATI",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1780999800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-murash-gaming",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1781004000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "99DIVINE",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1781078400,
    "titleId": "lol",
    "eventId": "leagueoflegends:Asia_Masters/2026",
@@ -17707,6 +22070,40 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1781256900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "O2 Blast",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1781261400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ZANSIDE GAMING",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1781337600,
@@ -17726,6 +22123,23 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1781340300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "SuperBad",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1781348400,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Spring_Series",
@@ -17743,6 +22157,23 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1781422200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Cheeseburger",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1781424000,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Spring_Series",
@@ -17755,6 +22186,227 @@ window.EOSHI.live = {
    "score": [
     3,
     2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1781514600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "99DIVINE",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1781518800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "REVATI",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1781524200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1781601000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1781605200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "REVATI",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1781610600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-enter-force-36",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1781870400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1781943600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "ZANSIDE GAMING",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1782027600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "O2 Blast",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1782033300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Poker Face",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1782119400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "99DIVINE",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1782125100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "REVATI",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1782129000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    0
    ],
    "result": "win",
    "bo": 5
@@ -17777,6 +22429,57 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1782205800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1782212100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1782292200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "ove-enter-force-36",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
    "ts": 1782295200,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2",
@@ -17792,6 +22495,57 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1782297300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "ove-lazuli",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1782305700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "99DIVINE",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1782309600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "REVATI",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1782370800,
@@ -17845,6 +22599,40 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1782468300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1782549000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "SuperBad",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1782554400,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2",
@@ -17879,6 +22667,23 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1782639300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 2 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
    "ts": 1782640800,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2",
@@ -17894,6 +22699,130 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1782724200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-murash-gaming",
+   "score": [
+    2,
+    4
+   ],
+   "result": "loss",
+   "bo": 7,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/oWyYDTq4ulQ?t=2345"
+   ],
+   "jpEvent": true
+  },
+  {
+   "ts": 1782735900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-please-not-hero-ban",
+   "score": [
+    4,
+    1
+   ],
+   "result": "win",
+   "bo": 7,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/oWyYDTq4ulQ?t=13528"
+   ],
+   "jpEvent": true
+  },
+  {
+   "ts": 1782810600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-please-not-hero-ban",
+   "score": [
+    4,
+    0
+   ],
+   "result": "win",
+   "bo": 7,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/ktNPXIdmCtE?t=2275"
+   ],
+   "jpEvent": true
+  },
+  {
+   "ts": 1782816900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "ove-varrel",
+   "score": [
+    0,
+    4
+   ],
+   "result": "loss",
+   "bo": 7,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/ktNPXIdmCtE?t=8720"
+   ],
+   "jpEvent": true
   },
   {
    "ts": 1783250100,
@@ -18600,6 +23529,68 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
+   "ts": 1785320100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "グループステージ Group B",
+   "tourText": "OWCS Midseason Championship Group Stage - Group B",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-zeta-division",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/mtmrnijWdQg?si=1hwI641oSHDNCPfw"
+   ],
+   "bo": 3,
+   "jpEvent": false
+  },
+  {
+   "ts": 1785323700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "グループステージ Group B",
+   "tourText": "OWCS Midseason Championship Group Stage - Group B",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Secret",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/j0AsBGfeG00?si=W_BijHWBUxyZCr6H"
+   ],
+   "bo": 3,
+   "jpEvent": false
+  },
+  {
    "ts": 1785398400,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_2",
@@ -18634,6 +23625,37 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1785405900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "グループステージ Group B",
+   "tourText": "OWCS Midseason Championship Group Stage - Group B",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Spacestation Gaming",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/DMQB5c70Tho?si=La0KZsOGf_juUAkN"
+   ],
+   "bo": 3,
+   "jpEvent": false
+  },
+  {
    "ts": 1785410400,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_2",
@@ -18649,6 +23671,99 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1785414300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "グループステージ Group B",
+   "tourText": "OWCS Midseason Championship Group Stage - Group B",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "All Gamers Global",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/0ChJKLBRo-U?si=YVP6Y9TkI5oJoWnb"
+   ],
+   "bo": 3,
+   "jpEvent": false
+  },
+  {
+   "ts": 1785495600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "グループステージ Group B",
+   "tourText": "OWCS Midseason Championship Group Stage - Group B",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Geekay Esports",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/6hFc4B6JhK4?si=3A2Q3xTWqQ2WhOnO"
+   ],
+   "bo": 3,
+   "jpEvent": false
+  },
+  {
+   "ts": 1785503400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "グループステージ Group B",
+   "tourText": "OWCS Midseason Championship Group Stage - Group B",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "Spacestation Gaming",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/btHs3F6wiGw?si=_Vx3Ozb5XeWqaGGZ"
+   ],
+   "bo": 3,
+   "jpEvent": false
   },
   {
    "ts": 1785571200,
@@ -18685,6 +23800,99 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1785578400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Midseason Championship - Playoffs",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/GLE1w0yfjp8?si=FdGhUwRyVjASbeW5"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1785584400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Midseason Championship - Playoffs",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Dallas Fuel",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/HUyxk0-5ev0?si=ykUPBTxo8RW6qQSC"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1785664800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Midseason Championship - Playoffs",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/pupRaC0Bw2Y?si=mTlsPJTmZ5JIaccA"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
    "ts": 1785668400,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_2",
@@ -18700,6 +23908,37 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1785684600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
+   "stage": "プレーオフ",
+   "tourText": "OWCS Midseason Championship - Playoffs",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Twisted Minds",
+   "score": [
+    4,
+    2
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/NPez7HwVcLU?si=l3BiMuHDLpdrgR2b"
+   ],
+   "bo": 7,
+   "jpEvent": false
   },
   {
    "ts": 1785916800,
@@ -18768,6 +24007,57 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 5
+  },
+  {
+   "ts": 1786165200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Deltan_gaming/2026/DG_Cup",
+   "stage": "Top 8 Results",
+   "tourText": "DG Cup - Top 8 Results",
+   "tier": "C-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "Telomere",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3
+  },
+  {
+   "ts": 1786165200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Deltan_gaming/2026/DG_Cup",
+   "stage": "Top 8 Results",
+   "tourText": "DG Cup - Top 8 Results",
+   "tier": "C-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "OZE (Japanese team)",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3
+  },
+  {
+   "ts": 1786168800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Deltan_gaming/2026/DG_Cup",
+   "stage": "Top 8 Results",
+   "tourText": "DG Cup - Top 8 Results",
+   "tier": "C-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "オイシクナレ",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1786183800,
@@ -20224,6 +25514,104 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1787875200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Group B",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "Platinum stuck",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1787875200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Group B",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "One Touch Gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1787875200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Group B",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "OZE (Japanese team)",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1787875200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Group E",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Group E",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "Ragestar",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1787875200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Group E",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Group E",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "Foram",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1787875200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Group E",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Group E",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "AERIX",
+   "score": null,
+   "result": "win"
+  },
+  {
    "ts": 1787904000,
    "end": 1787914800,
    "titleId": "apex",
@@ -20437,6 +25825,122 @@ window.EOSHI.live = {
   },
   {
    "ts": 1787994000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Day 2",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-arise-project",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1787994000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Day 2",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Day 2",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "am-ove-la-suerte",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1787994000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-revati",
+   "b": "am-ove-ham-seed",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787994000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-lostnever-gaming",
+   "b": "am-ove-rumor",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787994000,
    "end": 1788004800,
    "titleId": "apex",
    "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
@@ -20534,6 +26038,93 @@ window.EOSHI.live = {
     {
      "label": "YouTube",
      "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787996400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-arise-project",
+   "b": "am-ove-ham-seed",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787996400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-la-suerte",
+   "b": "am-ove-rumor",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788004200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-ham-seed",
+   "b": "am-ove-rumor",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
     }
    ],
    "vods": [],
@@ -20649,6 +26240,122 @@ window.EOSHI.live = {
   },
   {
    "ts": 1788080400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-la-suerte",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1788080400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "am-ove-lostnever-gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1788080400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-99divine",
+   "b": "am-ove-ham-seed",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788080400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-revati",
+   "b": "am-ove-arise-project",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788080400,
    "end": 1788091200,
    "titleId": "apex",
    "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
@@ -20746,6 +26453,180 @@ window.EOSHI.live = {
     {
      "label": "YouTube",
      "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788084900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-ham-seed",
+   "b": "am-ove-lostnever-gaming",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788085200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "am-ove-99divine",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1788087000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "am-ove-revati",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1788087000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-la-suerte",
+   "b": "am-ove-arise-project",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788089400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": "Day 3",
+   "tourText": "OWCS Japan Stage 3 - Qualifier - Day 3",
+   "tier": "Qualifier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "am-ove-lostnever-gaming",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": true
+  },
+  {
+   "ts": 1788093000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-ove-revati",
+   "b": "am-ove-la-suerte",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
     }
    ],
    "vods": [],
@@ -22299,6 +28180,40 @@ window.EOSHI.live = {
    "bo": 1
   },
   {
+   "ts": 1789981800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1789986600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "REVATI",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1789987800,
    "titleId": "lol",
    "eventId": "leagueoflegends:World_Star_Challengers_Invitational/2026",
@@ -22314,6 +28229,74 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 1
+  },
+  {
+   "ts": 1789995000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "99DIVINE",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1790068200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-murash-gaming",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1790072400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1790077200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "REVATI",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1790149800,
@@ -23140,6 +29123,295 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1790586600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-lazuli",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1790598600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "ove-enter-force-36",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1790673000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-uwinks",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1790681100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "99DIVINE",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1790686800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1790934300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791012900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791020100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "O2 Blast",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791101100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 1",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ZANSIDE GAMING",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791190800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791195300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-enter-force-36",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1791199200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "REVATI",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791277800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-enter-force-36",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791283800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "99DIVINE",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1791288000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "ove-lazuli",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791543900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "SEIJI ESPORTS",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791620100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1791687600,
    "end": 1791696600,
    "titleId": "apex",
@@ -23788,6 +30060,40 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1791708000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Cheeseburger",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791715200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 2",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Poker Face",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1791795600,
    "end": 1791806400,
    "titleId": "apex",
@@ -23896,6 +30202,620 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1791796200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "REVATI",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791803100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-lazuli",
+   "b": "99DIVINE",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1791809400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-murash-gaming",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791882000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "REVATI",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791887400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "ove-uwinks",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791893400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "99DIVINE",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1791968400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-please-not-hero-ban",
+   "b": "ove-varrel",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1791972600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "REVATI",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1791977100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "99DIVINE",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1791982200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Japan Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-uwinks",
+   "b": "ove-lazuli",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1792149300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "O2 Blast",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1792226400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1792308900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Poker Face",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1792314600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 3",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "ZANSIDE GAMING",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1792403100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Japan Stage 3 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "am-ove-99divine",
+   "score": [
+    4,
+    3
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/pKHw7tl_4Jc?t=4440"
+   ],
+   "bo": 7,
+   "jpEvent": true
+  },
+  {
+   "ts": 1792413900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Japan Stage 3 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-enter-force-36",
+   "score": [
+    4,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/pKHw7tl_4Jc?t=15246"
+   ],
+   "bo": 7,
+   "jpEvent": true
+  },
+  {
+   "ts": 1792487700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Japan Stage 3 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "am-ove-99divine",
+   "score": [
+    4,
+    2
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/CEbGW1zAJIo?t=2468"
+   ],
+   "bo": 7,
+   "jpEvent": true
+  },
+  {
+   "ts": 1792498200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Japan Stage 3 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-murash-gaming",
+   "score": [
+    4,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/CEbGW1zAJIo?t=12699"
+   ],
+   "bo": 7,
+   "jpEvent": true
+  },
+  {
+   "ts": 1792752600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "SEIJI ESPORTS",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1792821600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Cheeseburger",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1792923000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "レギュラーシーズン Week 4",
+   "tourText": "OWCS Korea Stage 3 - Regular Season - Week 4",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1793352900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 3 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Cheeseburger",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1793357400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 3 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1793431800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 3 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1793437200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 3 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Cheeseburger",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1793521800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 3 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1794032100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 3 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Falcons",
+   "score": [
+    4,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 7,
+   "jpEvent": false
+  },
+  {
+   "ts": 1794039900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 3 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    3,
+    4
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 7,
+   "jpEvent": false
+  },
+  {
+   "ts": 1794117600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 3 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    4,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 7,
+   "jpEvent": false
+  },
+  {
+   "ts": 1794129000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 3 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    1,
+    4
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports_jp/live"
+    }
+   ],
+   "vods": [],
+   "bo": 7,
+   "jpEvent": false
+  },
+  {
    "ts": 1794286800,
    "titleId": "lol",
    "eventId": "leagueoflegends:LCP/2027/Promotion",
@@ -23905,6 +30825,108 @@ window.EOSHI.live = {
    "type": null,
    "a": "fennel",
    "b": "Nothin'Here",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1794392400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Day 1",
+   "tourText": "OWCS Asia Stage 3 - Day 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-enter-force-36",
+   "b": "ove-zeta-division",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1794395100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Day 1",
+   "tourText": "OWCS Asia Stage 3 - Day 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "Team Falcons",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1794399300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Day 1",
+   "tourText": "OWCS Asia Stage 3 - Day 1",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-varrel",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1794476700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Stage 3 - Day 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-enter-force-36",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1794479700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Stage 3 - Day 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "T1",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1794483300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Day 2",
+   "tourText": "OWCS Asia Stage 3 - Day 2",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-zeta-division",
    "score": [
     0,
     3
@@ -23928,6 +30950,84 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 5
+  },
+  {
+   "ts": 1794557700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Day 3",
+   "tourText": "OWCS Asia Stage 3 - Day 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-murash-gaming",
+   "b": "The Gatos Guapos",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1794562500,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Day 3",
+   "tourText": "OWCS Asia Stage 3 - Day 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "ove-enter-force-36",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1794576000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Day 3",
+   "tourText": "OWCS Asia Stage 3 - Day 3",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1795158900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Main Bracket",
+   "tourText": "OWCS Asia Stage 3 - Main Bracket",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "T1",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/zuCeUMf19E4"
+   ],
+   "bo": 5,
+   "jpEvent": false
   },
   {
    "ts": 1795161600,
@@ -24146,6 +31246,60 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1795164600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Main Bracket",
+   "tourText": "OWCS Asia Stage 3 - Main Bracket",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "The Gatos Guapos",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/jJejOaVD-kY"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1795169100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Seeding Decider Match",
+   "tourText": "OWCS Asia Stage 3 - Seeding Decider Match",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/DyFuLxEd630"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
    "ts": 1795230000,
    "end": 1795240800,
    "titleId": "apex",
@@ -24362,6 +31516,33 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1795244400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "5-6th Match",
+   "tourText": "OWCS Asia Stage 3 - 5-6th Match",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "The Gatos Guapos",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/zRfL7LoT_c4"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
    "ts": 1795248000,
    "end": 1795258800,
    "titleId": "apex",
@@ -24468,6 +31649,60 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1795253400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Main Bracket",
+   "tourText": "OWCS Asia Stage 3 - Main Bracket",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/wOB674AC-ow"
+   ],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1795258800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Main Bracket",
+   "tourText": "OWCS Asia Stage 3 - Main Bracket",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    1,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/FJwh8or8PjU"
+   ],
+   "bo": 5,
+   "jpEvent": false
   },
   {
    "ts": 1795323600,
@@ -26128,6 +33363,56 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1795336200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Main Bracket",
+   "tourText": "OWCS Asia Stage 3 - Main Bracket",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Falcons",
+   "score": [
+    4,
+    2
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 7,
+   "jpEvent": false
+  },
+  {
+   "ts": 1795343400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
+   "stage": "Main Bracket",
+   "tourText": "OWCS Asia Stage 3 - Main Bracket",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    1,
+    4
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 7,
+   "jpEvent": false
   },
   {
    "ts": 1795410000,
@@ -27798,6 +35083,35 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1796191200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-varrel",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": false
+  },
+  {
    "ts": 1796194800,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan",
@@ -27828,6 +35142,35 @@ window.EOSHI.live = {
    ],
    "bo": 3,
    "jpEvent": true
+  },
+  {
+   "ts": 1796199600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "All Gamers",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": false
   },
   {
    "ts": 1796205600,
@@ -27861,6 +35204,64 @@ window.EOSHI.live = {
    ],
    "bo": 3,
    "jpEvent": true
+  },
+  {
+   "ts": 1796271600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Dallas Fuel",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1796280900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Twisted Minds",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": false
   },
   {
    "ts": 1796281200,
@@ -27962,6 +35363,35 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1796368500,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-varrel",
+   "b": "Team Liquid",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": false
+  },
+  {
    "ts": 1796379600,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan",
@@ -27993,6 +35423,35 @@ window.EOSHI.live = {
    ],
    "bo": 3,
    "jpEvent": true
+  },
+  {
+   "ts": 1796452200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": false
   },
   {
    "ts": 1796454000,
@@ -28060,6 +35519,64 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1796466600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Liquid",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
+   "ts": 1796470800,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Dallas Fuel",
+   "score": [
+    3,
+    0
+   ],
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
    "ts": 1796529600,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan",
@@ -28090,6 +35607,35 @@ window.EOSHI.live = {
    ],
    "bo": 3,
    "jpEvent": true
+  },
+  {
+   "ts": 1796535000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    2,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": false
   },
   {
    "ts": 1796540400,
@@ -28124,6 +35670,35 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1796543100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 5,
+   "jpEvent": false
+  },
+  {
    "ts": 1796547600,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan",
@@ -28155,6 +35730,35 @@ window.EOSHI.live = {
    ],
    "bo": 3,
    "jpEvent": true
+  },
+  {
+   "ts": 1796549700,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
+   "stage": null,
+   "tourText": "OWCS World Finals",
+   "tier": "S-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    3,
+    4
+   ],
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/ow_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ow_esports/live"
+    }
+   ],
+   "vods": [],
+   "bo": 7,
+   "jpEvent": false
   },
   {
    "ts": 1796936400,

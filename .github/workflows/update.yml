@@ -5,7 +5,7 @@ name: update
 
 on:
   schedule:
-    - cron: "7 * * * *"   # 毎時7分（UTC。日本時間でも毎時7分）
+    - cron: "17 * * * *"  # 毎時17分（UTC。日本時間でも毎時17分）。00分ちょうどは GitHub が混むので避ける
   workflow_dispatch: {}    # 手動実行ボタン
 
 permissions:

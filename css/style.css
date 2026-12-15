@@ -148,6 +148,7 @@ h2 a:hover { text-decoration: none; opacity: .75; }
 .tag.valorant { background: var(--val); }
 .tag.lol { background: var(--lol); color: #0b0b0d; }
 .tag.apex { background: #f0642a; }
+.tag.overwatch { background: #f99e1a; color: #0b0b0d; }
 .tag.note { background: var(--oshi); color: var(--oshi-ink); font-family: var(--jp); }
 .versus { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; }
 .side { display: flex; align-items: center; gap: 8px; min-width: 0; }
