@@ -426,6 +426,27 @@ for (const m of matches) if (!events[m.eventId]) events[m.eventId] = { id: m.eve
 // シーズンの開始日（タイトルごと）。lineup.json の starts があればそれ、なければ
 // そのシーズン年がページ名に入った大会（例 VCT/2027/...・LCP/2027/...）の最も早い開始日。
 // タイトルによって切り替わる時期が違う（VALORANT は12月の予選から翌年シーズン）ので自動で判定する。
+// 選手の配信チャンネル（Liquipedia の選手ページの Infobox の twitch=）。引退・所属なしは追っているチームのロスターに入らないので対象外
+{
+  const byWiki = {};
+  for (const p of playersOut) if (p.lpPage && teamsOut[p.teamId]) (byWiki[TITLE[teamsOut[p.teamId].titleId].wiki] = byWiki[TITLE[teamsOut[p.teamId].titleId].wiki] || []).push(p);
+  let n = 0;
+  for (const [wiki, ps] of Object.entries(byWiki)) {
+    const wt = await wikitextMany(wiki, [...new Set(ps.map((p) => p.lpPage.replace(/_/g, " ")))], AGE.roster * 8);
+    for (const p of ps) {
+      const t = wt[p.lpPage.replace(/_/g, " ")]?.text || "";
+      if (!/\{\{\s*Infobox player/i.test(t)) continue; // 曖昧さ回避ページなどは使わない
+      const get = (k) => ((t.match(new RegExp("\\|\\s*" + k + "\\s*=\\s*([^\\n|}]*)")) || [])[1] || "").trim();
+      if (/retired|inactive/i.test(get("status"))) continue;
+      const tw = get("twitch").replace(/^https?:\/\/(www\.)?twitch\.tv\//i, "").replace(/\/.*/, "");
+      if (/^[A-Za-z0-9_]{3,25}$/.test(tw)) { p.twitch = tw.toLowerCase(); n++; }
+      const yt = get("youtube");
+      if (yt) p.youtube = yt;
+    }
+  }
+  log(`twitch channels: ${n}`);
+}
+
 const seasonStarts = {};
 for (const [y, s] of Object.entries(LINEUP.seasons)) {
   seasonStarts[y] = {};

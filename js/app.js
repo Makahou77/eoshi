@@ -292,6 +292,35 @@
 
   // ---------- 画面：トップ（今週の試合） ----------
   // トップの一番上：配信中・今日の配信（なければ次に配信がある日）
+  // ---------- 配信中の選手（/api/live：Cloudflare 側で Twitch を確認） ----------
+  var LIVE = null; // null = まだ分からない / 使えない
+  function streamersHtml() {
+    if (!LIVE) return "";
+    var ids = state.players;
+    var rows = LIVE.map(function (x) { return { x: x, p: PLAYERS[x.player] }; })
+      .filter(function (r) { return r.p && TEAMS[r.p.teamId] && titleOk(TEAMS[r.p.teamId].titleId) && (!state.onlyOshi || ids.indexOf(r.p.id) >= 0 || oshiTeamIds().indexOf(r.p.teamId) >= 0); })
+      .sort(function (a, b) { return (ids.indexOf(b.p.id) >= 0) - (ids.indexOf(a.p.id) >= 0) || (oshiTeamIds().indexOf(b.p.teamId) >= 0) - (oshiTeamIds().indexOf(a.p.teamId) >= 0) || b.x.viewers - a.x.viewers; });
+    if (!rows.length) return "";
+    return '<div class="onair-sub is-live">配信中の選手</div><div class="streamers">' + rows.map(function (r) {
+      var t = TEAMS[r.p.teamId], on = ids.indexOf(r.p.id) >= 0;
+      return '<div class="streamer' + (on ? " is-oshi" : "") + '" style="--c:' + h(t.color) + '">' +
+        '<a class="who" href="#/player/' + h(r.p.id) + '"><span class="avatar sm" style="--c:' + h(t.color) + '">' + h(r.p.handle.charAt(0)) + "</span>" +
+        '<span><span class="t">' + h(r.p.handle) + (on ? ' <span class="star">推し</span>' : "") + '</span><span class="s">' + h(t.short) + " ・ " + h(TITLES[t.titleId].short) + (r.x.game && r.x.game !== TITLES[t.titleId].name ? " ・ " + h(r.x.game) : "") + " ・ " + h(r.x.viewers) + "人</span></span></a>" +
+        '<div class="ttl">' + h(r.x.title) + "</div>" +
+        '<a class="w-btn live" href="https://www.twitch.tv/' + h(r.x.login) + '" target="_blank" rel="noopener">▶ Twitch</a></div>';
+    }).join("") + "</div>";
+  }
+  function fetchLive() {
+    if (!window.fetch || location.protocol === "file:") return;
+    fetch("/api/live").then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      LIVE = j && j.ok ? j.live : null;
+      var el = document.getElementById("liveStreamers");
+      if (el) el.innerHTML = streamersHtml();
+    }).catch(function () {});
+  }
+  fetchLive();
+  setInterval(fetchLive, 120000);
+
   function onAirSection() {
     var today = dayKey(NOW);
     var withLinks = MATCHES.filter(function (m) { return titleOk(m.titleId) && watchLinks(m).length && (!state.onlyOshi || isOshiMatch(m)); });
@@ -310,6 +339,7 @@
         body = '<div class="onair-empty">配信の予定はまだ出ていません。組み合わせが決まりしだい、ここに出ます。</div>';
       }
     }
+    body = '<div id="liveStreamers">' + streamersHtml() + "</div>" + body;
     return '<section class="onair"><div class="onair-head"><span class="onair-badge' + (live.length ? " on" : "") + '">' + (live.length ? "ON AIR" : "TODAY") + '</span><h1>今日の配信</h1><span class="onair-date">' + md(NOW) + "</span></div>" + body + "</section>";
   }
 

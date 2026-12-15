@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T06:00:30.839Z",
+ "fetchedAt": "2026-12-15T06:12:04.701Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -572,7 +572,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "absol_dayo"
   },
   {
    "id": "valorant-eko",
@@ -592,7 +593,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "ekokr"
   },
   {
    "id": "valorant-ken",
@@ -612,7 +614,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "youtube": "@kenvlrt"
   },
   {
    "id": "valorant-syouta",
@@ -632,7 +635,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "syouta_fps",
+   "youtube": "@SyouTaa"
   },
   {
    "id": "valorant-yatsuka",
@@ -652,7 +657,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "y_tk_07",
+   "youtube": "@yatsuka_07"
   },
   {
    "id": "valorant-gyen",
@@ -672,7 +679,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "gyenow",
+   "youtube": "gyenow"
   },
   {
    "id": "valorant-lakia",
@@ -692,7 +701,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "lakiaone",
+   "youtube": "channel/UCm023prTGu7x0I6cseWplHw"
   },
   {
    "id": "valorant-minty",
@@ -712,7 +723,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "mintyjp",
+   "youtube": "channel/UCB_ymfGpf5eybqezKCEJqZA"
   },
   {
    "id": "valorant-popogachi",
@@ -732,7 +745,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "popogachi7",
+   "youtube": "channel/UCsI_QdKx_rFTykszXw3j-fg"
   },
   {
    "id": "valorant-suggest",
@@ -752,7 +767,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "suggest5811",
+   "youtube": "@suggest8746"
   },
   {
    "id": "valorant-ssees",
@@ -772,7 +789,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "ssees",
+   "youtube": "UCk_B0SdhfHAvLbSgSDJBU-Q"
   },
   {
    "id": "valorant-aace",
@@ -792,7 +811,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "aaceful",
+   "youtube": "@Aaceful"
   },
   {
    "id": "valorant-akame",
@@ -812,7 +833,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "akame_o3"
   },
   {
    "id": "valorant-clz",
@@ -832,7 +854,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "cluzqhi3",
+   "youtube": "@cluzqhi_3"
   },
   {
    "id": "valorant-meiy",
@@ -852,7 +876,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "meiy_vl",
+   "youtube": "Meiyzz"
   },
   {
    "id": "valorant-sugarz3ro",
@@ -872,7 +898,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "sugarz3ro",
+   "youtube": "sugarz3ro"
   },
   {
    "id": "lol-van-kim-seung-hoo",
@@ -912,7 +940,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "tpgns8829"
   },
   {
    "id": "lol-marble",
@@ -932,7 +961,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "marbleclz"
   },
   {
    "id": "lol-vsta",
@@ -952,7 +982,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "dhgytjd123"
   },
   {
    "id": "lol-kkkkkkkkk",
@@ -972,7 +1003,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "kxkxkx3"
   },
   {
    "id": "lol-ellim",
@@ -1112,7 +1144,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "razer041221"
   },
   {
    "id": "lol-fluid",
@@ -1232,7 +1265,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "yujin_lolad"
   },
   {
    "id": "lol-taiyaki",
@@ -1332,7 +1366,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "uwinks1234"
   },
   {
    "id": "lol-chico",
@@ -1367,7 +1402,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "reyzygg",
+   "youtube": "channel/UCKGgWsuwN93OOpuf07XvfcQ"
   },
   {
    "id": "apex-taida",
@@ -1382,7 +1419,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "taidaaaa_",
+   "youtube": "channel/UC7DDVL7ki4mZXtvEZzWx2MA"
   },
   {
    "id": "apex-lully",
@@ -1397,7 +1436,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "lullyru11",
+   "youtube": "@LullyRu11"
   },
   {
    "id": "apex-aochason",
@@ -1412,7 +1453,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "aochason"
   },
   {
    "id": "apex-wasaking",
@@ -1427,7 +1469,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "wasakingttv"
   },
   {
    "id": "apex-amejiman",
@@ -1442,7 +1485,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "amethystmsk"
   },
   {
    "id": "apex-sumiyoshii",
@@ -1457,7 +1501,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "sumiyoshii_7"
   },
   {
    "id": "apex-izzxxv",
@@ -1472,7 +1517,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "izzxxv"
   },
   {
    "id": "apex-nefudoll",
@@ -1487,7 +1533,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "nefudoll",
+   "youtube": "@NefuDoll"
   },
   {
    "id": "apex-983kuma",
@@ -1502,7 +1550,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "983kuma",
+   "youtube": "@983kuma3"
   },
   {
    "id": "apex-kuroton",
@@ -1517,7 +1567,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "kuroton",
+   "youtube": "channel/UCunhF0MSp5lHEEXw12bo6JQ"
   },
   {
    "id": "apex-maron",
@@ -1532,7 +1584,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "maronnv",
+   "youtube": "@Riddle_Maron"
   },
   {
    "id": "apex-yulariman",
@@ -1547,7 +1601,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "yulariman33",
+   "youtube": "@yulariman33"
   },
   {
    "id": "apex-xtsuvi",
@@ -1562,7 +1618,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "xtsuvi_",
+   "youtube": "@Xtsuvi-18"
   },
   {
    "id": "apex-peace",
@@ -1577,7 +1635,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "peace_tw",
+   "youtube": "@Peace17_"
   },
   {
    "id": "apex-chappy",
@@ -1592,7 +1652,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "chappy252525"
   },
   {
    "id": "apex-damadao",
@@ -1607,7 +1668,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "damadaooo",
+   "youtube": "@DAMADAO"
   },
   {
    "id": "apex-moyashii-9",
@@ -1622,7 +1685,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "moyashii9",
+   "youtube": "@myashii_9"
   },
   {
    "id": "apex-astrofrogyy",
@@ -1637,7 +1702,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "frogyy23"
   },
   {
    "id": "apex-hiromune",
@@ -1652,7 +1718,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "aaa_tama"
   },
   {
    "id": "apex-sho",
@@ -1667,7 +1734,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "sho_san__4",
+   "youtube": "@sho-shi_YouTube"
   },
   {
    "id": "apex-katsuking",
@@ -1682,7 +1751,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "katsuking_"
   },
   {
    "id": "apex-ienaga",
@@ -1697,7 +1767,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "ienaga25",
+   "youtube": "@IeNaGa25"
   },
   {
    "id": "apex-ail3is",
@@ -1712,7 +1784,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "ail3is__"
   },
   {
    "id": "apex-leah",
@@ -1727,7 +1800,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "rreaa_"
   },
   {
    "id": "apex-koron",
@@ -1742,7 +1816,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "korooonx"
   },
   {
    "id": "apex-onnelu",
@@ -1757,7 +1832,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "onnelu3yu",
+   "youtube": "@onnelu1019"
   },
   {
    "id": "apex-co2",
@@ -1772,7 +1849,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "co2_toa",
+   "youtube": "@co2_toa"
   },
   {
    "id": "apex-yukaf",
@@ -1787,7 +1866,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "iq200yukaf",
+   "youtube": "channel/UCdaGu5igJrhTBgi7rKSTLzA"
   },
   {
    "id": "apex-mike",
@@ -1802,7 +1883,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "immikeyyyz",
+   "youtube": "@ImMikeyyyz"
   },
   {
    "id": "apex-satuki",
@@ -1817,7 +1900,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "satuking_",
+   "youtube": "channel/UCTZpXjY6MIwH-7e03Un9U_g"
   },
   {
    "id": "apex-aqbajapan",
@@ -1832,7 +1917,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "aqba_japan_",
+   "youtube": "@@AQBA_JAPAN"
   },
   {
    "id": "apex-juxo",
@@ -1847,7 +1934,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "like_this_juzo"
   },
   {
    "id": "apex-lykq",
@@ -1862,7 +1950,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "lykq8don",
+   "youtube": "channel/UCt81WIkhkWl9u8eJqpa6wzw"
   },
   {
    "id": "apex-kanon",
@@ -1877,7 +1967,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "kawaiisek4i",
+   "youtube": "@叶望-kan0n"
   },
   {
    "id": "apex-yukaperodator",
@@ -1892,7 +1984,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "yukaperodator",
+   "youtube": "channel/UCM62B_7hp9RKawrKvCBEhOA"
   },
   {
    "id": "apex-saku",
@@ -1907,7 +2001,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "fps__saku",
+   "youtube": "@fps__saku"
   },
   {
    "id": "apex-miak",
@@ -1922,7 +2018,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "miaknightley"
   },
   {
    "id": "apex-kakigoori7",
@@ -1937,7 +2034,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "kakigoori7"
   },
   {
    "id": "apex-gavomk",
@@ -1952,7 +2050,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "gavom_k",
+   "youtube": "@gavom6788"
   },
   {
    "id": "apex-788",
@@ -1967,7 +2067,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "788w",
+   "youtube": "channel/UC93PrnqCV8UHb7Si3vHwztQ"
   },
   {
    "id": "apex-konpotq",
@@ -1982,7 +2084,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "konpotq",
+   "youtube": "@KonPotq77"
   },
   {
    "id": "apex-taniko",
@@ -1997,7 +2101,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "bdtaniko"
   },
   {
    "id": "apex-tano",
@@ -2027,7 +2132,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "imnaok1",
+   "youtube": "imnaoki--3932"
   },
   {
    "id": "apex-s0chan",
@@ -2042,7 +2149,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "s0chan_q",
+   "youtube": "@s0chan_q"
   },
   {
    "id": "apex-rost",
@@ -2057,7 +2166,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "rost33333",
+   "youtube": "@Rosty3"
   },
   {
    "id": "apex-meltstera",
@@ -2072,7 +2183,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "meltstera",
+   "youtube": "channel/UCLoc08wdh1sSWzQKy-kX6iQ"
   },
   {
    "id": "apex-acca",
@@ -2087,7 +2200,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "accavvip"
   },
   {
    "id": "apex-egoist",
@@ -2102,7 +2216,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "egoist222_",
+   "youtube": "@egoist2227"
   },
   {
    "id": "apex-euriece",
@@ -2117,7 +2233,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "euriece",
+   "youtube": "euriece"
   },
   {
    "id": "apex-4rufa",
@@ -2132,7 +2250,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "4rufq",
+   "youtube": "channel/UCxPTJ95UyyhY22w5u7L6V8w"
   },
   {
    "id": "apex-axis",
@@ -2147,7 +2267,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "axiss311",
+   "youtube": "@nnanakusa"
   },
   {
    "id": "apex-cinap",
@@ -2162,7 +2284,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "panic3213132321",
+   "youtube": "channel/UCFt_JfhhN2mmb0GfI0j-hcw"
   },
   {
    "id": "apex-jusna",
@@ -2177,7 +2301,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "jusna_",
+   "youtube": "channel/UCJmmLuCG7YVxMpbA7hWf-bQ"
   },
   {
    "id": "apex-obly",
@@ -2192,7 +2318,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "obly99",
+   "youtube": "channel/UCJ67yLP8f8HkM1g2dFOsE9g"
   },
   {
    "id": "apex-aimbot",
@@ -2207,7 +2335,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "e36aimbot",
+   "youtube": "@A1mbot6974"
   },
   {
    "id": "apex-ftyan",
@@ -2222,7 +2352,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "ftyaaaan",
+   "youtube": "c/FtyanN"
   },
   {
    "id": "apex-umichanloveti",
@@ -2237,7 +2369,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "umichanloveti",
+   "youtube": "channel/UCIFgDcYAhrBYYkHrW8aYr_A"
   },
   {
    "id": "apex-pinotr",
@@ -2252,7 +2386,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "pinotr_",
+   "youtube": "channel/UCrFKwK6gtVnsqoYJFcV6d_g"
   },
   {
    "id": "apex-wayachang",
@@ -2267,7 +2403,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "wayachang",
+   "youtube": "channel/UCWHd54SMln-krHRZwnZZMXg"
   },
   {
    "id": "apex-lible-ace",
@@ -2282,7 +2420,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "lible_ace3"
   },
   {
    "id": "apex-mo-mon",
@@ -2297,7 +2436,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "momon______",
+   "youtube": "channel/UC1ou6maC2LOYPvcbLlIxHMg"
   },
   {
    "id": "apex-5cg",
@@ -2312,7 +2453,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "5cgggg",
+   "youtube": "channel/UCdAiRHpYNx9NY59354F6qJA"
   },
   {
    "id": "apex-wqtagashi",
@@ -2327,7 +2470,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "wqtagashi_"
   },
   {
    "id": "apex-right",
@@ -2342,7 +2486,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "rightfeariess"
   },
   {
    "id": "apex-sizu",
@@ -2357,7 +2502,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "sizu3333",
+   "youtube": "@sizu333"
   },
   {
    "id": "apex-simubo",
@@ -2372,7 +2519,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "simuboo"
   },
   {
    "id": "apex-n1ght",
@@ -2387,7 +2535,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "fa_inkya"
   },
   {
    "id": "apex-inkya",
@@ -2402,7 +2551,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "fa_inkya",
+   "youtube": "@FA_inkya"
   },
   {
    "id": "apex-vicky",
@@ -2417,7 +2568,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "vlckq"
   },
   {
    "id": "apex-re1qz",
@@ -2432,7 +2584,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "re1qz1",
+   "youtube": "channel/UCd_o_nrKNnQO-M5gTOIzW6w"
   },
   {
    "id": "apex-kumaryu",
@@ -2447,7 +2601,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "kumaryu17"
   },
   {
    "id": "apex-fia",
@@ -2462,7 +2617,8 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "fiachan"
   },
   {
    "id": "apex-rye",
@@ -2477,7 +2633,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "ryedesu",
+   "youtube": "@Ry3W"
   },
   {
    "id": "apex-datch",
@@ -2492,7 +2650,9 @@ window.EOSHI.live = {
    "history": [],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "datch7",
+   "youtube": "@datch_YT"
   },
   {
    "id": "valorant-misaya",
@@ -2512,7 +2672,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "misaya_vl",
+   "youtube": "@misayadayo"
   },
   {
    "id": "valorant-kippei",
@@ -2532,7 +2694,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "kippei1",
+   "youtube": "@kippeival"
   },
   {
    "id": "valorant-yuran",
@@ -2552,7 +2716,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "yuran_jp"
   },
   {
    "id": "valorant-meteor",
@@ -2572,7 +2737,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "meteorvlrt"
   },
   {
    "id": "valorant-tenten",
@@ -2592,7 +2758,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "tentenvlrt",
+   "youtube": "@tentenvlrt4726"
   },
   {
    "id": "valorant-yoshiii",
@@ -2612,7 +2780,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "yoshiiivlr"
   },
   {
    "id": "valorant-jremy",
@@ -2632,7 +2801,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "jremybonk"
   },
   {
    "id": "valorant-dep",
@@ -2652,7 +2822,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "dep_ow",
+   "youtube": "@dep7090"
   },
   {
    "id": "valorant-brian",
@@ -2672,7 +2844,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "brianvlrt"
   },
   {
    "id": "valorant-pkm",
@@ -2692,7 +2865,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "youtube": "@Pkmfps"
   },
   {
    "id": "valorant-hals",
@@ -2712,7 +2886,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "halsblue666"
   },
   {
    "id": "valorant-joxjo",
@@ -2732,7 +2907,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "joxjovlrt",
+   "youtube": "UCqLR7JNmFwCF8tTg3zA-VIw"
   },
   {
    "id": "valorant-magnyi",
@@ -2772,7 +2949,8 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "jdt_muto"
   },
   {
    "id": "valorant-yutaro",
@@ -2792,7 +2970,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "yutarovlr",
+   "youtube": "@yutarovlr"
   },
   {
    "id": "valorant-honeybunny",
@@ -2812,7 +2992,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "honey_bunnytt",
+   "youtube": "@honeybunnytt"
   },
   {
    "id": "valorant-mrtenzouez",
@@ -2832,7 +3014,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "mrtenzouez",
+   "youtube": "@mrtenzouez2501"
   },
   {
    "id": "valorant-caedye",
@@ -2852,7 +3036,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "caedye_fps",
+   "youtube": "@Caedyefps"
   },
   {
    "id": "valorant-seoldam",
@@ -2872,7 +3058,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "seoldam99",
+   "youtube": "channel/UC1CYWToiYUgcvrHkmUf-UVw"
   },
   {
    "id": "valorant-xdll",
@@ -2892,7 +3080,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "xdll_vl",
+   "youtube": "@xdll3988"
   },
   {
    "id": "valorant-gray",
@@ -2952,7 +3142,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "tfyvlrt",
+   "youtube": "@thiefy9937"
   },
   {
    "id": "valorant-yamadatarono1",
@@ -2992,7 +3184,9 @@ window.EOSHI.live = {
    ],
    "devices": [],
    "settings": [],
-   "changes": []
+   "changes": [],
+   "twitch": "yamahamuliszt",
+   "youtube": "@yamahamuliszt"
   }
  ],
  "amateurs": [
