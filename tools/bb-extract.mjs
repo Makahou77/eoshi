@@ -27,7 +27,9 @@ async function one(id, url) {
     for (const r of rows) if (r[0] && r[1] && SETTING_KEYS.test(r[0])) settings.push({ field: FIELD[r[0]] || r[0], value: r[1] });
     break; // 最初の感度の表だけ（ビデオ設定・キー設定は載せない）
   }
-  return [id, { source: { url, label: "Better Buy", checkedAt: mod }, devices, settings }];
+  const siteTeam = txt((html.match(/>所属<\/t[dh]>\s*<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/) || ["", ""])[1]) || null; // サイト上の所属（古いことがある）
+  const siteGame = ((html.match(/<title>【([^】]+)】/) || [])[1]) || null; // 記事のゲーム（別人を拾っていないかの確認用）
+  return [id, { source: { url, label: "Better Buy", checkedAt: mod }, siteGame, siteTeam, devices, settings }];
 }
 const a = process.argv.slice(2), out = {};
 for (let i = 0; i < a.length; i += 2) { const [id, v] = await one(a[i], a[i + 1]); out[id] = v; await sleep(1500); }

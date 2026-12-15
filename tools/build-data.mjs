@@ -354,7 +354,7 @@ function membersOf(text, name) {
   if (i < 0) return [];
   const seg = text.slice(i, i + 3000).split(/\n\s*\|\s*\{\{Opponent\|/)[0];
   return [...seg.matchAll(/\{\{Person\|([^|}]*)([^}]*)\}\}/g)]
-    .filter((m) => m[1].trim() && !/type=staff|role=coach/.test(m[2]))
+    .filter((m) => m[1].trim() && !/type\s*=\s*staff|role\s*=\s*(coach|analyst|manager)|status\s*=\s*sub/i.test(m[2])) // コーチ・スタッフ・控えは入れない
     .map((m) => ({ handle: m[1].trim(), flag: ((m[2].match(/flag=(\w+)/) || [])[1] || null) }));
 }
 
