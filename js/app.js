@@ -624,7 +624,7 @@
   // 外部リンク（公式サイト・YouTube・X・Twitch）を小さなボタンで並べる
   function ytUrl(v) { return /^https?:/.test(v) ? v : "https://www.youtube.com/" + (/^(@|channel\/|c\/|user\/)/.test(v) ? v : "@" + v); }
   function extLinks(list) {
-    return list.length ? '<div class="ext-links">' + list.map(function (x) { return '<a class="ext ' + h(x.label === "公式サイト" ? "web" : x.label.toLowerCase()) + '" href="' + h(x.url) + '" target="_blank" rel="noopener">' + h(x.label) + " ↗</a>"; }).join("") + "</div>" : "";
+    return list.length ? '<div class="ext-links">' + list.map(function (x) { return '<a class="xlink ' + h(x.label === "公式サイト" ? "web" : x.label.toLowerCase()) + '" href="' + h(x.url) + '" target="_blank" rel="noopener">' + h(x.label) + " ↗</a>"; }).join("") + "</div>" : "";
   }
   function playerLinks(p) {
     var L = [];
