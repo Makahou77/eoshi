@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T09:25:35.945Z",
+ "fetchedAt": "2026-12-15T09:33:00.222Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -4175,7 +4175,8 @@ window.EOSHI.live = {
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan",
     "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
-   ]
+   ],
+   "last": "2026-10-20"
   },
   {
    "id": "am-ove-nyam-gaming",
@@ -4212,7 +4213,8 @@ window.EOSHI.live = {
    ],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
-   ]
+   ],
+   "last": "2026-05-14"
   },
   {
    "id": "am-ove-hayabusa-gaming",
@@ -4224,7 +4226,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
-   ]
+   ],
+   "last": "2026-05-13"
   },
   {
    "id": "am-ove-blue-bees",
@@ -4236,7 +4239,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
-   ]
+   ],
+   "last": "2026-05-14"
   },
   {
    "id": "am-ove-xenesis-e-sports",
@@ -4248,7 +4252,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
-   ]
+   ],
+   "last": "2026-05-13"
   },
   {
    "id": "am-ove-lostnever-gaming",
@@ -4261,7 +4266,8 @@ window.EOSHI.live = {
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan",
     "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
-   ]
+   ],
+   "last": "2026-08-30"
   },
   {
    "id": "am-ove-stomachache",
@@ -4273,7 +4279,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
-   ]
+   ],
+   "last": "2026-05-13"
   },
   {
    "id": "am-ove-revati",
@@ -4307,7 +4314,8 @@ window.EOSHI.live = {
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan",
     "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
-   ]
+   ],
+   "last": "2026-08-30"
   },
   {
    "id": "am-ove-congeries",
@@ -4319,7 +4327,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
-   ]
+   ],
+   "last": "2026-05-13"
   },
   {
    "id": "am-ove-oecu",
@@ -4331,7 +4340,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
-   ]
+   ],
+   "last": "2026-05-13"
   },
   {
    "id": "am-ove-ragestar",
@@ -4343,7 +4353,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
-   ]
+   ],
+   "last": "2026-05-13"
   },
   {
    "id": "am-ove-restart",
@@ -4355,7 +4366,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 1/Japan"
-   ]
+   ],
+   "last": "2026-05-14"
   },
   {
    "id": "am-ove-arise-project",
@@ -4367,7 +4379,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
-   ]
+   ],
+   "last": "2026-08-30"
   },
   {
    "id": "am-ove-ham-seed",
@@ -4379,7 +4392,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
-   ]
+   ],
+   "last": "2026-08-30"
   },
   {
    "id": "am-ove-la-suerte",
@@ -4391,7 +4405,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
-   ]
+   ],
+   "last": "2026-08-30"
   },
   {
    "id": "am-ove-rumor",
@@ -4403,7 +4418,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "Overwatch Champions Series/2026/Asia/Stage 3/Japan"
-   ]
+   ],
+   "last": "2026-08-29"
   },
   {
    "id": "am-val-雨のち晴れ",
@@ -4436,7 +4452,8 @@ window.EOSHI.live = {
    ],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-12-04"
   },
   {
    "id": "am-val-lft-tennns-team",
@@ -4469,7 +4486,8 @@ window.EOSHI.live = {
    ],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-12-04"
   },
   {
    "id": "am-val-iceplanetfuture",
@@ -4481,7 +4499,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-rescure-center",
@@ -4493,7 +4512,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-rescue-center",
@@ -4505,7 +4525,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-acris",
@@ -4517,7 +4538,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-qwqhegdgdew",
@@ -4529,7 +4551,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-big-j",
@@ -4541,7 +4564,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-team-lft",
@@ -4553,7 +4577,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-igzist-academy",
@@ -4565,7 +4590,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-ちゃったーず",
@@ -4577,7 +4603,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-fishing-gang",
@@ -4589,7 +4616,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-soleil-gaming",
@@ -4601,7 +4629,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-cr創造性開発",
@@ -4613,7 +4642,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-記念受験",
@@ -4625,7 +4655,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-nathan",
@@ -4637,7 +4668,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-osw",
@@ -4649,7 +4681,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-neo-prime-aegis-esports",
@@ -4661,7 +4694,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-吉川qbチャレンジャーズ",
@@ -4673,7 +4707,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-amoris-vega",
@@ -4685,7 +4720,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-raven",
@@ -4697,7 +4733,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-blue-ocean-gaming",
@@ -4709,7 +4746,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-どこのどいつ",
@@ -4721,7 +4759,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-crest-gaming-academy",
@@ -4733,7 +4772,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-vibe-for-win",
@@ -4745,7 +4785,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-ecs-e-sports",
@@ -4757,7 +4798,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-sovereign-japanese-team",
@@ -4769,7 +4811,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-jg-gap",
@@ -4781,7 +4824,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-oze",
@@ -4793,7 +4837,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-team-teshirogi",
@@ -4805,7 +4850,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-function-kyoto",
@@ -4817,7 +4863,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-next-innovation",
@@ -4829,7 +4876,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-sunflower-field",
@@ -4841,7 +4889,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-bounty-seekers",
@@ -4853,7 +4902,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-ping-diff",
@@ -4865,7 +4915,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-elafi",
@@ -4877,7 +4928,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-手つなぎエントリー",
@@ -4889,7 +4941,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-delight",
@@ -4901,7 +4954,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-reauth",
@@ -4913,7 +4967,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-gents",
@@ -4925,7 +4980,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-teamkonamon",
@@ -4937,7 +4993,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-fav-gaming-youth",
@@ -4949,7 +5006,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-whitefox",
@@ -4961,7 +5019,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-kirihana-academy",
@@ -4973,7 +5032,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-へべれけバニーホップ",
@@ -4985,7 +5045,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-nextナウマンゾウ",
@@ -4997,7 +5058,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-中卒ゲーミング",
@@ -5009,7 +5071,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-insomnia",
@@ -5021,7 +5084,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-amplify-peanuts-academy",
@@ -5033,7 +5097,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-the-weakest",
@@ -5045,7 +5110,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-carry-or-feed",
@@ -5057,7 +5123,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-pippi-wars",
@@ -5069,7 +5136,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-reiam",
@@ -5081,7 +5149,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-hal-gaming-pot",
@@ -5093,7 +5162,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-heroes-japanese-team",
@@ -5105,7 +5175,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-enjoy",
@@ -5117,7 +5188,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-もずくファイターズ",
@@ -5129,7 +5201,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-北海道大学esportsサークル",
@@ -5141,7 +5214,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-zzz-japanese-team",
@@ -5153,7 +5227,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-pxlarized",
@@ -5165,7 +5240,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-ガッポイコーポレーションdx",
@@ -5177,7 +5253,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-team-z-japanese-team",
@@ -5189,7 +5266,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-aura-gaming",
@@ -5201,7 +5279,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-team-friend",
@@ -5213,7 +5292,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-micarex",
@@ -5225,7 +5305,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-青春バスガイド",
@@ -5237,7 +5318,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-ワニワニふれあいランド",
@@ -5249,7 +5331,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-cat-aggression",
@@ -5261,7 +5344,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-熱血デイヨンッ",
@@ -5273,7 +5357,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-helix",
@@ -5285,7 +5370,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-nix-vision",
@@ -5297,7 +5383,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-fa-club",
@@ -5309,7 +5396,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-thirst-for-victory",
@@ -5321,7 +5409,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-fancy-esports",
@@ -5333,7 +5422,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-question-japanese-team",
@@ -5345,7 +5435,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-axelia-nova",
@@ -5357,7 +5448,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-ho-lu",
@@ -5369,7 +5461,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-八女学-in-pride",
@@ -5381,7 +5474,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-astreva",
@@ -5393,7 +5487,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-team-kamashi",
@@ -5405,7 +5500,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-mkc",
@@ -5417,7 +5513,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-setouchi-sparks",
@@ -5429,7 +5526,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-crazy-cats",
@@ -5441,7 +5539,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-22"
   },
   {
    "id": "am-val-unchain",
@@ -5453,7 +5552,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   },
   {
    "id": "am-val-ocs-hiroshima",
@@ -5465,7 +5565,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-28"
   },
   {
    "id": "am-val-team-seibi",
@@ -5477,7 +5578,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-29"
   },
   {
    "id": "am-val-wec-c",
@@ -5489,7 +5591,8 @@ window.EOSHI.live = {
    "members": [],
    "events": [
     "VCT/2027/Pacific/Kickoff/Japan"
-   ]
+   ],
+   "last": "2026-11-23"
   }
  ],
  "events": [

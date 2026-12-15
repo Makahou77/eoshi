@@ -67,9 +67,17 @@
   var AM = {};
   (L.amateurs || []).forEach(function (a) { AM[a.id] = a; });
   var amTeams = (L.amateurs || []).filter(function (a) { return a.active; }).map(function (a) {
-    return { id: a.id, titleId: a.titleId, name: a.name, short: a.short, color: "#8a8fa6", kind: "amateur", leagueId: null, lpPage: a.lpPage, members: a.members, history: [] };
+    return { id: a.id, titleId: a.titleId, name: a.name, short: a.short, color: "#8a8fa6", kind: "amateur", leagueId: null, lpPage: a.lpPage, members: a.members, last: a.last, history: [] };
   });
-  Object.keys(E.seasons).forEach(function (k) { E.seasons[k].teams = E.seasons[k].teams.concat(amTeams); });
+  // recent：そのタイトルの今のシーズン（開始日以降）に試合をしたか。チーム一覧にはこれだけ出す（ページと過去の試合は残す）
+  Object.keys(E.seasons).forEach(function (k) {
+    var S = E.seasons[k];
+    S.teams = S.teams.concat(amTeams.map(function (t) {
+      var sid = S.titleSeason[t.titleId];
+      var start = L.seasonStarts && L.seasonStarts[sid] && L.seasonStarts[sid][t.titleId];
+      return Object.assign({}, t, { recent: !start || (!!t.last && t.last >= start) });
+    }));
+  });
   function side(id) { return AM[id] && !AM[id].active ? AM[id].name : id; }
 
   E.events = L.events;

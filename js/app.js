@@ -481,8 +481,8 @@
       '<div class="toolbar">' + titleChips() + "</div>";
     SEASON.titles.filter(function (t) { return titleOk(t.id); }).forEach(function (t) {
       html += '<h2><a href="#/game/' + t.id + '"><span class="tag ' + t.id + '">' + h(t.short) + "</span> " + h(t.name) + " →</a> <span class=\"muted\" style=\"font-size:12px;font-weight:500\">" + h(seasonLabel(t.id)) + "</span></h2>" + teamsByLeague(t.id);
-      var am = SEASON.teams.filter(function (x) { return x.kind === "amateur" && x.titleId === t.id; });
-      if (am.length) html += '<div class="league-block"><div class="league-name">チャレンジャー <span class="muted" style="font-weight:500">本戦に出た・複数の大会に出たチーム</span></div><div class="grid">' + am.map(teamCard).join("") + "</div></div>";
+      var am = SEASON.teams.filter(function (x) { return x.kind === "amateur" && x.titleId === t.id && x.recent; });
+      if (am.length) html += '<div class="league-block"><div class="league-name">チャレンジャー <span class="muted" style="font-weight:500">本戦に出た・複数の大会に出たチームのうち、今シーズンに試合をしたチーム</span></div><div class="grid">' + am.map(teamCard).join("") + "</div></div>";
     });
     html += overseasSection();
     $app.innerHTML = html;
@@ -534,7 +534,7 @@
       '<a class="back" href="#/game/' + h(t.titleId) + '">← ' + h(ti.name) + "</a>" +
       '<section class="hero" style="--c:' + h(t.color) + '">' + crest(id, true) +
         '<div class="info"><h1>' + h(t.name) + '</h1><div class="sub"><span class="tag ' + t.titleId + '">' + h(ti.short) + "</span> " +
-        (t.kind === "amateur" ? '<span class="am-badge">チャレンジャー</span> 大会の記録から作ったページです' : h(lg ? lg.name : "") + " ・ " + h(seasonLabel(t.titleId))) + "</div>" +
+        (t.kind === "amateur" ? '<span class="am-badge">チャレンジャー</span> 大会の記録から作ったページです' + (t.recent ? "" : " ・ 今シーズンは試合なし" + (t.last ? "（最後の試合 " + h(t.last.replace(/-/g, "/")) + "）" : "")) : h(lg ? lg.name : "") + " ・ " + h(seasonLabel(t.titleId))) + "</div>" +
         (mine.some(function (m) { return m.br; }) ? brRecent(results, id) : '<div class="sub">直近' + results.length + "試合：" + rec[0] + "勝 " + rec[1] + "敗</div>") + "</div>" +
         oshiBtn("teams", id) + "</section>" +
       "<h2>所属選手</h2>" +

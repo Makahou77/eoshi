@@ -480,11 +480,14 @@ const out = {
   teams: teamsOut,
   players: playersOut,
   amateurs: Object.values(amateurs).map((a) => {
+    // 最後に試合をした日（日本時間の日付）。一覧に出すかは画面側で「今シーズンに出たか」で決める
+    const lastTs = matches.reduce((t, m) => (m.a === a.id || m.b === a.id || (m.lobby || []).some((o) => o.s === a.id) ? Math.max(t, m.ts) : t), 0);
+    const last = lastTs ? new Date((lastTs + 9 * 3600) * 1000).toISOString().slice(0, 10) : null;
     // 本戦に出た／2つ以上の大会に出たチームは「活動中」として簡易ページを作る
     const active = a.main || a.roots.size >= 2;
     let members = [];
     if (active) for (const r of a.roots) { const t = pageWikitext[TITLE[a.titleId].wiki + "|" + r]; if (t) { members = membersOf(t, a.name); if (members.length) break; } }
-    return { id: a.id, titleId: a.titleId, name: a.name, short: a.short || a.name.slice(0, 4), lpPage: a.lpPage, active, members, events: [...a.roots] };
+    return { id: a.id, titleId: a.titleId, name: a.name, short: a.short || a.name.slice(0, 4), lpPage: a.lpPage, active, members, events: [...a.roots], last };
   }),
   events: Object.values(events),
   matches
