@@ -254,7 +254,7 @@ for (const s of Object.values(LINEUP.seasons)) {
     const br = !!TITLE[titleId].br;
     for (const root of roots) {
       // 日本以外の大会は本体ページだけ（地域予選などの下位ページは見ない）
-      const subs = jpOnly ? [] : (await prefix(wiki, root + "/", 300, AGE.leagues)).filter((p) => !/\/(Statistics|Player Stats|Champion Stats)$/i.test(p));
+      const subs = jpOnly && !br ? [] : (await prefix(wiki, root + "/", 300, AGE.leagues)).filter((p) => !/\/(Statistics|Player Stats|Champion Stats)$/i.test(p));
       const pages = [root, ...subs];
       const wt = await wikitextMany(wiki, pages, AGE.events);
       const rootWt = wt[root]?.text || "";
@@ -384,9 +384,10 @@ for (const m of rawMatches.sort((a, b) => a.ts - b.ts)) {
   let n = 0;
   for (const x of brRaw) {
     const lobby = x.lobby.map((o) => ({ s: sideId(o, { ...x, br: true }), p: o.placement }));
-    if (x.jpOnly && !lobby.some((o) => teamsOut[o.s])) continue; // 海外大会は日本チームのいるロビーだけ
+    // 海外大会は日本チームのいるロビーだけ。出場チームが未定のロビー（決勝など）は残す
+    if (x.jpOnly && lobby.length && !lobby.some((o) => teamsOut[o.s])) continue;
     matches.push({ ts: x.ts, end: x.end, titleId: x.titleId, eventId: x.wiki + ":" + x.evPage, stage: x.header || x.sub || null,
-      br: true, maps: x.maps, finished: x.finished, lobby, a: null, b: null, score: null, result: null, streams: x.streams, vods: [], jpEvent: !x.jpOnly });
+      br: true, maps: x.maps, finished: x.finished, lobby, a: null, b: null, score: null, result: null, streams: x.streams, vods: [], jpEvent: !x.jpOnly || !lobby.length });
     n++;
   }
   matches.sort((p, q) => p.ts - q.ts);

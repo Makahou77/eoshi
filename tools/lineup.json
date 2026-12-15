@@ -142,6 +142,11 @@
           "prefix": "Apex Legends Global Series/2026/",
           "match": "/APAC North$"
         }
+      },
+      "watchEvents": {
+        "apex": [
+          "Apex Legends Global Series/2027/Championship"
+        ]
       }
     },
     "2027": {

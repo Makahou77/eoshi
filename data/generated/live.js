@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T05:52:05.079Z",
+ "fetchedAt": "2026-12-15T06:00:30.839Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -103,6 +103,11 @@ window.EOSHI.live = {
      "prefix": "Apex Legends Global Series/2026/",
      "match": "/APAC North$"
     }
+   },
+   "watchEvents": {
+    "apex": [
+     "Apex Legends Global Series/2027/Championship"
+    ]
    },
    "japanEvents": {
     "apex": [
@@ -215,7 +220,7 @@ window.EOSHI.live = {
   "2027": {
    "valorant": "2026-11-22",
    "lol": "2026-11-10",
-   "apex": null
+   "apex": "2027-01-28"
   }
  },
  "teams": {
@@ -4976,6 +4981,26 @@ window.EOSHI.live = {
    "sdate": "2026-08-21",
    "edate": "2026-09-13",
    "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2027/Championship",
+   "name": "ALGS: 2027 Championship",
+   "sdate": "2027-01-28",
+   "edate": "2027-01-31",
+   "tier": "1",
    "streams": [
     {
      "label": "Twitch",
@@ -26505,6 +26530,762 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": false
+  },
+  {
+   "ts": 1801108800,
+   "end": 1801119600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": false,
+   "lobby": [
+    {
+     "s": "Team Vision",
+     "p": null
+    },
+    {
+     "s": "RRQ",
+     "p": null
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": null
+    },
+    {
+     "s": "Crazy Thieves",
+     "p": null
+    },
+    {
+     "s": "PARIVISION",
+     "p": null
+    },
+    {
+     "s": "For Fun Esports",
+     "p": null
+    },
+    {
+     "s": "NRG",
+     "p": null
+    },
+    {
+     "s": "TOP",
+     "p": null
+    },
+    {
+     "s": "PXX",
+     "p": null
+    },
+    {
+     "s": "Seventh Letter Gaming",
+     "p": null
+    },
+    {
+     "s": "Aurora Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": null
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "All Gamers",
+     "p": null
+    },
+    {
+     "s": "Gen.G Citadel",
+     "p": null
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": null
+    },
+    {
+     "s": "Team WaR",
+     "p": null
+    },
+    {
+     "s": "ape-alternative-gaming",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
+   "ts": 1801108800,
+   "end": 1801119600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "C vs D",
+   "br": true,
+   "maps": 6,
+   "finished": false,
+   "lobby": [
+    {
+     "s": "Team Liquid",
+     "p": null
+    },
+    {
+     "s": "Wolves Esports",
+     "p": null
+    },
+    {
+     "s": "Team Falcons",
+     "p": null
+    },
+    {
+     "s": "Gaimin Gladiators",
+     "p": null
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": null
+    },
+    {
+     "s": "S8UL Esports",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "Stallions",
+     "p": null
+    },
+    {
+     "s": "Daylight Savings",
+     "p": null
+    },
+    {
+     "s": "CPR",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "Alliance",
+     "p": null
+    },
+    {
+     "s": "Sentinels",
+     "p": null
+    },
+    {
+     "s": "Geekay Esports",
+     "p": null
+    },
+    {
+     "s": "VK Gaming",
+     "p": null
+    },
+    {
+     "s": "Forged Wolves",
+     "p": null
+    },
+    {
+     "s": "Deep Cross Gaming",
+     "p": null
+    },
+    {
+     "s": "FFS",
+     "p": null
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": null
+    },
+    {
+     "s": "TLN Pirates",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
+   "ts": 1801123200,
+   "end": 1801134000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "B vs D",
+   "br": true,
+   "maps": 6,
+   "finished": false,
+   "lobby": [
+    {
+     "s": "Aurora Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": null
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "All Gamers",
+     "p": null
+    },
+    {
+     "s": "Gen.G Citadel",
+     "p": null
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": null
+    },
+    {
+     "s": "Team WaR",
+     "p": null
+    },
+    {
+     "s": "ape-alternative-gaming",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "Alliance",
+     "p": null
+    },
+    {
+     "s": "Sentinels",
+     "p": null
+    },
+    {
+     "s": "Geekay Esports",
+     "p": null
+    },
+    {
+     "s": "VK Gaming",
+     "p": null
+    },
+    {
+     "s": "Forged Wolves",
+     "p": null
+    },
+    {
+     "s": "Deep Cross Gaming",
+     "p": null
+    },
+    {
+     "s": "FFS",
+     "p": null
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": null
+    },
+    {
+     "s": "TLN Pirates",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
+   "ts": 1801123200,
+   "end": 1801134000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": false,
+   "lobby": [
+    {
+     "s": "Team Vision",
+     "p": null
+    },
+    {
+     "s": "RRQ",
+     "p": null
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": null
+    },
+    {
+     "s": "Crazy Thieves",
+     "p": null
+    },
+    {
+     "s": "PARIVISION",
+     "p": null
+    },
+    {
+     "s": "For Fun Esports",
+     "p": null
+    },
+    {
+     "s": "NRG",
+     "p": null
+    },
+    {
+     "s": "TOP",
+     "p": null
+    },
+    {
+     "s": "PXX",
+     "p": null
+    },
+    {
+     "s": "Seventh Letter Gaming",
+     "p": null
+    },
+    {
+     "s": "Team Liquid",
+     "p": null
+    },
+    {
+     "s": "Wolves Esports",
+     "p": null
+    },
+    {
+     "s": "Team Falcons",
+     "p": null
+    },
+    {
+     "s": "Gaimin Gladiators",
+     "p": null
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": null
+    },
+    {
+     "s": "S8UL Esports",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "Stallions",
+     "p": null
+    },
+    {
+     "s": "Daylight Savings",
+     "p": null
+    },
+    {
+     "s": "CPR",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
+   "ts": 1801195200,
+   "end": 1801206000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": false,
+   "lobby": [
+    {
+     "s": "Aurora Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": null
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "All Gamers",
+     "p": null
+    },
+    {
+     "s": "Gen.G Citadel",
+     "p": null
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": null
+    },
+    {
+     "s": "Team WaR",
+     "p": null
+    },
+    {
+     "s": "ape-alternative-gaming",
+     "p": null
+    },
+    {
+     "s": "Team Liquid",
+     "p": null
+    },
+    {
+     "s": "Wolves Esports",
+     "p": null
+    },
+    {
+     "s": "Team Falcons",
+     "p": null
+    },
+    {
+     "s": "Gaimin Gladiators",
+     "p": null
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": null
+    },
+    {
+     "s": "S8UL Esports",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "Stallions",
+     "p": null
+    },
+    {
+     "s": "Daylight Savings",
+     "p": null
+    },
+    {
+     "s": "CPR",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
+   "ts": 1801195200,
+   "end": 1801206000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "A vs D",
+   "br": true,
+   "maps": 6,
+   "finished": false,
+   "lobby": [
+    {
+     "s": "Team Vision",
+     "p": null
+    },
+    {
+     "s": "RRQ",
+     "p": null
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": null
+    },
+    {
+     "s": "Crazy Thieves",
+     "p": null
+    },
+    {
+     "s": "PARIVISION",
+     "p": null
+    },
+    {
+     "s": "For Fun Esports",
+     "p": null
+    },
+    {
+     "s": "NRG",
+     "p": null
+    },
+    {
+     "s": "TOP",
+     "p": null
+    },
+    {
+     "s": "PXX",
+     "p": null
+    },
+    {
+     "s": "Seventh Letter Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "Alliance",
+     "p": null
+    },
+    {
+     "s": "Sentinels",
+     "p": null
+    },
+    {
+     "s": "Geekay Esports",
+     "p": null
+    },
+    {
+     "s": "VK Gaming",
+     "p": null
+    },
+    {
+     "s": "Forged Wolves",
+     "p": null
+    },
+    {
+     "s": "Deep Cross Gaming",
+     "p": null
+    },
+    {
+     "s": "FFS",
+     "p": null
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": null
+    },
+    {
+     "s": "TLN Pirates",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
+   "ts": 1801270800,
+   "end": 1801281600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "Lower Bracket Semifinal",
+   "br": true,
+   "maps": 6,
+   "finished": false,
+   "lobby": [],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1801286100,
+   "end": 1801296900,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "Upper Bracket Final",
+   "br": true,
+   "maps": 6,
+   "finished": false,
+   "lobby": [],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1801301400,
+   "end": 1801312200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "Lower Bracket Final",
+   "br": true,
+   "maps": 6,
+   "finished": false,
+   "lobby": [],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1801372500,
+   "end": 1801390500,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 10,
+   "finished": false,
+   "lobby": [],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapeex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   }
  ]
 };
