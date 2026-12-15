@@ -341,7 +341,7 @@ window.EOSHI.live = {
    "titleId": "valorant",
    "name": "Crazy Raccoon",
    "short": "CR",
-   "color": "#e5397a",
+   "color": "#e8202a",
    "lpPage": "Crazy_Raccoon"
   },
   "dfm-lol": {
@@ -413,7 +413,7 @@ window.EOSHI.live = {
    "titleId": "apex",
    "name": "Crazy Thieves",
    "short": "CRT",
-   "color": "#e5397a",
+   "color": "#e8202a",
    "lpPage": "Crazy_Thieves"
   },
   "ove-crazy-raccoon": {
@@ -421,7 +421,7 @@ window.EOSHI.live = {
    "titleId": "overwatch",
    "name": "Crazy Raccoon",
    "short": "CR",
-   "color": "#e5397a",
+   "color": "#e8202a",
    "lpPage": "Crazy_Raccoon"
   },
   "ove-please-not-hero-ban": {
