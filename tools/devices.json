@@ -548,6 +548,486 @@
       ],
       "settings": [],
       "verifiedAt": "2026-12-15"
+    },
+    "valorant-absol": {
+      "source": {
+        "url": "https://better-buy.jp/absol-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-29"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO X SUPERLIGHT 2 WHITE"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "ふもコレ × Nachoneko"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE v2"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566K"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "fumo TRUTH Open Air"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "eDPI",
+          "value": "176"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.22"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "1.23"
+        },
+        {
+          "field": "ADS感度",
+          "value": "1"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "valorant-eko": {
+      "source": {
+        "url": "https://better-buy.jp/eko-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-29"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Razer Viper V3 Pro WHITE"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "ARTISAN 零"
+        },
+        {
+          "type": "キーボード",
+          "product": "SONY INZONE KBD-H75"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566X+"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "Corsair VOID RGB Elite Wireless"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "eDPI",
+          "value": "216"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.27"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "1"
+        },
+        {
+          "field": "Windows感度",
+          "value": "6"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "valorant-ken": {
+      "source": {
+        "url": "https://better-buy.jp/ken-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-22"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO X2 SUPERSTRIKE",
+          "sourceUrl": "https://gamingcat.jp/players/ken/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE v2",
+          "sourceUrl": "https://gamingcat.jp/players/ken/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "BenQ ZOWIE G-SR-SE",
+          "sourceUrl": "https://gamingcat.jp/players/ken/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566X+",
+          "sourceUrl": "https://gamingcat.jp/players/ken/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "Logicool G PRO X 2 LIGHTSPEED",
+          "sourceUrl": "https://gamingcat.jp/players/ken/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "eDPI",
+          "value": "224"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.28"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "1"
+        },
+        {
+          "field": "ADS感度",
+          "value": "1"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "note": "デバイスは GAMING CAT（2026-11-01 更新。後継機に差し替えて載せることがあるサイト）、感度は Better Buy（2026-06-22）"
+    },
+    "valorant-syouta": {
+      "source": {
+        "url": "https://better-buy.jp/syouta-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-29"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO X2 SUPERSTRIKE",
+          "sourceUrl": "https://gamingcat.jp/players/syouta/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-08-07"
+        },
+        {
+          "type": "キーボード",
+          "product": "Razer Huntsman V3 Pro",
+          "sourceUrl": "https://gamingcat.jp/players/syouta/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-08-07"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "Pulsar eS PD170",
+          "sourceUrl": "https://gamingcat.jp/players/syouta/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-08-07"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566X+",
+          "sourceUrl": "https://gamingcat.jp/players/syouta/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-08-07"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "fumo TRUTH Open Air",
+          "sourceUrl": "https://gamingcat.jp/players/syouta/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-08-07"
+        },
+        {
+          "type": "マイク",
+          "product": "HyperX QuadCast 2",
+          "sourceUrl": "https://gamingcat.jp/players/syouta/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-08-07"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "eDPI",
+          "value": "320"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.4"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "1"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "note": "デバイスは GAMING CAT（2026-08-07 更新。後継機に差し替えて載せることがあるサイト）、感度は Better Buy（2026-06-29）"
+    },
+    "valorant-yatsuka": {
+      "source": {
+        "url": "https://better-buy.jp/yatsuka-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-24"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Finalmouse UltralightX",
+          "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-10-01"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE+",
+          "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-10-01"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "Pulsar Meiy Glass MousePad",
+          "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-10-01"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566X+",
+          "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-10-01"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "SONY INZONE Buds（WF-G700N）",
+          "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-10-01"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "1600"
+        },
+        {
+          "field": "eDPI",
+          "value": "128"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "4000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.08"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "1"
+        },
+        {
+          "field": "ADS感度",
+          "value": "1"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "note": "デバイスは GAMING CAT（2026-10-01 更新。後継機に差し替えて載せることがあるサイト）、感度は Better Buy（2026-06-24）"
+    },
+    "apex-satuki": {
+      "source": {
+        "url": "https://better-buy.jp/satuki-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-09-06"
+      },
+      "devices": [
+        {
+          "type": "コントローラー",
+          "product": "Void Gaming FireBird Sense"
+        },
+        {
+          "type": "モニター",
+          "product": "SONY INZONE M10S"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "Bose QuietComfort 20"
+        },
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO X SUPERLIGHT WHITE"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "BenQ ZOWIE G-SR-SE Rouge"
+        },
+        {
+          "type": "キーボード",
+          "product": "SteelSeries Apex Pro Mini"
+        }
+      ],
+      "settings": [
+        {
+          "field": "視点感度（パッド）",
+          "value": "4"
+        },
+        {
+          "field": "ADS感度（パッド）",
+          "value": "1"
+        },
+        {
+          "field": "視点デッドゾーン",
+          "value": "なし"
+        },
+        {
+          "field": "移動デッドゾーン",
+          "value": "小"
+        },
+        {
+          "field": "振動",
+          "value": "オフ"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "sf6-momochi": {
+      "source": {
+        "url": "https://better-buy.jp/momochi-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-08-16"
+      },
+      "devices": [
+        {
+          "type": "アケコン",
+          "product": "Victrix レバーレス Pro FS-12"
+        },
+        {
+          "type": "コントローラー",
+          "product": "Victrix Pro BFG"
+        },
+        {
+          "type": "マイク",
+          "product": "SHURE SM7B"
+        }
+      ],
+      "settings": [],
+      "verifiedAt": "2026-12-15"
+    },
+    "sf6-higuchi": {
+      "source": {
+        "url": "https://better-buy.jp/higuchi-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-08-16"
+      },
+      "devices": [
+        {
+          "type": "アケコン",
+          "product": "AFG-controller"
+        }
+      ],
+      "settings": [],
+      "verifiedAt": "2026-12-15"
+    },
+    "sf6-menard": {
+      "source": {
+        "url": "https://better-buy.jp/menard-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-08-16"
+      },
+      "devices": [
+        {
+          "type": "コントローラー",
+          "product": "Tarantula 8k PC-MenaRD Edition"
+        }
+      ],
+      "settings": [],
+      "verifiedAt": "2026-12-15"
+    },
+    "apex-yukaf": {
+      "source": {
+        "url": "https://gamingcat.jp/players/yukaf/",
+        "label": "GAMING CAT",
+        "checkedAt": "2026-10-01"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Endgame Gear OP1w 4K v2",
+          "sourceUrl": "https://gamingcat.jp/players/yukaf/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-10-01"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE+",
+          "sourceUrl": "https://gamingcat.jp/players/yukaf/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-10-01"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "WALLHACK SkyPAD 3.0",
+          "sourceUrl": "https://gamingcat.jp/players/yukaf/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-10-01"
+        },
+        {
+          "type": "モニター",
+          "product": "SONY INZONE M10S",
+          "sourceUrl": "https://gamingcat.jp/players/yukaf/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-10-01"
+        }
+      ],
+      "settings": [],
+      "note": "デバイスは GAMING CAT（2026-10-01 更新。後継機に差し替えて載せることがあるサイト）、感度は Liquipedia",
+      "verifiedAt": "2026-12-15"
     }
   }
 }
