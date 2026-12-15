@@ -1,14 +1,15 @@
-# 1時間ごとに Liquipedia から取り直して、Cloudflare Pages（esports.makahou.jp）に公開する。
-# 必要な Secrets（リポジトリの Settings → Secrets and variables → Actions）
-#   EOSHI_CONTACT         … Liquipedia に名乗る連絡先（User-Agent に入る。サイトには出ない）
-#   CLOUDFLARE_API_TOKEN  … Cloudflare Pages の編集権限だけを持つ API トークン
-#   CLOUDFLARE_ACCOUNT_ID … Cloudflare のアカウント ID
+# 1時間ごとに Liquipedia から取り直して、データ（data/generated/live.js）をこのリポジトリに保存する。
+# Cloudflare Pages はこのリポジトリとつないであるので、保存されるたびに自動で公開し直す（API トークン不要）。
+# 必要な Secret：EOSHI_CONTACT（Liquipedia に名乗る連絡先。User-Agent に入る。サイトには出ない）
 name: update
 
 on:
   schedule:
     - cron: "7 * * * *"   # 毎時7分（UTC。日本時間でも毎時7分）
   workflow_dispatch: {}    # 手動実行ボタン
+
+permissions:
+  contents: write
 
 concurrency:
   group: update
@@ -37,41 +38,20 @@ jobs:
           EOSHI_CONTACT: ${{ secrets.EOSHI_CONTACT }}
         run: node tools/build-data.mjs
 
-      # 公開に失敗しても、取ったページは次回に使い回す
+      # 途中で失敗しても、取ったページは次回に使い回す
       - uses: actions/cache/save@v4
         if: always()
         with:
           path: tools/.cache
           key: lp-cache-${{ github.run_id }}
 
-      - name: 公開するファイルをまとめる
+      - name: データを保存（Cloudflare が自動で公開し直す）
         run: |
-          mkdir -p dist/data
-          cp -r index.html css js dist/
-          cp -r data/config.js data/live-adapter.js data/overseas.js data/generated dist/data/
-
-      # 値は出さずに、トークンとアカウント ID が噛み合っているかだけ確かめる
-      - name: Cloudflare の認証を確認
-        env:
-          T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          echo "トークンの長さ: ${#T} / 前後の空白: $([ "$T" = "$(echo "$T" | xargs)" ] && echo なし || echo あり)"
-          echo "アカウント ID の長さ: ${#A} / 前後の空白: $([ "$A" = "$(echo "$A" | xargs)" ] && echo なし || echo あり)"
-          V=$(curl -s -H "Authorization: Bearer $T" https://api.cloudflare.com/client/v4/user/tokens/verify)
-          echo "ユーザートークンとしての確認: $(echo "$V" | jq -c '{success, status: .result.status, errors: [.errors[]?.message]}')"
-          V2=$(curl -s -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/tokens/verify")
-          echo "アカウントトークンとしての確認: $(echo "$V2" | jq -c '{success, status: .result.status, errors: [.errors[]?.message]}')"
-          L=$(curl -s -H "Authorization: Bearer $T" https://api.cloudflare.com/client/v4/accounts)
-          echo "見えるアカウント数: $(echo "$L" | jq '.result | length') / 入れた ID が含まれる: $(echo "$L" | jq --arg a "$A" '[.result[]?.id] | index($a) != null')"
-          P=$(curl -s -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/pages/projects")
-          echo "Pages 一覧の取得: $(echo "$P" | jq -c '{success, errors: [.errors[]? | {code, message}]}')"
-
-      - name: Cloudflare Pages に公開
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          # 初回だけ：Pages のプロジェクトがなければ作る
-          npx --yes wrangler@4 pages project create eoshi --production-branch main || echo "（作成済み）"
-          npx --yes wrangler@4 pages deploy dist --project-name eoshi --branch main --commit-dirty=true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/generated/live.js
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "データ更新 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
+          # 手元からの push と重なったときに備えて、取り込み直してから送る
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

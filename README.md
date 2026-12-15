@@ -58,3 +58,9 @@ node tools/build-data.mjs --refresh  # 全部取り直す（parse は30秒に1�
 
 `localStorage` の `eoshi:v1` に保存（チーム・選手・タイトル絞り込み・推しだけ表示）。
 推し選手を登録すると、その選手の所属チームの試合も「推しの試合」として強調される。
+
+## 公開と自動更新
+
+- GitHub Actions（`.github/workflows/update.yml`）が毎時7分に Liquipedia から取り直し、`data/generated/live.js` をこのリポジトリに保存する。
+- Cloudflare Pages はこのリポジトリとつないであり、保存されるたびに自動で公開し直す（ビルドコマンド `sh tools/dist.sh`、出力 `dist`）。
+- 手元から push するときは、先に `git pull --rebase`（毎時のデータ更新コミットが入っているため）。
