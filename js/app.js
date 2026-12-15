@@ -303,12 +303,16 @@
     if (!rows.length) return "";
     var card = function (r) {
       var t = TEAMS[r.p.teamId], on = ids.indexOf(r.p.id) >= 0, ti = TITLES[t.titleId];
+      var tw = "https://www.twitch.tv/" + encodeURIComponent(r.x.login);
+      // 画像は Twitch のもの（本人のプロフィール画像・配信のサムネイル）。読めなければゲーム名のタグにする
+      var face = r.x.avatar ? '<img class="face" src="' + h(r.x.avatar) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'tag ' + h(t.titleId) + '\',textContent:\'' + h(ti.short) + '\'}))">' : '<span class="tag ' + h(t.titleId) + '">' + h(ti.short) + "</span>";
       return '<div class="streamer' + (on ? " is-oshi" : "") + '" style="--c:' + h(t.color) + '">' +
-        '<a class="who" href="#/player/' + h(r.p.id) + '"><span class="tag ' + h(t.titleId) + '">' + h(ti.short) + "</span>" +
+        (r.x.thumb ? '<a class="thumb" href="' + h(tw) + '" target="_blank" rel="noopener"><img src="' + h(r.x.thumb) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><span class="live-dot">LIVE</span></a>' : "") +
+        '<a class="who" href="#/player/' + h(r.p.id) + '">' + face +
         '<span><span class="t">' + h(r.p.handle) + (on ? ' <span class="star">推し</span>' : "") + '</span><span class="s">' + h(t.name) +
-        (r.x.game && r.x.game !== ti.name ? " ・ " + h(r.x.game) + "を配信中" : "") + " ・ " + h(r.x.viewers) + "人</span></span></a>" +
+        (r.x.game && ti.name.toLowerCase().indexOf(r.x.game.toLowerCase()) !== 0 && r.x.game.toLowerCase().indexOf(ti.name.toLowerCase()) !== 0 ? " ・ " + h(r.x.game) + "を配信中" : "") + " ・ " + h(r.x.viewers) + "人</span></span></a>" +
         '<div class="ttl">' + h(r.x.title) + "</div>" +
-        '<a class="w-btn live" href="https://www.twitch.tv/' + h(r.x.login) + '" target="_blank" rel="noopener">▶ Twitch</a></div>';
+        '<a class="w-btn live" href="' + h(tw) + '" target="_blank" rel="noopener">▶ Twitch</a></div>';
     };
     // ゲームごとに分ける（選手の所属タイトルで。並びはタイトルの順）
     var html = '<div class="onair-sub is-live">配信中の選手</div>';
@@ -652,7 +656,7 @@
   }
 
   function notFound(kind) {
-    $app.innerHTML = '<div class="empty">' + kind + 'が見つかりませんでした。編成が変わった可能性があります。<br><br><a class="btn" href="#/">今週の試合へ</a></div>';
+    $app.innerHTML = '<div class="empty">' + kind + 'が見つかりませんでした。編成が変わった可能性があります。<br><br><a class="btn" href="#/">ホームへ</a></div>';
   }
 
   // ---------- ヘッダー・ルーター ----------
@@ -687,7 +691,7 @@
       : r === "player" && PLAYERS[arg] ? "game-" + (TEAMS[PLAYERS[arg].teamId] || PLAYERS[arg]).titleId : "";
     var nav = document.getElementById("mainNav");
     nav.innerHTML =
-      '<a href="#/" data-nav="week">今週</a>' +
+      '<a href="#/" data-nav="week">ホーム</a>' +
       SEASON.titles.map(function (t) { return '<a href="#/game/' + t.id + '" data-nav="game-' + t.id + '">' + h(t.short) + "</a>"; }).join("") +
       '<a href="#/teams" data-nav="teams">チーム</a>' +
       '<a href="#/oshi" data-nav="oshi">推し<span class="oshi-count">' + ((state.teams.length + state.players.length) || "") + "</span></a>";

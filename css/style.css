@@ -340,3 +340,16 @@ table.rec td.unk { color: var(--dim); }
 .st-group { margin-bottom: 10px; }
 .st-head { font-weight: 800; font-size: 14px; margin: 6px 0; display: flex; align-items: center; gap: 6px; }
 .streamer .who .tag { flex: none; }
+/* 配信中の選手：Twitch のサムネイルとプロフィール画像 */
+.streamer .thumb { grid-column: 1 / -1; grid-row: 1; position: relative; display: block; aspect-ratio: 16 / 9; margin: -8px -10px 4px; overflow: hidden; background: #000; }
+.streamer .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.streamer .live-dot { position: absolute; left: 8px; top: 8px; font-family: var(--num); font-weight: 800; font-size: 11px; letter-spacing: .08em; padding: 1px 6px; background: #e8202a; color: #fff; }
+.streamer .face { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--c); }
+.streamer .thumb ~ .who { grid-row: 2; }
+.streamer .thumb ~ .w-btn { grid-row: 2; }
+.streamer .thumb ~ .ttl { grid-row: 3; }
+/* スマホでは配信中の選手を横に流す（縦に長くならないように） */
+@media (max-width: 640px) {
+  .streamers { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+  .streamer { scroll-snap-align: start; }
+}

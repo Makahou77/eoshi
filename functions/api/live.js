@@ -51,8 +51,20 @@ export async function onRequestGet({ request, env, waitUntil }) {
       if (r.status === 401) await cache.delete(new Request("https://cache.local/twitch-token"));
       if (!r.ok) throw new Error("streams " + r.status);
       for (const s of (await r.json()).data || []) {
-        live.push({ player: map[s.user_login.toLowerCase()], login: s.user_login, name: s.user_name, title: s.title, game: s.game_name, viewers: s.viewer_count, startedAt: s.started_at });
+        live.push({ player: map[s.user_login.toLowerCase()], login: s.user_login, name: s.user_name, title: s.title, game: s.game_name, viewers: s.viewer_count, startedAt: s.started_at,
+          // サムネイルは数分ごとに変わる。{width}x{height} を埋めて、キャッシュよけに時刻を付ける
+          thumb: (s.thumbnail_url || "").replace("{width}", "440").replace("{height}", "248") + "?t=" + Math.floor(Date.now() / 300000) });
       }
+    }
+    // プロフィール画像（配信者本人が Twitch に設定したもの）
+    for (let i = 0; i < live.length; i += 100) {
+      const q = new URLSearchParams();
+      for (const x of live.slice(i, i + 100)) q.append("login", x.login.toLowerCase());
+      const r = await fetch("https://api.twitch.tv/helix/users?" + q, { headers: { "Client-Id": env.TWITCH_CLIENT_ID, Authorization: "Bearer " + token } });
+      if (!r.ok) break;
+      const by = {};
+      for (const u of (await r.json()).data || []) by[u.login.toLowerCase()] = u.profile_image_url;
+      for (const x of live) if (by[x.login.toLowerCase()]) x.avatar = by[x.login.toLowerCase()];
     }
     const res = json({ ok: true, checkedAt: new Date().toISOString(), live });
     waitUntil(cache.put(key, res.clone()));
