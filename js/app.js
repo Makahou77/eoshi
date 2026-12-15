@@ -297,7 +297,7 @@
   // トップの一番上：配信中・今日の配信（なければ次に配信がある日）
   // ---------- 配信中の選手（/api/live：Cloudflare 側で Twitch を確認） ----------
   var LIVE = null; // null = まだ分からない / 使えない
-  var LIVE_TAB = "all";
+  var LIVE_TAB = null; // null = まだ選んでいない（推しが配信中なら「推し」、いなければ「すべて」）
   document.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("[data-livetab]");
     if (!b) return;
@@ -325,19 +325,27 @@
         '<div class="ttl">' + h(r.x.title) + "</div>" +
         '<a class="w-btn live" href="' + h(tw) + '" target="_blank" rel="noopener">▶ Twitch</a></div>';
     };
-    // ゲームごとのタブ（すべて／VALO 2／Apex 6…）。表示は1列の横スクロールだけなので、人数が多くても縦に長くならない
+    // タブ：すべて／推し（推し選手と推しチームのメンバー）／VALO 2／Apex 6…。表示は1列の横スクロールだけなので、人数が多くても縦に長くならない
+    // 推しチームと同じ名前のチーム（例：VALO の CR を推していれば、スト6・OW の Crazy Raccoon の選手も）も推し扱い
+    var oshiNames = oshiTeamIds().map(function (id) { return TEAMS[id] && TEAMS[id].name; }).filter(Boolean);
+    var isOshi = function (r) { return ids.indexOf(r.p.id) >= 0 || oshiTeamIds().indexOf(r.p.teamId) >= 0 || oshiNames.indexOf(TEAMS[r.p.teamId].name) >= 0; };
+    var hasOshi = ids.length || oshiTeamIds().length;
+    var nOshi = rows.filter(isOshi).length;
     var tabs = [{ id: "all", short: "すべて", n: rows.length }];
+    if (hasOshi) tabs.push({ id: "oshi", short: "推し", n: nOshi });
     SEASON.titles.forEach(function (ti) {
       var n = rows.filter(function (r) { return TEAMS[r.p.teamId].titleId === ti.id; }).length;
       if (n) tabs.push({ id: ti.id, short: ti.short, n: n });
     });
-    if (!tabs.some(function (x) { return x.id === LIVE_TAB; })) LIVE_TAB = "all";
-    var shown = LIVE_TAB === "all" ? rows : rows.filter(function (r) { return TEAMS[r.p.teamId].titleId === LIVE_TAB; });
+    var tab = LIVE_TAB || (nOshi ? "oshi" : "all");
+    if (!tabs.some(function (x) { return x.id === tab; })) tab = "all";
+    var shown = tab === "all" ? rows : tab === "oshi" ? rows.filter(isOshi) : rows.filter(function (r) { return TEAMS[r.p.teamId].titleId === tab; });
     var html = '<div class="onair-sub is-live">配信中の選手 <span class="muted">' + rows.length + "人</span></div>" +
       (tabs.length > 2 ? '<div class="st-tabs">' + tabs.map(function (x) {
-        return '<button type="button" class="st-tab' + (x.id === LIVE_TAB ? " on" : "") + '" data-livetab="' + h(x.id) + '">' + (x.id === "all" ? "" : '<span class="tag ' + h(x.id) + '">' + h(x.short) + "</span> ") + (x.id === "all" ? "すべて " : "") + x.n + "</button>";
+        var lab = x.id === "all" ? "すべて " : x.id === "oshi" ? '<span class="oshi-mark">推し</span> ' : '<span class="tag ' + h(x.id) + '">' + h(x.short) + "</span> ";
+        return '<button type="button" class="st-tab' + (x.id === tab ? " on" : "") + '" data-livetab="' + h(x.id) + '">' + lab + x.n + "</button>";
       }).join("") + "</div>" : "") +
-      '<div class="streamers">' + shown.map(card).join("") + "</div>";
+      (shown.length ? '<div class="streamers">' + shown.map(card).join("") + "</div>" : '<div class="onair-empty">推しは今は配信していません</div>');
     return html;
   }
   function fetchLive() {
