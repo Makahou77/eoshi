@@ -301,14 +301,24 @@
       .filter(function (r) { return r.p && TEAMS[r.p.teamId] && titleOk(TEAMS[r.p.teamId].titleId) && (!state.onlyOshi || ids.indexOf(r.p.id) >= 0 || oshiTeamIds().indexOf(r.p.teamId) >= 0); })
       .sort(function (a, b) { return (ids.indexOf(b.p.id) >= 0) - (ids.indexOf(a.p.id) >= 0) || (oshiTeamIds().indexOf(b.p.teamId) >= 0) - (oshiTeamIds().indexOf(a.p.teamId) >= 0) || b.x.viewers - a.x.viewers; });
     if (!rows.length) return "";
-    return '<div class="onair-sub is-live">配信中の選手</div><div class="streamers">' + rows.map(function (r) {
-      var t = TEAMS[r.p.teamId], on = ids.indexOf(r.p.id) >= 0;
+    var card = function (r) {
+      var t = TEAMS[r.p.teamId], on = ids.indexOf(r.p.id) >= 0, ti = TITLES[t.titleId];
       return '<div class="streamer' + (on ? " is-oshi" : "") + '" style="--c:' + h(t.color) + '">' +
-        '<a class="who" href="#/player/' + h(r.p.id) + '"><span class="avatar sm" style="--c:' + h(t.color) + '">' + h(r.p.handle.charAt(0)) + "</span>" +
-        '<span><span class="t">' + h(r.p.handle) + (on ? ' <span class="star">推し</span>' : "") + '</span><span class="s">' + h(t.short) + " ・ " + h(TITLES[t.titleId].short) + (r.x.game && r.x.game !== TITLES[t.titleId].name ? " ・ " + h(r.x.game) : "") + " ・ " + h(r.x.viewers) + "人</span></span></a>" +
+        '<a class="who" href="#/player/' + h(r.p.id) + '"><span class="tag ' + h(t.titleId) + '">' + h(ti.short) + "</span>" +
+        '<span><span class="t">' + h(r.p.handle) + (on ? ' <span class="star">推し</span>' : "") + '</span><span class="s">' + h(t.name) +
+        (r.x.game && r.x.game !== ti.name ? " ・ " + h(r.x.game) + "を配信中" : "") + " ・ " + h(r.x.viewers) + "人</span></span></a>" +
         '<div class="ttl">' + h(r.x.title) + "</div>" +
         '<a class="w-btn live" href="https://www.twitch.tv/' + h(r.x.login) + '" target="_blank" rel="noopener">▶ Twitch</a></div>';
-    }).join("") + "</div>";
+    };
+    // ゲームごとに分ける（選手の所属タイトルで。並びはタイトルの順）
+    var html = '<div class="onair-sub is-live">配信中の選手</div>';
+    SEASON.titles.forEach(function (ti) {
+      var rs = rows.filter(function (r) { return TEAMS[r.p.teamId].titleId === ti.id; });
+      if (!rs.length) return;
+      html += '<div class="st-group"><div class="st-head"><span class="tag ' + h(ti.id) + '">' + h(ti.short) + "</span> " + h(ti.name) + '<span class="muted">　' + rs.length + "人</span></div>" +
+        '<div class="streamers">' + rs.map(card).join("") + "</div></div>";
+    });
+    return html;
   }
   function fetchLive() {
     if (!window.fetch || location.protocol === "file:") return;
