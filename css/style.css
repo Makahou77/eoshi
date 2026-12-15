@@ -395,3 +395,4 @@ a.aff-shop:hover, a.aff-amz:hover { color: #fff; filter: none; text-decoration: 
 .aff-name:hover { text-decoration-color: currentColor; }
 /* PR 表示も本文になじむ控えめな文字に（白い帯はやめる） */
 .pr { display: block; background: none; color: var(--muted); font-size: 11px; font-weight: 500; padding: 0; margin: 0 0 8px; line-height: 1.6; }
+.gear-form { margin: 10px 0 0; font-size: 12px; } .gear-form a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; } .gear-form a:hover { color: #fff; }

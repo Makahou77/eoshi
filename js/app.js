@@ -597,12 +597,20 @@
     return "<td>" + h(x.checkedAt || "—") + "</td><td>" + src + "</td>";
   }
   // デバイス：Liquipedia の選手ページに書かれているもの（Apex の入力方式・コントローラー）だけ。推測では埋めない
+  // 情報提供のフォーム（Google フォーム）。ゲーム・選手名・所属を入れた状態で開く
+  function gearFormLink(p, titleId) {
+    var F = CFG.gearForm; if (!F) return "";
+    var t = TEAMS[p.teamId], ti = TITLES[titleId];
+    var q = [[F.game, ti ? ti.name : ""], [F.player, p.handle], [F.team, t ? t.name : (p.teamName || "")]]
+      .filter(function (x) { return x[0] && x[1]; }).map(function (x) { return "entry." + x[0] + "=" + encodeURIComponent(x[1]); }).join("&");
+    return '<p class="gear-form"><a href="' + h(F.url + "?usp=pp_url&" + q) + '" target="_blank" rel="noopener">この選手のデバイス・感度の情報を送る ↗</a></p>';
+  }
   function deviceBlock(p, titleId) {
     var inp = p.input ? '<dl class="facts"><dt>入力</dt><dd><b class="input-badge">' + h(p.input) + "</b></dd></dl>" : "";
     var dev = (p.devices || []).length ? deviceTable(p, titleId) : "";
     var set = (p.settings || []).length ? "<h3>感度・設定</h3>" + settingTable(p, titleId) : "";
-    if (!inp && !dev && !set) return '<div class="empty">Liquipedia に記載がありません。</div>';
-    return inp + dev + set + '<p class="small">' + (p.gearManual ? "手作業で調べて載せています（" + h(p.gearManual === true ? "" : p.gearManual.replace(/-/g, "/") + " 確認") + "）。" : "Liquipedia の選手ページに載っているものです。") + '「時点」は出典の情報がいつのものか（古いことがあります）。</p>';
+    if (!inp && !dev && !set) return '<div class="empty">まだ情報がありません。</div>' + gearFormLink(p, titleId);
+    return inp + dev + set + gearFormLink(p, titleId) + '<p class="small">' + (p.gearManual ? "手作業で調べて載せています（" + h(p.gearManual === true ? "" : p.gearManual.replace(/-/g, "/") + " 確認") + "）。" : "Liquipedia の選手ページに載っているものです。") + '「時点」は出典の情報がいつのものか（古いことがあります）。</p>';
   }
   function amazonLink(q) {
     return "https://www.amazon.co.jp/s?k=" + encodeURIComponent(String(q).replace(/[（(][^）)]*[）)]/g, " ").replace(/\s+/g, " ").trim()) + "&tag=" + encodeURIComponent(CFG.amazonTag);

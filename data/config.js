@@ -42,6 +42,12 @@ window.EOSHI_CONFIG = {
   // Amazon アソシエイトのトラッキングID（xxxxx-22 の形。リンクに入る公開の値）。空ならリンクを出さない
   amazonTag: "makahou-22",
 
+  // デバイス・感度の情報提供フォーム（Google フォーム）。番号は各質問の entry ID（事前入力に使う）
+  gearForm: {
+    url: "https://docs.google.com/forms/d/e/1FAIpQLSfG5CJgFJu9Nk2E23ljrR8lpIbO8GNrGnmi29RvCp_ZOnUdlg/viewform",
+    game: "944451397", player: "1519107294", team: "2009545352"
+  },
+
   // モック表示中は true（公開時に false）
   sampleMode: true,
 
