@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T15:27:34.135Z",
+ "fetchedAt": "2026-12-15T16:27:35.781Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -312,7 +312,25 @@ window.EOSHI.live = {
    "short": "ZETA",
    "color": "#d9d9d9",
    "lpPage": "ZETA_DIVISION",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://zetadivision.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ZETADIVISION"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/zetadivision"
+    },
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/zetadivision"
+    }
+   ]
   },
   "dfm-val": {
    "id": "dfm-val",
@@ -321,7 +339,21 @@ window.EOSHI.live = {
    "short": "DFM",
    "color": "#2f6fdb",
    "lpPage": "DetonatioN_FocusMe",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "http://team-detonation.net/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@DetonatioNGaming"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/team_detonation"
+    }
+   ]
   },
   "cr": {
    "id": "cr",
@@ -330,7 +362,21 @@ window.EOSHI.live = {
    "short": "CR",
    "color": "#e8202a",
    "lpPage": "Crazy_Raccoon",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "http://crazyraccoon.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCV3h-YCXiKiMmVupdknm73Q"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/crazyraccoon406"
+    }
+   ]
   },
   "ape-crazy-thieves": {
    "id": "ape-crazy-thieves",
@@ -339,7 +385,21 @@ window.EOSHI.live = {
    "short": "CRT",
    "color": "#e8202a",
    "lpPage": "Crazy_Thieves",
-   "org": "Crazy Raccoon"
+   "org": "Crazy Raccoon",
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://www.100thieves.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@100thieves"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/100T_Esports"
+    }
+   ]
   },
   "ove-crazy-raccoon": {
    "id": "ove-crazy-raccoon",
@@ -348,7 +408,21 @@ window.EOSHI.live = {
    "short": "CR",
    "color": "#e8202a",
    "lpPage": "Crazy_Raccoon",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://crazyraccoon.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCV3h-YCXiKiMmVupdknm73Q"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/crazyraccoon406"
+    }
+   ]
   },
   "ove-please-not-hero-ban": {
    "id": "ove-please-not-hero-ban",
@@ -357,7 +431,13 @@ window.EOSHI.live = {
    "short": "PNHB",
    "color": "#7c5cff",
    "lpPage": "Please_Not_Hero_Ban",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "X",
+     "url": "https://x.com/PNHB_OW"
+    }
+   ]
   },
   "ape-reignite": {
    "id": "ape-reignite",
@@ -366,7 +446,21 @@ window.EOSHI.live = {
    "short": "RIG",
    "color": "#ff4f6d",
    "lpPage": "REIGNITE",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://reignite.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCclJj-dtXX0-uIpFl3gGBHA"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/ReigniteJP"
+    }
+   ]
   },
   "ape-o2-esports": {
    "id": "ape-o2-esports",
@@ -375,7 +469,21 @@ window.EOSHI.live = {
    "short": "O2",
    "color": "#2ee6a6",
    "lpPage": "O2_esports",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://o2esports.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC1gSrFLw_pyxRVTpsJprcRA"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/O2e_official"
+    }
+   ]
   },
   "ape-fennel": {
    "id": "ape-fennel",
@@ -384,7 +492,21 @@ window.EOSHI.live = {
    "short": "FL",
    "color": "#22d3ff",
    "lpPage": "FENNEL",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://fennel-esports.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC-a4uAuNlxku2V_FEsOOsbQ"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/Fennel_Official"
+    }
+   ]
   },
   "ape-meteor": {
    "id": "ape-meteor",
@@ -393,7 +515,21 @@ window.EOSHI.live = {
    "short": "MTR",
    "color": "#22d3ff",
    "lpPage": "Meteor",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://me-teor.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCBLkl37OKNUBbkC89cCYR_g"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/Meteor_OA"
+    }
+   ]
   },
   "ape-unlimit": {
    "id": "ape-unlimit",
@@ -402,7 +538,21 @@ window.EOSHI.live = {
    "short": "UNL",
    "color": "#9be22e",
    "lpPage": "UNLIMIT",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://unlimit.games/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@UNLIMIT_UNL"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/UNLIMIT_UNL"
+    }
+   ]
   },
   "ape-kinotrope-club": {
    "id": "ape-kinotrope-club",
@@ -411,7 +561,25 @@ window.EOSHI.live = {
    "short": "KNC",
    "color": "#7c5cff",
    "lpPage": "KINOTROPE_Club",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://www.kinotropegaming.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCb-wepD2xlY5BKzUH1a_AKA"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/KINOTROPEgaming"
+    },
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/kinotropegaming_offcial"
+    }
+   ]
   },
   "ape-riddle-one": {
    "id": "ape-riddle-one",
@@ -420,7 +588,21 @@ window.EOSHI.live = {
    "short": "RID.1",
    "color": "#ffb020",
    "lpPage": "RIDDLE_ONE",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://riddle.info/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC5zj8qjErGl_peNOXmTyuzQ"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/RIDDLEORDER"
+    }
+   ]
   },
   "ape-syrale": {
    "id": "ape-syrale",
@@ -429,7 +611,17 @@ window.EOSHI.live = {
    "short": "SRL",
    "color": "#2ee6a6",
    "lpPage": "SYRALE",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://syrale.com/"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/SYRALE_KZM"
+    }
+   ]
   },
   "ape-team-function-kyoto": {
    "id": "ape-team-function-kyoto",
@@ -438,7 +630,25 @@ window.EOSHI.live = {
    "short": "FCN",
    "color": "#ffb020",
    "lpPage": "Team_Function_Kyoto",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://www.teamfunction.net/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ESP_Function"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/ESP_Function"
+    },
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/FunctionKyoto"
+    }
+   ]
   },
   "ape-xect": {
    "id": "ape-xect",
@@ -447,7 +657,17 @@ window.EOSHI.live = {
    "short": "XECT",
    "color": "#9be22e",
    "lpPage": "XECT",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://xect-esports.com/"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/XECS_SECTOR"
+    }
+   ]
   },
   "ape-zeta-division": {
    "id": "ape-zeta-division",
@@ -456,7 +676,25 @@ window.EOSHI.live = {
    "short": "ZETA",
    "color": "#2ee6a6",
    "lpPage": "ZETA_DIVISION",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://zetadivision.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCnt5hmHu3kLN-LLOuCgAQ2g"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/zetadivision"
+    },
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/jupiter_gg"
+    }
+   ]
   },
   "ape-white-grim-reaper": {
    "id": "ape-white-grim-reaper",
@@ -465,7 +703,21 @@ window.EOSHI.live = {
    "short": "WGR",
    "color": "#ffb020",
    "lpPage": "White_Grim_Reaper",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://whitegrimreaper.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@e-sportsteamWGR"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/wgr_official"
+    }
+   ]
   },
   "ape-kinotrope-gaming": {
    "id": "ape-kinotrope-gaming",
@@ -474,7 +726,25 @@ window.EOSHI.live = {
    "short": "KN",
    "color": "#ffb020",
    "lpPage": "KINOTROPE_gaming",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://www.kinotropegaming.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCb-wepD2xlY5BKzUH1a_AKA"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/KINOTROPEgaming"
+    },
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/kinotropegaming_offcial"
+    }
+   ]
   },
   "ape-noez-foxx": {
    "id": "ape-noez-foxx",
@@ -483,7 +753,21 @@ window.EOSHI.live = {
    "short": "NFX",
    "color": "#4f8cff",
    "lpPage": "NOEZ_FOXX",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://noezfoxx.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@NOEZFOXX"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/noezfoxx_jp"
+    }
+   ]
   },
   "ape-black-sheeps": {
    "id": "ape-black-sheeps",
@@ -492,7 +776,13 @@ window.EOSHI.live = {
    "short": "BLS",
    "color": "#4f8cff",
    "lpPage": "BLACK_Sheeps",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "X",
+     "url": "https://x.com/rakuten_apex"
+    }
+   ]
   },
   "ape-rrx": {
    "id": "ape-rrx",
@@ -501,7 +791,17 @@ window.EOSHI.live = {
    "short": "RRX",
    "color": "#7c5cff",
    "lpPage": "RRX",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@rrxofficial2024"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/RRX_REVERISE"
+    }
+   ]
   },
   "ape-riddle-zero": {
    "id": "ape-riddle-zero",
@@ -510,7 +810,21 @@ window.EOSHI.live = {
    "short": "RID.0",
    "color": "#ff2e88",
    "lpPage": "RIDDLE_ZERO",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://riddle.info/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC5zj8qjErGl_peNOXmTyuzQ"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/RIDDLEORDER"
+    }
+   ]
   },
   "ape-reject": {
    "id": "ape-reject",
@@ -519,7 +833,21 @@ window.EOSHI.live = {
    "short": "RC",
    "color": "#ff6b3d",
    "lpPage": "REJECT",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://reject.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/REJECTesports"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/RC_REJECT"
+    }
+   ]
   },
   "ape-enter-force-36": {
    "id": "ape-enter-force-36",
@@ -528,7 +856,21 @@ window.EOSHI.live = {
    "short": "E36",
    "color": "#ff2e88",
    "lpPage": "ENTER_FORCE.36",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://enterforce-36.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCiDjSKgFVfm2uiQB4-qAU3A"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/ENTERFORCE_36"
+    }
+   ]
   },
   "ape-tie": {
    "id": "ape-tie",
@@ -537,7 +879,21 @@ window.EOSHI.live = {
    "short": "TIE",
    "color": "#4f8cff",
    "lpPage": "TIE",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://tieclan.co.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@TIECLAN-2023"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/TIECLAN_"
+    }
+   ]
   },
   "ape-alternative-gaming": {
    "id": "ape-alternative-gaming",
@@ -546,7 +902,17 @@ window.EOSHI.live = {
    "short": "ALT",
    "color": "#ffb020",
    "lpPage": "Alternative_Gaming",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://alternativeplans.jp/"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/_ALTGAMING"
+    }
+   ]
   },
   "ape-lawsonticketxone": {
    "id": "ape-lawsonticketxone",
@@ -555,7 +921,21 @@ window.EOSHI.live = {
    "short": "LTX",
    "color": "#2ee6a6",
    "lpPage": "LawsonTicketXone",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://l-tike-xone.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@LawsonTicketXone"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/lawsonticketx"
+    }
+   ]
   },
   "ape-realize": {
    "id": "ape-realize",
@@ -564,7 +944,21 @@ window.EOSHI.live = {
    "short": "RLZ",
    "color": "#7c5cff",
    "lpPage": "REALIZE",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://realize-esports.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCg__cGP3tixig1o0Q5oDUWw"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/REALIZE_GO"
+    }
+   ]
   },
   "ape-reiga": {
    "id": "ape-reiga",
@@ -573,7 +967,21 @@ window.EOSHI.live = {
    "short": "REI",
    "color": "#22d3ff",
    "lpPage": "REIGA",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://reiga.net/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@REIGAesprots"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/REIGA_esports"
+    }
+   ]
   },
   "ape-red-rams": {
    "id": "ape-red-rams",
@@ -582,7 +990,17 @@ window.EOSHI.live = {
    "short": "RR",
    "color": "#e05cff",
    "lpPage": "RED_Rams",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@REDRams"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/rakuten_apex"
+    }
+   ]
   },
   "ove-varrel": {
    "id": "ove-varrel",
@@ -591,7 +1009,17 @@ window.EOSHI.live = {
    "short": "VL",
    "color": "#22d3ff",
    "lpPage": "VARREL",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://varrel.jp/"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/_VARREL"
+    }
+   ]
   },
   "ove-murash-gaming": {
    "id": "ove-murash-gaming",
@@ -600,7 +1028,21 @@ window.EOSHI.live = {
    "short": "MRG",
    "color": "#22d3ff",
    "lpPage": "MURASH_GAMING",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://murashgaming.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@MURASH_GAMING"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/MURASHeSports"
+    }
+   ]
   },
   "ove-enter-force-36": {
    "id": "ove-enter-force-36",
@@ -609,7 +1051,21 @@ window.EOSHI.live = {
    "short": "E36",
    "color": "#ff2e88",
    "lpPage": "ENTER_FORCE.36",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://enterforce-36.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCiDjSKgFVfm2uiQB4-qAU3A"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/ENTERFORCE_36"
+    }
+   ]
   },
   "ove-uwinks": {
    "id": "ove-uwinks",
@@ -618,7 +1074,13 @@ window.EOSHI.live = {
    "short": "UW",
    "color": "#ff2e88",
    "lpPage": "Uwinks",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "X",
+     "url": "https://x.com/U_winks_"
+    }
+   ]
   },
   "ove-lazuli": {
    "id": "ove-lazuli",
@@ -627,7 +1089,13 @@ window.EOSHI.live = {
    "short": "LAZ",
    "color": "#ff6b3d",
    "lpPage": "Lazuli",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "X",
+     "url": "https://x.com/lazuli_team"
+    }
+   ]
   },
   "ove-zeta-division": {
    "id": "ove-zeta-division",
@@ -636,7 +1104,25 @@ window.EOSHI.live = {
    "short": "ZETA",
    "color": "#2ee6a6",
    "lpPage": "ZETA_DIVISION",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://zetadivision.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCnt5hmHu3kLN-LLOuCgAQ2g"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/zetadivision"
+    },
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/jupiter_gg"
+    }
+   ]
   },
   "sf6-varrel": {
    "id": "sf6-varrel",
@@ -645,7 +1131,17 @@ window.EOSHI.live = {
    "short": "VL",
    "color": "#22d3ff",
    "lpPage": "VARREL",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://varrel.jp/"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/_VARREL"
+    }
+   ]
   },
   "sf6-good-8-squad": {
    "id": "sf6-good-8-squad",
@@ -654,7 +1150,21 @@ window.EOSHI.live = {
    "short": "G8S",
    "color": "#e05cff",
    "lpPage": "Good_8_Squad",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://good8squad.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC_MPE3ozA7mzJri76dzJQvw"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/good8squad"
+    }
+   ]
   },
   "sf6-crazy-raccoon": {
    "id": "sf6-crazy-raccoon",
@@ -663,7 +1173,21 @@ window.EOSHI.live = {
    "short": "CR",
    "color": "#ffb020",
    "lpPage": "Crazy_Raccoon",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://crazyraccoon.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCV3h-YCXiKiMmVupdknm73Q"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/crazyraccoon406"
+    }
+   ]
   },
   "sf6-saishunkan-sol-kumamoto": {
    "id": "sf6-saishunkan-sol-kumamoto",
@@ -672,7 +1196,17 @@ window.EOSHI.live = {
    "short": "SSK",
    "color": "#22d3ff",
    "lpPage": "Saishunkan_Sol_Kumamoto",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://saisys-esports.com/"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/saisys_esports"
+    }
+   ]
   },
   "sf6-riddle": {
    "id": "sf6-riddle",
@@ -681,7 +1215,21 @@ window.EOSHI.live = {
    "short": "RID",
    "color": "#4f8cff",
    "lpPage": "RIDDLE",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://riddle.info/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC5zj8qjErGl_peNOXmTyuzQ"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/RIDDLEORDER"
+    }
+   ]
   },
   "sf6-zeta-division": {
    "id": "sf6-zeta-division",
@@ -690,7 +1238,25 @@ window.EOSHI.live = {
    "short": "ZETA",
    "color": "#2ee6a6",
    "lpPage": "ZETA_DIVISION",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://zetadivision.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ZETADIVISION"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/zetadivision"
+    },
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/zetadivision"
+    }
+   ]
   },
   "sf6-detonation-focusme": {
    "id": "sf6-detonation-focusme",
@@ -699,7 +1265,21 @@ window.EOSHI.live = {
    "short": "DFM",
    "color": "#2ee6a6",
    "lpPage": "DetonatioN_FocusMe",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "http://team-detonation.net/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@DetonatioNFocusMe"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/team_detonation"
+    }
+   ]
   },
   "sf6-nagoya-oja": {
    "id": "sf6-nagoya-oja",
@@ -708,7 +1288,17 @@ window.EOSHI.live = {
    "short": "OJA",
    "color": "#22d3ff",
    "lpPage": "Nagoya_OJA",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://nagoyaoja.com/"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/Nagoya_OJA"
+    }
+   ]
   },
   "sf6-ibushigin": {
    "id": "sf6-ibushigin",
@@ -717,7 +1307,17 @@ window.EOSHI.live = {
    "short": "IBSG",
    "color": "#7c5cff",
    "lpPage": "IBUSHIGIN",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@IBUSHIGIN"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/ibsg_jp"
+    }
+   ]
   },
   "sf6-fav-gaming": {
    "id": "sf6-fav-gaming",
@@ -726,7 +1326,21 @@ window.EOSHI.live = {
    "short": "FAV",
    "color": "#ffb020",
    "lpPage": "FAV_gaming",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://www.favgaming.com"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCT6uPY-VtXHKpYesif3iNlA"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/fav_gaming"
+    }
+   ]
   },
   "sf6-reject": {
    "id": "sf6-reject",
@@ -735,7 +1349,21 @@ window.EOSHI.live = {
    "short": "RC",
    "color": "#ff6b3d",
    "lpPage": "REJECT",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://reject.jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@REJECTesports"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/rc_reject"
+    }
+   ]
   },
   "val-qt-dig": {
    "id": "val-qt-dig",
@@ -744,7 +1372,21 @@ window.EOSHI.live = {
    "short": "QTD",
    "color": "#7c5cff",
    "lpPage": "QT_DIG",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://qtdig.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@QT_DIG"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/QT_DIG"
+    }
+   ]
   },
   "val-reject": {
    "id": "val-reject",
@@ -753,7 +1395,21 @@ window.EOSHI.live = {
    "short": "RC",
    "color": "#ff6b3d",
    "lpPage": "REJECT",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://reject.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCBJOy5Y6vaY-TJid6BTq5Aw"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/RC_REJECT"
+    }
+   ]
   },
   "val-fennel": {
    "id": "val-fennel",
@@ -762,7 +1418,21 @@ window.EOSHI.live = {
    "short": "FL",
    "color": "#22d3ff",
    "lpPage": "FENNEL",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://fennel-esports.com/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC-a4uAuNlxku2V_FEsOOsbQ"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/Fennel_Official"
+    }
+   ]
   },
   "val-murash-gaming": {
    "id": "val-murash-gaming",
@@ -771,7 +1441,21 @@ window.EOSHI.live = {
    "short": "MRG",
    "color": "#22d3ff",
    "lpPage": "MURASH_GAMING",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "https://murashgaming.jp/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@MURASH_GAMING"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/MURASHeSports"
+    }
+   ]
   },
   "val-scarz": {
    "id": "val-scarz",
@@ -780,7 +1464,25 @@ window.EOSHI.live = {
    "short": "SZ",
    "color": "#e05cff",
    "lpPage": "SCARZ",
-   "org": null
+   "org": null,
+   "links": [
+    {
+     "label": "公式サイト",
+     "url": "http://www.scarz.net"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCYNCPFWvDZzhUSrZNWENEEA"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/SCARZ5"
+    },
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/scarz_official"
+    }
+   ]
   }
  },
  "players": [
@@ -4095,11 +4797,77 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "chappy",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "コントローラー",
+     "product": "Void Gaming GENESIS"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "視点感度（パッド）",
+     "value": "5"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ADS感度（パッド）",
+     "value": "1"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "レスポンスカーブ",
+     "value": "リニア"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "視点デッドゾーン",
+     "value": "なし"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "移動デッドゾーン",
+     "value": "小"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "デッドゾーン（詳細）",
+     "value": "0"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "入力範囲の限界",
+     "value": "1"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "反応曲線（詳細）",
+     "value": "0"
+    }
+   ],
    "changes": [],
    "twitch": "chappy252525",
-   "input": "パッド"
+   "input": "パッド",
+   "gearManual": "2026-12-16"
   },
   {
    "id": "apex-damadao",
@@ -4112,12 +4880,78 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "DAMADAO",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "コントローラー",
+     "product": "SONY DualSense Edge"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "視点感度（パッド）",
+     "value": "3"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ADS感度（パッド）",
+     "value": "3"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "レスポンスカーブ",
+     "value": "リニア"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "視点デッドゾーン",
+     "value": "なし"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "移動デッドゾーン",
+     "value": "小"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "デッドゾーン（詳細）",
+     "value": "0"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "入力範囲の限界",
+     "value": "1"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "反応曲線（詳細）",
+     "value": "0"
+    }
+   ],
    "changes": [],
    "twitch": "damadaooo",
    "youtube": "@DAMADAO",
-   "input": "パッド"
+   "input": "パッド",
+   "gearManual": "2026-12-16"
   },
   {
    "id": "apex-moyashii-9",
@@ -4130,12 +4964,78 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Moyashii_9",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "コントローラー",
+     "product": "Void Gaming FireBird Shock PS4"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "視点感度（パッド）",
+     "value": "4"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ADS感度（パッド）",
+     "value": "2"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "レスポンスカーブ",
+     "value": "リニア"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "視点デッドゾーン",
+     "value": "なし"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "移動デッドゾーン",
+     "value": "小"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "デッドゾーン（詳細）",
+     "value": "0"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "入力範囲の限界",
+     "value": "7"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "反応曲線（詳細）",
+     "value": "2"
+    }
+   ],
    "changes": [],
    "twitch": "moyashii9",
    "youtube": "@myashii_9",
-   "input": "パッド"
+   "input": "パッド",
+   "gearManual": "2026-12-16"
   },
   {
    "id": "apex-hiromune",
@@ -5863,11 +6763,77 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Acca",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "コントローラー",
+     "product": "Void Gaming GENESIS"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "視点感度（パッド）",
+     "value": "4"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ADS感度（パッド）",
+     "value": "2"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "レスポンスカーブ",
+     "value": "リニア"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "視点デッドゾーン",
+     "value": "なし"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "移動デッドゾーン",
+     "value": "小"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "デッドゾーン（詳細）",
+     "value": "0"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "入力範囲の限界",
+     "value": "1"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "反応曲線（詳細）",
+     "value": "0"
+    }
+   ],
    "changes": [],
    "twitch": "accavvip",
-   "input": "パッド"
+   "input": "パッド",
+   "gearManual": "2026-12-16"
   },
   {
    "id": "apex-egoist",
@@ -10337,11 +11303,91 @@ window.EOSHI.live = {
      "team": "QT DIG"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Razer Viper V4 Pro"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Logicool G PRO X3 SUPERSTRIKE"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウスパッド",
+     "product": "X-raypad Aqua Control Plus Mint Pink"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウスパッド",
+     "product": "ARTISAN NINJA FX Zero"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "キーボード",
+     "product": "Wooting 60HE(+)"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "モニター",
+     "product": "ASUS ROG Swift Pro PG248QP"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "DPI",
+     "value": "2800"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ゲーム内感度",
+     "value": "0.06"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "eDPI",
+     "value": "168"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ズーム感度",
+     "value": "0.7"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ADS感度",
+     "value": "0.601"
+    }
+   ],
    "changes": [],
    "twitch": "kippei1",
-   "youtube": "@kippeival"
+   "youtube": "@kippeival",
+   "gearManual": "2026-12-16"
   },
   {
    "id": "valorant-yuran",
@@ -10764,10 +11810,104 @@ window.EOSHI.live = {
      "team": "REJECT"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Razer Viper V3 Pro"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Pulsar X2 V2 鬼舞辻無惨"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウスパッド",
+     "product": "ARTISAN NINJA FX Hien"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "キーボード",
+     "product": "Wooting 80HE"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "キーボード",
+     "product": "Wooting 60HE(+)"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566K"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud III"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "DPI",
+     "value": "1600"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ゲーム内感度",
+     "value": "0.115"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "eDPI",
+     "value": "184"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ズーム感度",
+     "value": "0.8"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ADS感度",
+     "value": "1"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    }
+   ],
    "changes": [],
-   "twitch": "jremybonk"
+   "twitch": "jremybonk",
+   "gearManual": "2026-12-16"
   },
   {
    "id": "valorant-dep",
@@ -11271,9 +12411,75 @@ window.EOSHI.live = {
      "team": "FENNEL"
     }
    ],
-   "devices": [],
-   "settings": [],
-   "changes": []
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Razer Viper V3 Pro"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウスパッド",
+     "product": "Pulsar Meiy Glass Mousepad 2nd Edition"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "キーボード",
+     "product": "SteelSeries Apex Pro TKL"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ゲーム内感度",
+     "value": "0.216"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "eDPI",
+     "value": "172.8"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ズーム感度",
+     "value": "0.9"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ADS感度",
+     "value": "0.9"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    }
+   ],
+   "changes": [],
+   "gearManual": "2026-12-16"
   },
   {
    "id": "valorant-muto",
@@ -11997,9 +13203,47 @@ window.EOSHI.live = {
      "team": "SCARZ"
     }
    ],
-   "devices": [],
-   "settings": [],
-   "changes": []
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Razer Viper V4 Pro"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Razer Viper V3 Pro"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "キーボード",
+     "product": "Wooting 60HE(+)"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "DPI",
+     "value": "1600"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "eDPI",
+     "value": "160"
+    }
+   ],
+   "changes": [],
+   "gearManual": "2026-12-16"
   },
   {
    "id": "valorant-sacrifice",
@@ -12017,9 +13261,61 @@ window.EOSHI.live = {
      "team": "SCARZ"
     }
    ],
-   "devices": [],
-   "settings": [],
-   "changes": []
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Logicool G PRO X2 SUPERSTRIKE"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウスパッド",
+     "product": "Pulsar eS Saturn Pro"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "キーボード",
+     "product": "Wooting 60HE(+)"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2546"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "eDPI",
+     "value": "184"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ポーリングレート",
+     "value": "4000Hz"
+    }
+   ],
+   "changes": [],
+   "gearManual": "2026-12-16"
   },
   {
    "id": "valorant-thiefy",
@@ -12139,9 +13435,75 @@ window.EOSHI.live = {
      "team": "SCARZ"
     }
    ],
-   "devices": [],
-   "settings": [],
-   "changes": []
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Logicool G PRO X2 SUPERSTRIKE"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウスパッド",
+     "product": "Pulsar Meiy Glass Mousepad 2nd Edition"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "キーボード",
+     "product": "Wooting 60HE(+)"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ゲーム内感度",
+     "value": "0.13"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "eDPI",
+     "value": "104"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ズーム感度",
+     "value": "0.88"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ADS感度",
+     "value": "1"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ポーリングレート",
+     "value": "2000Hz"
+    }
+   ],
+   "changes": [],
+   "gearManual": "2026-12-16"
   },
   {
    "id": "valorant-yamahamu",
