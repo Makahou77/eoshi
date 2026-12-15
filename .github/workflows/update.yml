@@ -49,7 +49,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/generated/live.js
+          git add data/generated/live.js index.html
           if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
           git commit -m "データ更新 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
           # 手元からの push と重なったときに備えて、取り込み直してから送る

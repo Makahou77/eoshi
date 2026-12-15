@@ -607,3 +607,5 @@ await writeFile(join(ROOT, "data", "generated", "live.js"),
   "window.EOSHI = window.EOSHI || {};\nwindow.EOSHI.live = " + JSON.stringify(out, null, 1) + ";\n");
 log(`parse: 取得 ${stats.fetched} / キャッシュ ${stats.cached}`);
 log(`done: teams ${Object.keys(teamsOut).length}, players ${playersOut.length}, events ${out.events.length}, matches ${matches.length}`);
+// 読み込むファイルに版（?v=）を付け直す（ブラウザの古いキャッシュを使わせないため）
+{ const { stamp } = await import("./stamp.mjs"); await stamp(); }
