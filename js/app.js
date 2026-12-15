@@ -794,6 +794,7 @@
       (window.EOSHI.fetchedAt ? "<br>データ取得：" + h(fmtDateTime(J(new Date(window.EOSHI.fetchedAt)))) + "（日本時間）" : "");
   }
 
+  var LAST_PV = null; // 同じ画面の描き直し（推しボタンなど）ではページビューを送らない
   function route() {
     var parts = (location.hash.replace(/^#\/?/, "") || "").split("/");
     var r = parts[0] || "week";
@@ -815,6 +816,8 @@
       : r === "game" && TITLES[arg] ? TITLES[arg].name
       : { week: "", teams: "チーム", oshi: "推し" }[r] || "";
     document.title = (head ? head + "｜" : "") + CFG.siteNameLong + "｜" + CFG.tagline;
+    // Google アナリティクス：#/team/cr を /team/cr のページとして数える
+    if (typeof gtag === "function" && LAST_PV !== location.hash && (LAST_PV = location.hash) !== null) gtag("event", "page_view", { page_location: location.origin + "/" + location.hash.replace(/^#\/?/, ""), page_title: document.title });
   }
 
   document.addEventListener("click", function (e) {
