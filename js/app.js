@@ -328,16 +328,17 @@
     if (!rows.length) return "";
     var card = function (r) {
       var t = TEAMS[r.p.teamId], on = ids.indexOf(r.p.id) >= 0, ti = TITLES[t.titleId];
-      var tw = "https://www.twitch.tv/" + encodeURIComponent(r.x.login);
+      var yt = r.x.platform === "youtube";
+      var tw = r.x.url || "https://www.twitch.tv/" + encodeURIComponent(r.x.login);
       // 画像は Twitch のもの（本人のプロフィール画像・配信のサムネイル）。読めなければゲーム名のタグにする
       var face = r.x.avatar ? '<img class="face" src="' + h(r.x.avatar) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'tag ' + h(t.titleId) + '\',textContent:\'' + h(ti.short) + '\'}))">' : '<span class="tag ' + h(t.titleId) + '">' + h(ti.short) + "</span>";
       return '<div class="streamer' + (on ? " is-oshi" : "") + '" style="--c:' + h(t.color) + '">' +
         (r.x.thumb ? '<a class="thumb" href="' + h(tw) + '" target="_blank" rel="noopener"><img src="' + h(r.x.thumb) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><span class="live-dot">LIVE</span></a>' : "") +
         '<a class="who" href="#/player/' + h(r.p.id) + '">' + face +
         '<span><span class="t">' + h(r.p.handle) + (on ? ' <span class="star">推し</span>' : "") + '</span><span class="s">' + h(t.name) +
-        (r.x.game && ti.name.toLowerCase().indexOf(r.x.game.toLowerCase()) !== 0 && r.x.game.toLowerCase().indexOf(ti.name.toLowerCase()) !== 0 ? " ・ " + h(r.x.game) + "を配信中" : "") + " ・ " + h(r.x.viewers) + "人</span></span></a>" +
+        (r.x.game && ti.name.toLowerCase().indexOf(r.x.game.toLowerCase()) !== 0 && r.x.game.toLowerCase().indexOf(ti.name.toLowerCase()) !== 0 ? " ・ " + h(r.x.game) + "を配信中" : "") + (r.x.viewers ? " ・ " + h(r.x.viewers) + "人" : "") + "</span></span></a>" +
         '<div class="ttl">' + h(r.x.title) + "</div>" +
-        '<a class="w-btn live" href="' + h(tw) + '" target="_blank" rel="noopener">▶ Twitch</a></div>';
+        '<a class="w-btn live' + (yt ? " yt" : "") + '" href="' + h(tw) + '" target="_blank" rel="noopener">▶ ' + (yt ? "YouTube" : "Twitch") + '</a></div>';
     };
     // タブ：すべて／推し（推し選手と推しチームのメンバー）／VALO 2／Apex 6…。表示は1列の横スクロールだけなので、人数が多くても縦に長くならない
     var isOshi = function (r) { return ids.indexOf(r.p.id) >= 0 || oshiTeamIds().indexOf(r.p.teamId) >= 0; };

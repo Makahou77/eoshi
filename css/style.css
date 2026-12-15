@@ -410,3 +410,4 @@ a.aff-shop:hover, a.aff-amz:hover { color: #fff; filter: none; text-decoration: 
 .ext:hover { color: inherit; border-color: currentColor; }
 .ext.youtube:hover { color: #ff4e45; }
 .ext.twitch:hover { color: #a970ff; }
+.w-btn.live.yt { background: #ff0033; border-color: #ff0033; box-shadow: 0 0 10px #ff0033; }
