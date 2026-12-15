@@ -122,23 +122,38 @@
       "devices": [
         {
           "type": "マウス",
-          "product": "Logicool G PRO X SUPERLIGHT 2 WHITE"
-        },
-        {
-          "type": "マウスパッド",
-          "product": "HyperX Pulsefire Mat"
+          "product": "Logicool G PRO X2 SUPERSTRIKE",
+          "sourceUrl": "https://gamingcat.jp/players/clz/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
         },
         {
           "type": "キーボード",
-          "product": "HyperX Origins 2 Pro 65"
+          "product": "HyperX Origins 2 Pro 65",
+          "sourceUrl": "https://gamingcat.jp/players/clz/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "ARTISAN NINJA FX ゼロ 2000FUN 夜行",
+          "sourceUrl": "https://gamingcat.jp/players/clz/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
         },
         {
           "type": "モニター",
-          "product": "BenQ ZOWIE XL2586X"
+          "product": "BenQ ZOWIE XL2586X+",
+          "sourceUrl": "https://gamingcat.jp/players/clz/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
         },
         {
           "type": "ヘッドセット",
-          "product": "HyperX Cloud III"
+          "product": "HyperX Cloud III",
+          "sourceUrl": "https://gamingcat.jp/players/clz/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-01"
         }
       ],
       "settings": [
@@ -167,7 +182,8 @@
           "value": "6"
         }
       ],
-      "verifiedAt": "2026-12-15"
+      "verifiedAt": "2026-12-15",
+      "note": "デバイスは GAMING CAT（2026-11-01 更新。後継機に差し替えて載せることがあるサイト。マウスは VCJ 2026 Season Finals で使用と記載）、感度は Better Buy（2026-06-25）"
     },
     "valorant-meiy": {
       "source": {

@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T12:17:41.228Z",
+ "fetchedAt": "2026-12-15T12:55:00.385Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -1412,37 +1412,37 @@ window.EOSHI.live = {
    ],
    "devices": [
     {
-     "checkedAt": "2026-06-25",
-     "sourceUrl": "https://better-buy.jp/clz-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/clz/",
+     "sourceLabel": "GAMING CAT",
      "type": "マウス",
-     "product": "Logicool G PRO X SUPERLIGHT 2 WHITE"
+     "product": "Logicool G PRO X2 SUPERSTRIKE"
     },
     {
-     "checkedAt": "2026-06-25",
-     "sourceUrl": "https://better-buy.jp/clz-device/",
-     "sourceLabel": "Better Buy",
-     "type": "マウスパッド",
-     "product": "HyperX Pulsefire Mat"
-    },
-    {
-     "checkedAt": "2026-06-25",
-     "sourceUrl": "https://better-buy.jp/clz-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/clz/",
+     "sourceLabel": "GAMING CAT",
      "type": "キーボード",
      "product": "HyperX Origins 2 Pro 65"
     },
     {
-     "checkedAt": "2026-06-25",
-     "sourceUrl": "https://better-buy.jp/clz-device/",
-     "sourceLabel": "Better Buy",
-     "type": "モニター",
-     "product": "BenQ ZOWIE XL2586X"
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/clz/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マウスパッド",
+     "product": "ARTISAN NINJA FX ゼロ 2000FUN 夜行"
     },
     {
-     "checkedAt": "2026-06-25",
-     "sourceUrl": "https://better-buy.jp/clz-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/clz/",
+     "sourceLabel": "GAMING CAT",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2586X+"
+    },
+    {
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/clz/",
+     "sourceLabel": "GAMING CAT",
      "type": "ヘッドセット",
      "product": "HyperX Cloud III"
     }
