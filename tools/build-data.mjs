@@ -437,6 +437,8 @@ for (const [wiki, set] of Object.entries(evPages)) {
       id: wiki + ":" + p, titleId, lpPage: p, name: (ib.name || fallback || "").replace(/<br\s*\/?>/gi, " ").replace(/\s+/g, " ").trim(),
       sdate: /^\d{4}-\d{2}-\d{2}$/.test(ib.sdate) ? ib.sdate : null, edate: /^\d{4}-\d{2}-\d{2}$/.test(ib.edate) ? ib.edate : null,
       tier: ib.tier || null, streams,
+      // 公式サイトの日程（lineup.json の officialLinks に手で書いたリンク。中身は取りに行かない）
+      official: (LINEUP.officialLinks || {})[p.replace(/_/g, " ")] || null,
       upcoming: upcomingTours.filter((u) => u.wiki === wiki && u.page === p).map((u) => u.team)
     };
   }

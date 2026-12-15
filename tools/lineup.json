@@ -318,5 +318,11 @@
       }
     }
   },
-  "matchesSince": "2026-01-01"
+  "matchesSince": "2026-01-01",
+  "officialLinks": {
+    "Street Fighter League/Japan/2026": {
+      "label": "カプコン公式の日程・試合結果",
+      "url": "https://sf.esports.capcom.com/sfl2026/schedule/"
+    }
+  }
 }

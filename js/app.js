@@ -208,7 +208,9 @@
       return m.vods && m.vods.length ? '<div class="watch">' + m.vods.slice(0, 1).map(function (u) { return '<a class="w-btn vod" href="' + h(u) + '" target="_blank" rel="noopener">アーカイブ</a>'; }).join("") + "</div>" : "";
     }
     var ls = watchLinks(m);
-    return ls.length ? '<div class="watch">' + ls.map(function (x) { return '<a class="w-btn' + (st === "live" ? " live" : "") + '" href="' + h(x.url) + '" target="_blank" rel="noopener">▶ ' + h(x.label) + "</a>"; }).join("") + "</div>" : "";
+    var ev0 = EVENTS[m.eventId];
+    if (m.dateOnly && ev0 && ev0.official) ls = ls.concat([{ label: "時刻は公式で", url: ev0.official.url, official: true }]);
+    return ls.length ? '<div class="watch">' + ls.map(function (x) { return '<a class="w-btn' + (st === "live" ? " live" : "") + '" href="' + h(x.url) + '" target="_blank" rel="noopener">' + (x.official ? "" : "▶ ") + h(x.label) + "</a>"; }).join("") + "</div>" : "";
   }
 
   function matchList(list, opts, emptyText) {
@@ -467,7 +469,7 @@
     var streams = (ev.streams || []).map(function (s) {
       return s.url ? '<a class="btn" href="' + h(s.url) + '" target="_blank" rel="noopener">▶ ' + h(s.label) + "</a>"
                    : '<span class="btn disabled" title="URLは実データ取得時に入ります">▶ ' + h(s.label) + "</span>";
-    }).join("");
+    }).join("") + (ev.official ? '<a class="btn" href="' + h(ev.official.url) + '" target="_blank" rel="noopener">' + h(ev.official.label) + " ↗</a>" : "");
     $app.innerHTML =
       '<a class="back" href="#/game/' + h(ev.titleId) + '">← ' + h(t.name) + "</a>" +
       '<section class="hero" style="--c:' + h(t.color) + '"><div class="info">' +

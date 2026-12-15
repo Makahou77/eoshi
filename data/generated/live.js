@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T09:49:16.721Z",
+ "fetchedAt": "2026-12-15T10:00:33.312Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -6514,6 +6514,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@lolpacificen"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6534,6 +6535,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@official_LJL"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6554,6 +6556,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@official_LJL"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6574,6 +6577,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@lolpacificen"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6594,6 +6598,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@official_LJL"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6614,6 +6619,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@official_LJL"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6634,6 +6640,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UCENNtCRTPTdH_IGXs42LuHQ"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6645,6 +6652,7 @@ window.EOSHI.live = {
    "edate": "2026-06-21",
    "tier": "2",
    "streams": [],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6665,6 +6673,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@official_LJL"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6685,6 +6694,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@lolpacificen"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6705,6 +6715,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/lolesports"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6725,6 +6736,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@lolpacificen"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6745,6 +6757,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@official_LJL"
     }
    ],
+   "official": null,
    "upcoming": [
     "dfm-lol",
     "shg",
@@ -6769,6 +6782,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@official_LJL"
     }
    ],
+   "official": null,
    "upcoming": [
     "shg"
    ]
@@ -6791,6 +6805,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@official_LJL"
     }
    ],
+   "official": null,
    "upcoming": [
     "shg"
    ]
@@ -6813,6 +6828,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@VCTPacific"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6833,6 +6849,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/VALORANTjp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6853,6 +6870,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/VALORANTjp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6873,6 +6891,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@VCTPacific"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6884,6 +6903,7 @@ window.EOSHI.live = {
    "edate": "2026-04-26",
    "tier": "C-tier|liquipediatiertype=Qualifier",
    "streams": [],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6904,6 +6924,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/VALORANTjp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6924,6 +6945,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ewc"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6944,6 +6966,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/VALORANTjp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6964,6 +6987,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/VALORANTjp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6984,6 +7008,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@VCTPacific"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -6995,6 +7020,7 @@ window.EOSHI.live = {
    "edate": "2026-11-29",
    "tier": "B-Tier|liquipediatiertype=qualifier",
    "streams": [],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7015,6 +7041,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/VALORANTjp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7035,6 +7062,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@redbullesports"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7055,6 +7083,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@VCTPacific"
     }
    ],
+   "official": null,
    "upcoming": [
     "zeta",
     "cr",
@@ -7079,6 +7108,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/VALORANTjp"
     }
    ],
+   "official": null,
    "upcoming": [
     "zeta",
     "cr",
@@ -7103,6 +7133,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7114,6 +7145,7 @@ window.EOSHI.live = {
    "edate": "2026-02-22",
    "tier": "2",
    "streams": [],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7134,6 +7166,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports_jp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7154,6 +7187,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports_jp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7170,6 +7204,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7190,6 +7225,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports_jp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7210,6 +7246,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7230,6 +7267,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports_jp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7250,6 +7288,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports_jp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7270,6 +7309,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7290,6 +7330,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7310,6 +7351,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports_jp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7330,6 +7372,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports_jp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7350,6 +7393,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports_jp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7366,6 +7410,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7386,6 +7431,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7406,6 +7452,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/@ow_esports_jp"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7426,6 +7473,10 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/c/CapcomFightersJP"
     }
    ],
+   "official": {
+    "label": "カプコン公式の日程・試合結果",
+    "url": "https://sf.esports.capcom.com/sfl2026/schedule/"
+   },
    "upcoming": []
   },
   {
@@ -7446,6 +7497,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7466,6 +7518,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7486,6 +7539,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7506,6 +7560,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7526,6 +7581,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7546,6 +7602,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7566,6 +7623,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7586,6 +7644,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7606,6 +7665,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7626,6 +7686,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7646,6 +7707,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7666,6 +7728,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7686,6 +7749,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7706,6 +7770,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7726,6 +7791,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7746,6 +7812,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7766,6 +7833,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7786,6 +7854,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   },
   {
@@ -7806,6 +7875,7 @@ window.EOSHI.live = {
      "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
     }
    ],
+   "official": null,
    "upcoming": []
   }
  ],
