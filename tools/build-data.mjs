@@ -8,6 +8,7 @@ import { fileURLToPath } from "node:url";
 import { api, parseHtml, wikitextMany, prefix, stats } from "./lp.mjs";
 import { parseBracketMatches } from "./brackets.mjs";
 import { parseBrMatches, parseTeamMatchesWT } from "./br.mjs";
+import { parseGear } from "./gear.mjs";
 
 // どれくらい古くてよいか（秒）。試合は毎時、ロスター・大会情報は数時間おき
 // 手元での試し実行は EOSHI_AGE_SCALE=100 などで古いキャッシュを使い回せる
@@ -481,6 +482,10 @@ for (const m of matches) if (!events[m.eventId]) events[m.eventId] = { id: m.eve
         return { period: ym(from) + "〜" + (to ? ym(to) : ""), team };
       }).filter((x) => x.team);
       if (hs.length) { p.history = hs.reverse(); p.historyFull = true; }
+      // デバイスと感度（Hardware table / Mouse settings table / Controller settings table）
+      const gear = parseGear(t);
+      if (gear.devices.length) p.devices = gear.devices;
+      if (gear.settings.length) p.settings = gear.settings;
     }
   }
   log(`twitch channels: ${n}`);

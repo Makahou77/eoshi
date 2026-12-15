@@ -578,18 +578,16 @@
   }
   // デバイス：Liquipedia の選手ページに書かれているもの（Apex の入力方式・コントローラー）だけ。推測では埋めない
   function deviceBlock(p, titleId) {
-    var rows = [];
-    if (p.input) rows.push(["入力", '<b class="input-badge">' + h(p.input) + "</b>"]);
-    if (p.controller) rows.push(["コントローラー", h(p.controller)]);
-    var src = p.lpPage ? '<a href="' + h(lpUrl(titleId, p.lpPage)) + '" target="_blank" rel="noopener">Liquipedia</a>' : "Liquipedia";
-    if ((p.devices || []).length) return deviceTable(p, titleId);
-    if (!rows.length) return '<div class="empty">Liquipedia に記載がありません。</div>';
-    return '<dl class="facts">' + rows.map(function (r) { return "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>"; }).join("") + '</dl><p class="small">出典：' + src + "（選手ページ）</p>";
+    var inp = p.input ? '<dl class="facts"><dt>入力</dt><dd><b class="input-badge">' + h(p.input) + "</b></dd></dl>" : "";
+    var dev = (p.devices || []).length ? deviceTable(p, titleId) : "";
+    var set = (p.settings || []).length ? "<h3>感度・設定</h3>" + settingTable(p, titleId) : "";
+    if (!inp && !dev && !set) return '<div class="empty">Liquipedia に記載がありません。</div>';
+    return inp + dev + set + '<p class="small">Liquipedia の選手ページに載っているものです。「時点」はその情報がいつのものか（古いことがあります）。出典は本人の配信のコマンドなど。</p>';
   }
   function deviceTable(p, titleId) {
     var types = (CFG.deviceTypes || {})[titleId] || [];
     var hasAff = false;
-    var rows = types.map(function (type) {
+    var rows = types.filter(function (type) { return (p.devices || []).some(function (x) { return x.type === type; }); }).map(function (type) {
       var d = (p.devices || []).filter(function (x) { return x.type === type; })[0];
       var aff = "";
       if (d && d.affiliate) {
@@ -600,15 +598,15 @@
       return "<tr><th>" + h(type) + "</th>" + (d ? "<td>" + h(d.product) + aff + "</td>" : '<td class="unk">不明</td>') + srcCell(d) + "</tr>";
     }).join("");
     return (hasAff ? '<p class="pr">PR：このページの商品リンクには広告（アフィリエイト）を含みます。価格は各ストアでご確認ください。</p>' : "") +
-      '<div class="table-wrap"><table class="rec"><thead><tr><th>種別</th><th>製品</th><th>確認日</th><th>出典</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
+      '<div class="table-wrap"><table class="rec"><thead><tr><th>種別</th><th>製品</th><th>時点</th><th>出典</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
   }
   function settingTable(p, titleId) {
     var fields = (CFG.settingFields || {})[titleId] || [];
-    var rows = fields.map(function (f) {
+    var rows = fields.filter(function (f) { return (p.settings || []).some(function (x) { return x.field === f; }); }).map(function (f) {
       var s = (p.settings || []).filter(function (x) { return x.field === f; })[0];
       return "<tr><th>" + h(f) + "</th>" + (s ? "<td>" + h(s.value) + "</td>" : '<td class="unk">不明</td>') + srcCell(s) + "</tr>";
     }).join("");
-    return '<div class="table-wrap"><table class="rec"><thead><tr><th>項目</th><th>値</th><th>確認日</th><th>出典</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
+    return '<div class="table-wrap"><table class="rec"><thead><tr><th>項目</th><th>値</th><th>時点</th><th>出典</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
   }
   function viewPlayer(id) {
     var p = PLAYERS[id];
@@ -655,7 +653,7 @@
 
       "<h2>大会成績（チーム）</h2>" + eventRecordTable(teamKey) +
 
-      "<h2>デバイス</h2>" + deviceBlock(p, titleId) +
+      "<h2>デバイス・感度</h2>" + deviceBlock(p, titleId) +
 
       sourceNote(titleId, p.lpPage, p.handle);
   }

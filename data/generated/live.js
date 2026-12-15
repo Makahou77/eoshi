@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T10:34:58.942Z",
+ "fetchedAt": "2026-12-15T12:06:54.104Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -854,8 +854,66 @@ window.EOSHI.live = {
      "team": "DetonatioN FocusMe"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G PRO X SUPERLIGHT 2",
+     "checkedAt": "2024-10-15",
+     "sourceUrl": "https://nightbot.tv/t/gyenow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "Drunkdeer G65",
+     "checkedAt": "2024-10-15",
+     "sourceUrl": "https://nightbot.tv/t/gyenow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Apple EarPods",
+     "checkedAt": "2024-10-15",
+     "sourceUrl": "https://nightbot.tv/t/gyenow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2546K（240Hz）",
+     "checkedAt": "2024-10-15",
+     "sourceUrl": "https://nightbot.tv/t/gyenow/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2024-10-15",
+     "sourceUrl": "https://nightbot.tv/t/gyenow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "DPI",
+     "value": "1000",
+     "checkedAt": "2024-10-21",
+     "sourceUrl": "https://www.twitch.tv/gyenow",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.37",
+     "checkedAt": "2024-10-21",
+     "sourceUrl": "https://www.twitch.tv/gyenow",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "370",
+     "checkedAt": "2024-10-21",
+     "sourceUrl": "https://www.twitch.tv/gyenow",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
    "changes": [],
    "twitch": "gyenow",
    "youtube": "gyenow"
@@ -876,8 +934,52 @@ window.EOSHI.live = {
      "team": "DetonatioN FocusMe"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "ZOWIE EC2",
+     "checkedAt": "2021-12-01",
+     "sourceUrl": "https://www.twitch.tv/lakiaone",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "Razer Huntsman TE",
+     "checkedAt": "2021-12-01",
+     "sourceUrl": "https://www.twitch.tv/lakiaone",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud Alpha",
+     "checkedAt": "2021-12-01",
+     "sourceUrl": "https://www.twitch.tv/lakiaone",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2546K（240Hz）",
+     "checkedAt": "2021-12-01",
+     "sourceUrl": "https://www.twitch.tv/lakiaone",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "SteelSeries QcK Heavy",
+     "checkedAt": "2021-12-01",
+     "sourceUrl": "https://www.twitch.tv/lakiaone",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2021-12-01",
+     "sourceUrl": "https://www.twitch.tv/lakiaone",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
    "changes": [],
    "twitch": "lakiaone",
    "youtube": "channel/UCm023prTGu7x0I6cseWplHw"
@@ -898,8 +1000,52 @@ window.EOSHI.live = {
      "team": "DetonatioN FocusMe"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech GPRO X SUPERLIGHT 2",
+     "checkedAt": "2025-05-20",
+     "sourceUrl": "https://nightbot.tv/t/mintyjp/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "razer Huntsman V3 Pro",
+     "checkedAt": "2025-05-20",
+     "sourceUrl": "https://nightbot.tv/t/mintyjp/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Artisan 零 NINJAFX SOFT",
+     "checkedAt": "2025-05-20",
+     "sourceUrl": "https://nightbot.tv/t/mintyjp/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "1600",
+     "checkedAt": "2025-05-20",
+     "sourceUrl": "https://nightbot.tv/t/mintyjp/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.19",
+     "checkedAt": "2025-05-20",
+     "sourceUrl": "https://nightbot.tv/t/mintyjp/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "304",
+     "checkedAt": "2025-05-20",
+     "sourceUrl": "https://nightbot.tv/t/mintyjp/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "mintyjp",
    "youtube": "channel/UCB_ymfGpf5eybqezKCEJqZA"
@@ -965,7 +1111,29 @@ window.EOSHI.live = {
     }
    ],
    "devices": [],
-   "settings": [],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2024-12-12",
+     "sourceUrl": "https://youtu.be/Q0LGa-0kg8o&t=822",
+     "sourceLabel": "youtu.be"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.211",
+     "checkedAt": "2024-12-12",
+     "sourceUrl": "https://youtu.be/Q0LGa-0kg8o&t=822",
+     "sourceLabel": "youtu.be"
+    },
+    {
+     "field": "eDPI",
+     "value": "168.8",
+     "checkedAt": "2024-12-12",
+     "sourceUrl": "https://youtu.be/Q0LGa-0kg8o&t=822",
+     "sourceLabel": "youtu.be"
+    }
+   ],
    "changes": [],
    "twitch": "ssees",
    "youtube": "UCk_B0SdhfHAvLbSgSDJBU-Q"
@@ -1008,8 +1176,87 @@ window.EOSHI.live = {
      "team": "Crazy Raccoon"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "logitech G PRO X SUPERLIGHT",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "キーボード",
+     "product": "CORSAIR K70 TKL",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "AZLA AZEL EDITION G",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "モニター",
+     "product": "BenQ XL2566K（240Hz）",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ZOWIE G-SR-SE",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "DPI",
+     "value": "400",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.35",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "eDPI",
+     "value": "140",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "0.7",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "1000Hz",
+     "checkedAt": "2023-04-01",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "twitch": "akame_o3"
   },
@@ -1051,8 +1298,80 @@ window.EOSHI.live = {
      "team": "Crazy Raccoon"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Razer Viper V3 Pro",
+     "checkedAt": "2024-09-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "Wooting 60HE",
+     "checkedAt": "2024-09-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Shure SE846",
+     "checkedAt": "2024-09-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2566K（360Hz）",
+     "checkedAt": "2024-09-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Pulsar Superglide 2",
+     "checkedAt": "2024-09-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2024-09-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2024-12-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.27",
+     "checkedAt": "2024-12-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "216",
+     "checkedAt": "2024-12-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "4000Hz",
+     "checkedAt": "2024-12-02",
+     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "meiy_vl",
    "youtube": "Meiyzz"
@@ -1090,8 +1409,59 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Phony",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud Earbuds",
+     "checkedAt": "2022-11-18",
+     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "type": "コントローラー",
+     "product": "Microsoft Xbox",
+     "checkedAt": "2022-11-18",
+     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
+     "sourceLabel": "streamelements.com"
+    }
+   ],
+   "settings": [
+    {
+     "field": "視点感度（パッド）",
+     "value": "4",
+     "checkedAt": "2022-11-18",
+     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "3",
+     "checkedAt": "2022-11-18",
+     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Classic",
+     "checkedAt": "2022-11-18",
+     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "None",
+     "checkedAt": "2022-11-18",
+     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "field": "移動デッドゾーン",
+     "value": "Small",
+     "checkedAt": "2022-11-18",
+     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
+     "sourceLabel": "streamelements.com"
+    }
+   ],
    "changes": [],
    "twitch": "phonyhead",
    "youtube": "channel/UCg4RRJVz0P1dson_mR4zV3w",
@@ -1108,8 +1478,38 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Genburten",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "ヘッドセット",
+     "product": "HyperX Earbuds",
+     "checkedAt": "2021-06-27",
+     "sourceUrl": "https://www.twitch.tv/genburten/about",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2546k",
+     "checkedAt": "2021-06-27",
+     "sourceUrl": "https://www.twitch.tv/genburten/about",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "コントローラー",
+     "product": "Battle Beaver PS4（Smart Bumpers）",
+     "checkedAt": "2021-06-27",
+     "sourceUrl": "https://www.twitch.tv/genburten/about",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2021-06-27",
+     "sourceUrl": "https://www.twitch.tv/genburten/about",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
    "changes": [],
    "twitch": "genburten",
    "youtube": "channel/UCvbsmO-lljcY5IEBFcpv6lA",
@@ -1126,8 +1526,59 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Koyful",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "コントローラー",
+     "product": "Battle Beaver PS4",
+     "checkedAt": "2024-02-22",
+     "sourceUrl": "https://streamelements.com/koyful/commands",
+     "sourceLabel": "streamelements.com"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1680×1050",
+     "checkedAt": "2024-02-22",
+     "sourceUrl": "https://streamelements.com/koyful/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "field": "視点感度（パッド）",
+     "value": "4",
+     "checkedAt": "2024-02-22",
+     "sourceUrl": "https://streamelements.com/koyful/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "3",
+     "checkedAt": "2024-02-22",
+     "sourceUrl": "https://streamelements.com/koyful/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Linear",
+     "checkedAt": "2024-02-22",
+     "sourceUrl": "https://streamelements.com/koyful/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "None",
+     "checkedAt": "2024-02-22",
+     "sourceUrl": "https://streamelements.com/koyful/commands",
+     "sourceLabel": "streamelements.com"
+    },
+    {
+     "field": "移動デッドゾーン",
+     "value": "Small",
+     "checkedAt": "2024-02-22",
+     "sourceUrl": "https://streamelements.com/koyful/commands",
+     "sourceLabel": "streamelements.com"
+    }
+   ],
    "changes": [],
    "twitch": "koyful",
    "youtube": "@koyful",
@@ -1182,8 +1633,45 @@ window.EOSHI.live = {
      "team": "EM Academy"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G PRO X SUPERLIGHT",
+     "checkedAt": "2025-07-07",
+     "sourceUrl": "https://nightbot.tv/t/owheesang/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Logitech G640",
+     "checkedAt": "2025-07-07",
+     "sourceUrl": "https://nightbot.tv/t/owheesang/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "1600",
+     "checkedAt": "2025-07-07",
+     "sourceUrl": "https://nightbot.tv/t/owheesang/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "3.56",
+     "checkedAt": "2025-07-07",
+     "sourceUrl": "https://nightbot.tv/t/owheesang/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "5696",
+     "checkedAt": "2025-07-07",
+     "sourceUrl": "https://nightbot.tv/t/owheesang/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "heesang_ow",
    "historyFull": true
@@ -1208,8 +1696,52 @@ window.EOSHI.live = {
      "team": "Team BM"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech Superlight 2 Dex",
+     "checkedAt": "2026-10-24",
+     "sourceUrl": "https://nightbot.tv/t/ow_stalk3r/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Lethal Gaming Gear Saturn PRO",
+     "checkedAt": "2026-10-24",
+     "sourceUrl": "https://nightbot.tv/t/ow_stalk3r/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2026-10-24",
+     "sourceUrl": "https://nightbot.tv/t/ow_stalk3r/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "6.5",
+     "checkedAt": "2026-10-24",
+     "sourceUrl": "https://nightbot.tv/t/ow_stalk3r/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "5200",
+     "checkedAt": "2026-10-24",
+     "sourceUrl": "https://nightbot.tv/t/ow_stalk3r/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "37.89",
+     "checkedAt": "2026-10-24",
+     "sourceUrl": "https://nightbot.tv/t/ow_stalk3r/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "ow_stalk3r",
    "historyFull": true
@@ -1290,8 +1822,45 @@ window.EOSHI.live = {
      "team": "GZA"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G PRO",
+     "checkedAt": null,
+     "sourceUrl": "https://nightbot.tv/t/ch0r0ng_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "1600",
+     "checkedAt": null,
+     "sourceUrl": "https://nightbot.tv/t/ch0r0ng_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "10",
+     "checkedAt": null,
+     "sourceUrl": "https://nightbot.tv/t/ch0r0ng_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "16000",
+     "checkedAt": null,
+     "sourceUrl": "https://nightbot.tv/t/ch0r0ng_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "1000Hz",
+     "checkedAt": null,
+     "sourceUrl": "https://nightbot.tv/t/ch0r0ng_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "ch0r0ng_ow",
    "youtube": "@CH0R0NG-f4j",
@@ -1313,8 +1882,66 @@ window.EOSHI.live = {
      "team": "Team IMPERIAL"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Razer Deathadder v3 Hyperspeed",
+     "checkedAt": "2025-06-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "キーボード",
+     "product": "Wooting 80HE",
+     "checkedAt": "2025-06-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "モニター",
+     "product": "ASUS XG258Q（240Hz）",
+     "checkedAt": "2025-06-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ARTISAN Hayate Otsu Soft",
+     "checkedAt": "2025-06-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2025-06-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2025-06-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "5.5",
+     "checkedAt": "2025-06-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "eDPI",
+     "value": "4400",
+     "checkedAt": "2025-06-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "twitch": "vi9ilante",
    "historyFull": true
@@ -1454,8 +2081,94 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Reyzy",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Glorious Model O Mouse Glossy",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "Razer Huntsman Tournament Edition",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Razer Hammerhead Pro V2",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "モニター",
+     "product": "Acer XF252QXbmiiprzx",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ZOWIE G-SR-SE",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "コントローラー",
+     "product": "Battle Beaver DualShock 4",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "視点感度（パッド）",
+     "value": "5",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "1",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Linear",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "None",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "移動デッドゾーン",
+     "value": "Unknown",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/reyzygg/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "reyzygg",
    "youtube": "channel/UCKGgWsuwN93OOpuf07XvfcQ",
@@ -1472,8 +2185,73 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Taida",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Razer DeathAdder V3 Pro",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_taida/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "Ducky One 3 Mini（Pure White）",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_taida/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2731",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_taida/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Skypad 3.0",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_taida/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_taida/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_taida/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "1.2",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_taida/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "960",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_taida/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ADS感度",
+     "value": "1.0",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_taida/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "taidaaaa_",
    "youtube": "channel/UC7DDVL7ki4mZXtvEZzWx2MA"
@@ -1609,7 +2387,22 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "983kuma",
    "history": [],
-   "devices": [],
+   "devices": [
+    {
+     "type": "ヘッドセット",
+     "product": "SONY INZONE Buds",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "コントローラー",
+     "product": "SONY DUALSHOCK 4",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    }
+   ],
    "settings": [],
    "changes": [],
    "twitch": "983kuma",
@@ -1627,7 +2420,22 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "kuroton",
    "history": [],
-   "devices": [],
+   "devices": [
+    {
+     "type": "ヘッドセット",
+     "product": "SONY INZONE Buds",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "コントローラー",
+     "product": "SONY DualSense Edge",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    }
+   ],
    "settings": [],
    "changes": [],
    "twitch": "kuroton",
@@ -1941,8 +2749,73 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "YukaF",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Endgame Gear OP1 8k V2",
+     "checkedAt": "2026-09-02",
+     "sourceUrl": "https://www.twitch.tv/iq200yukaf",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "Wooting 60HE",
+     "checkedAt": "2026-09-02",
+     "sourceUrl": "https://www.twitch.tv/iq200yukaf",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2546K（240Hz）",
+     "checkedAt": "2026-09-02",
+     "sourceUrl": "https://www.twitch.tv/iq200yukaf",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Artisan Hayate Otsu Soft",
+     "checkedAt": "2026-09-02",
+     "sourceUrl": "https://www.twitch.tv/iq200yukaf",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2026-09-02",
+     "sourceUrl": "https://www.twitch.tv/iq200yukaf",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "DPI",
+     "value": "1600",
+     "checkedAt": "2026-09-02",
+     "sourceUrl": "https://www.twitch.tv/iq200yukaf",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.7",
+     "checkedAt": "2026-09-02",
+     "sourceUrl": "https://www.twitch.tv/iq200yukaf",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "1120",
+     "checkedAt": "2026-09-02",
+     "sourceUrl": "https://www.twitch.tv/iq200yukaf",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "ADS感度",
+     "value": "1.0",
+     "checkedAt": "2026-09-02",
+     "sourceUrl": "https://www.twitch.tv/iq200yukaf",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
    "changes": [],
    "twitch": "iq200yukaf",
    "youtube": "channel/UCdaGu5igJrhTBgi7rKSTLzA"
@@ -1958,8 +2831,94 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Mike",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logicool G G PRO",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "キーボード",
+     "product": "Logicool G G PRO X",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Razer Kraken Green",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "モニター",
+     "product": "ASUS VG258Q",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ZOWIE G-SR-SE",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "コントローラー",
+     "product": "SCUF Infinity 4PS PRO",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "視点感度（パッド）",
+     "value": "4",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "1",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Linear",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "None",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "移動デッドゾーン",
+     "value": "Small",
+     "checkedAt": "2023-02-19",
+     "sourceUrl": "https://www.geartics.com/ImMikeyyyz",
+     "sourceLabel": "geartics.com"
+    }
+   ],
    "changes": [],
    "twitch": "immikeyyyz",
    "youtube": "@ImMikeyyyz",
@@ -1976,8 +2935,52 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Satuki",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "コントローラー",
+     "product": "Void Gaming INTUITION",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/nth_satuki/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "視点感度（パッド）",
+     "value": "5",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_satuki/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "1",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_satuki/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Linear",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_satuki/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "None",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_satuki/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "移動デッドゾーン",
+     "value": "Unknown",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/nth_satuki/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "satuking_",
    "youtube": "channel/UCTZpXjY6MIwH-7e03Un9U_g",
@@ -2029,8 +3032,24 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Lykq",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "コントローラー",
+     "product": "Sony DualSense",
+     "checkedAt": null,
+     "sourceUrl": "https://www.youtube.com/watch?v=CprcU8Mdy-Y&list=UULFQWIOdaatsuxFyLbNCgmIRA&index=1",
+     "sourceLabel": "youtube.com"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": null,
+     "sourceUrl": "https://www.youtube.com/watch?v=CprcU8Mdy-Y&list=UULFQWIOdaatsuxFyLbNCgmIRA&index=1",
+     "sourceLabel": "youtube.com"
+    }
+   ],
    "changes": [],
    "twitch": "lykq8don",
    "youtube": "channel/UCt81WIkhkWl9u8eJqpa6wzw",
@@ -2064,8 +3083,59 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "yukaPEROdator",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Xtrfy M42 Wireless",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/yukaperodator/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "コントローラー",
+     "product": "Void Gaming INTUITION",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/yukaperodator/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "視点感度（パッド）",
+     "value": "5",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/yukaperodator/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "3",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/yukaperodator/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Linear",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/yukaperodator/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "Unknown",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/yukaperodator/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "移動デッドゾーン",
+     "value": "Unknown",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/yukaperodator/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "yukaperodator",
    "youtube": "channel/UCM62B_7hp9RKawrKvCBEhOA",
@@ -2082,8 +3152,80 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "saku",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G403",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "キーボード",
+     "product": "REALFORCE TKL R2TL-JP4-BK",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "SteelSeries QcK Heavy",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "DPI",
+     "value": "1000",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "1.4",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "eDPI",
+     "value": "1400",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ADS感度",
+     "value": "1.0",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "1000Hz",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "FOV",
+     "value": "104",
+     "checkedAt": "2020-05-05",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "twitch": "fps__saku",
    "youtube": "@fps__saku"
@@ -2099,8 +3241,52 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "MiaK",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "コントローラー",
+     "product": "Battle Beaver",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/t/miaknightley/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "視点感度（パッド）",
+     "value": "4",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/miaknightley/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "3",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/miaknightley/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Classic",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/miaknightley/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "None",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/miaknightley/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "移動デッドゾーン",
+     "value": "Unknown",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://nightbot.tv/miaknightley/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "miaknightley",
    "input": "パッド"
@@ -2151,8 +3337,80 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "788",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G PRO X SUPERLIGHT",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "FILCO MajestouchBLACK",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Apple EarPods",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2456K",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ZOWIE G-SR-SE",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "1.8",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "1440",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ADS感度",
+     "value": "1",
+     "checkedAt": "2023-01-10",
+     "sourceUrl": "https://nightbot.tv/t/788w/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "788w",
    "youtube": "channel/UC93PrnqCV8UHb7Si3vHwztQ"
@@ -2271,8 +3529,59 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Meltstera",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Razer Viper V2 Pro",
+     "checkedAt": "2024-01-22",
+     "sourceUrl": "https://nightbot.tv/t/meltstera/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "Wooting 60HE",
+     "checkedAt": "2024-01-22",
+     "sourceUrl": "https://nightbot.tv/t/meltstera/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ARTISAN Hien MID",
+     "checkedAt": "2024-01-22",
+     "sourceUrl": "https://nightbot.tv/t/meltstera/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "1600",
+     "checkedAt": "2022-11-29",
+     "sourceUrl": "https://nightbot.tv/t/meltstera/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.65",
+     "checkedAt": "2022-11-29",
+     "sourceUrl": "https://nightbot.tv/t/meltstera/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "1040",
+     "checkedAt": "2022-11-29",
+     "sourceUrl": "https://nightbot.tv/t/meltstera/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ADS感度",
+     "value": "1",
+     "checkedAt": "2022-11-29",
+     "sourceUrl": "https://nightbot.tv/t/meltstera/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "meltstera",
    "youtube": "channel/UCLoc08wdh1sSWzQKy-kX6iQ"
@@ -2410,8 +3719,94 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Obly",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Razer Prototype",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "キーボード",
+     "product": "Drunkdeer A75",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Razer Blackshark V3",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "モニター",
+     "product": "SONY M10S（480Hz）",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "WallHack SY-001（Futurefall）",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1440",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "DPI",
+     "value": "1666",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.666",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "eDPI",
+     "value": "1109.56",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ADS感度",
+     "value": "0.8",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "2000Hz",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "FOV",
+     "value": "116",
+     "checkedAt": "2026-11-29",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "twitch": "obly99",
    "youtube": "channel/UCJ67yLP8f8HkM1g2dFOsE9g"
@@ -2428,7 +3823,43 @@ window.EOSHI.live = {
    "lpPage": "Aimbot",
    "history": [],
    "devices": [],
-   "settings": [],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2023-01-12",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2023-01-12",
+     "sourceUrl": "https://www.twitch.tv/e36aimbot/about",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "1.2",
+     "checkedAt": "2023-01-12",
+     "sourceUrl": "https://www.twitch.tv/e36aimbot/about",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "960",
+     "checkedAt": "2023-01-12",
+     "sourceUrl": "https://www.twitch.tv/e36aimbot/about",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "ADS感度",
+     "value": "1",
+     "checkedAt": "2023-01-12",
+     "sourceUrl": "https://www.twitch.tv/e36aimbot/about",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
    "changes": [],
    "twitch": "e36aimbot",
    "youtube": "@A1mbot6974"
@@ -2444,8 +3875,80 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Ftyan",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Xtrfy M42 Wireless",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "キーボード",
+     "product": "REALFORCE R2 PZ-R2TLSA-US4-BK",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "final A4000",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2566K（240Hz）",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Artisan Hayate Otsu Soft",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1680×1050",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    },
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "1.4",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    },
+    {
+     "field": "eDPI",
+     "value": "1120",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    },
+    {
+     "field": "ADS感度",
+     "value": "1.0",
+     "checkedAt": "2024-11-02",
+     "sourceUrl": "https://x.com/ReigniteJP/status/1852538649583501815",
+     "sourceLabel": "x.com"
+    }
+   ],
    "changes": [],
    "twitch": "ftyaaaan",
    "youtube": "c/FtyanN"
@@ -2462,7 +3965,43 @@ window.EOSHI.live = {
    "lpPage": "UmichanLoveti",
    "history": [],
    "devices": [],
-   "settings": [],
+   "settings": [
+    {
+     "field": "視点感度（パッド）",
+     "value": "6",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://clips.twitch.tv/ShySmokyVampireDerp-CiA6oCP5BBbzYbK_",
+     "sourceLabel": "clips.twitch.tv"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "1",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://clips.twitch.tv/ShySmokyVampireDerp-CiA6oCP5BBbzYbK_",
+     "sourceLabel": "clips.twitch.tv"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Linear",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://clips.twitch.tv/ShySmokyVampireDerp-CiA6oCP5BBbzYbK_",
+     "sourceLabel": "clips.twitch.tv"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "None",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://clips.twitch.tv/ShySmokyVampireDerp-CiA6oCP5BBbzYbK_",
+     "sourceLabel": "clips.twitch.tv"
+    },
+    {
+     "field": "移動デッドゾーン",
+     "value": "Small",
+     "checkedAt": "2023-04-26",
+     "sourceUrl": "https://clips.twitch.tv/ShySmokyVampireDerp-CiA6oCP5BBbzYbK_",
+     "sourceLabel": "clips.twitch.tv"
+    }
+   ],
    "changes": [],
    "twitch": "umichanloveti",
    "youtube": "channel/UCIFgDcYAhrBYYkHrW8aYr_A",
@@ -2514,8 +4053,80 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Lible_Ace",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Arbiter Studio AKITSU",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "キーボード",
+     "product": "Rabbit HM66",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "HiFiGo Kinera Celest PhoenixCall",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2546K",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "WALLHACK SP-004",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2025-01-18",
+     "sourceUrl": "https://x.com/Lible_Ace/status/1880547316056346937",
+     "sourceLabel": "x.com"
+    },
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2024-05-10",
+     "sourceUrl": "https://www.geartics.com/Lible_Ace",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "1.4",
+     "checkedAt": "2024-05-10",
+     "sourceUrl": "https://www.geartics.com/Lible_Ace",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "eDPI",
+     "value": "1120",
+     "checkedAt": "2024-05-10",
+     "sourceUrl": "https://www.geartics.com/Lible_Ace",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "1000Hz",
+     "checkedAt": "2024-05-10",
+     "sourceUrl": "https://www.geartics.com/Lible_Ace",
+     "sourceLabel": "geartics.com"
+    }
+   ],
    "changes": [],
    "twitch": "lible_ace3",
    "input": "キーマウ"
@@ -2531,8 +4142,73 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Mo-mon",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "ヘッドセット",
+     "product": "Sennheiser IE 400",
+     "checkedAt": "2023-03-29",
+     "sourceUrl": "https://www.geartics.com/Texto___",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2546K",
+     "checkedAt": "2023-03-29",
+     "sourceUrl": "https://www.geartics.com/Texto___",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ZOWIE G-SR-SE",
+     "checkedAt": "2023-03-29",
+     "sourceUrl": "https://www.geartics.com/Texto___",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "コントローラー",
+     "product": "Sony DualShock 4",
+     "checkedAt": "2023-03-29",
+     "sourceUrl": "https://www.geartics.com/Texto___",
+     "sourceLabel": "geartics.com"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2023-03-29",
+     "sourceUrl": "https://www.geartics.com/Texto___",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "視点感度（パッド）",
+     "value": "6.3",
+     "checkedAt": "2023-03-29",
+     "sourceUrl": "https://www.geartics.com/Texto___",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "1.3",
+     "checkedAt": "2023-03-29",
+     "sourceUrl": "https://www.geartics.com/Texto___",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Classic",
+     "checkedAt": "2023-03-29",
+     "sourceUrl": "https://www.geartics.com/Texto___",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "None",
+     "checkedAt": "2023-03-29",
+     "sourceUrl": "https://www.geartics.com/Texto___",
+     "sourceLabel": "geartics.com"
+    }
+   ],
    "changes": [],
    "twitch": "momon______",
    "youtube": "channel/UC1ou6maC2LOYPvcbLlIxHMg",
@@ -2549,7 +4225,36 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "5CG",
    "history": [],
-   "devices": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Pulsar X2 Mini",
+     "checkedAt": "2022-10-20",
+     "sourceUrl": "https://www.geartics.com/mk_5CG",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "キーボード",
+     "product": "SteelSeries Apex Pro Mini",
+     "checkedAt": "2022-10-20",
+     "sourceUrl": "https://www.geartics.com/mk_5CG",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Sony MDR-XB55",
+     "checkedAt": "2022-10-20",
+     "sourceUrl": "https://www.geartics.com/mk_5CG",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Skypad Glass 2.0",
+     "checkedAt": "2022-10-20",
+     "sourceUrl": "https://www.geartics.com/mk_5CG",
+     "sourceLabel": "geartics.com"
+    }
+   ],
    "settings": [],
    "changes": [],
    "twitch": "5cgggg",
@@ -2601,7 +4306,43 @@ window.EOSHI.live = {
    "lpPage": "SIZU",
    "history": [],
    "devices": [],
-   "settings": [],
+   "settings": [
+    {
+     "field": "視点感度（パッド）",
+     "value": "4",
+     "checkedAt": "2023-03-28",
+     "sourceUrl": "https://www.twitch.tv/sizu3333/about",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "ADS感度（パッド）",
+     "value": "4",
+     "checkedAt": "2023-03-28",
+     "sourceUrl": "https://www.twitch.tv/sizu3333/about",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "レスポンスカーブ",
+     "value": "Classic",
+     "checkedAt": "2023-03-28",
+     "sourceUrl": "https://www.twitch.tv/sizu3333/about",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "視点デッドゾーン",
+     "value": "None",
+     "checkedAt": "2023-03-28",
+     "sourceUrl": "https://www.twitch.tv/sizu3333/about",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "移動デッドゾーン",
+     "value": "Small",
+     "checkedAt": "2023-03-28",
+     "sourceUrl": "https://www.twitch.tv/sizu3333/about",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
    "changes": [],
    "twitch": "sizu3333",
    "youtube": "@sizu333",
@@ -2652,8 +4393,73 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "inkya",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Razer Viper V3 Pro",
+     "checkedAt": "2024-06-29",
+     "sourceUrl": "https://www.geartics.com/FA_inkya",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "キーボード",
+     "product": "Custom Keyboard",
+     "checkedAt": "2024-06-29",
+     "sourceUrl": "https://www.geartics.com/FA_inkya",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Apple Earpods",
+     "checkedAt": "2024-06-29",
+     "sourceUrl": "https://www.geartics.com/FA_inkya",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2556K",
+     "checkedAt": "2024-06-29",
+     "sourceUrl": "https://www.geartics.com/FA_inkya",
+     "sourceLabel": "geartics.com"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2024-06-29",
+     "sourceUrl": "https://www.geartics.com/FA_inkya",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2024-06-29",
+     "sourceUrl": "https://www.geartics.com/FA_inkya",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "1.1",
+     "checkedAt": "2024-06-29",
+     "sourceUrl": "https://www.geartics.com/FA_inkya",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "eDPI",
+     "value": "880",
+     "checkedAt": "2024-06-29",
+     "sourceUrl": "https://www.geartics.com/FA_inkya",
+     "sourceLabel": "geartics.com"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "1000Hz",
+     "checkedAt": "2024-06-29",
+     "sourceUrl": "https://www.geartics.com/FA_inkya",
+     "sourceLabel": "geartics.com"
+    }
+   ],
    "changes": [],
    "twitch": "fa_inkya",
    "youtube": "@FA_inkya",
@@ -2739,8 +4545,45 @@ window.EOSHI.live = {
    "joinDate": null,
    "lpPage": "Rye",
    "history": [],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Finalmouse Finalmouse UltralightX Frostlord",
+     "checkedAt": "2026-12-11",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "キーボード",
+     "product": "Wooting Wooting 60he",
+     "checkedAt": "2026-12-11",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2566K（360Hz）",
+     "checkedAt": "2026-12-11",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "WALLHACK SP-004",
+     "checkedAt": "2026-12-11",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2026-12-11",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "twitch": "ryedesu",
    "youtube": "@Ry3W"
@@ -2811,8 +4654,52 @@ window.EOSHI.live = {
      "team": "TeamFV Stargazer"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G903",
+     "checkedAt": null,
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ZOWIE G-SR-SE",
+     "checkedAt": null,
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": null,
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "4",
+     "checkedAt": null,
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "eDPI",
+     "value": "3200",
+     "checkedAt": null,
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "37",
+     "checkedAt": null,
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "twitch": "nico_ov",
    "youtube": "channel/UCZuu-H5_wHNCbt6zIT2tMmQ",
@@ -3203,8 +5090,52 @@ window.EOSHI.live = {
      "team": "ZETA DIVISION"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G PRO X SUPERLIGHT 2",
+     "checkedAt": "2025-12-14",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Steelseries Qck Balance",
+     "checkedAt": "2025-12-14",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2025-12-14",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "6.52",
+     "checkedAt": "2025-12-14",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "eDPI",
+     "value": "5216",
+     "checkedAt": "2025-12-14",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "38",
+     "checkedAt": "2025-12-14",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "twitch": "proper_ow"
   },
@@ -3224,8 +5155,59 @@ window.EOSHI.live = {
      "team": "BK Stars"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G703 Wireless",
+     "checkedAt": "2020-07-22",
+     "sourceUrl": "https://www.twitch.tv/bernarow",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "Logitech G PRO",
+     "checkedAt": "2020-07-22",
+     "sourceUrl": "https://www.twitch.tv/bernarow",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Logitech G640",
+     "checkedAt": "2020-07-22",
+     "sourceUrl": "https://www.twitch.tv/bernarow",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2020-07-22",
+     "sourceUrl": "https://www.twitch.tv/bernarow",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "12",
+     "checkedAt": "2020-07-22",
+     "sourceUrl": "https://www.twitch.tv/bernarow",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "9600",
+     "checkedAt": "2020-07-22",
+     "sourceUrl": "https://www.twitch.tv/bernarow",
+     "sourceLabel": "twitch.tv"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "33",
+     "checkedAt": "2020-07-22",
+     "sourceUrl": "https://www.twitch.tv/bernarow",
+     "sourceLabel": "twitch.tv"
+    }
+   ],
    "changes": [],
    "twitch": "bernarow",
    "youtube": "@bernar.52",
@@ -3268,8 +5250,73 @@ window.EOSHI.live = {
      "team": "ZETA DIVISION"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Razer DeathAdder V4 Pro",
+     "checkedAt": "2026-03-06",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "キーボード",
+     "product": "ASUS ROG Azoth Extreme",
+     "checkedAt": "2026-03-06",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "AZLA Ares",
+     "checkedAt": "2026-03-06",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "モニター",
+     "product": "BenQ（360Hz）",
+     "checkedAt": "2026-03-06",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Artisan Hayate Otsu Soft",
+     "checkedAt": "2026-03-06",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2026-03-06",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "5",
+     "checkedAt": "2026-03-06",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "eDPI",
+     "value": "4000",
+     "checkedAt": "2026-03-06",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "33",
+     "checkedAt": "2026-03-06",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "twitch": "owl_shu",
    "youtube": "@shu0712"
@@ -3290,8 +5337,66 @@ window.EOSHI.live = {
      "team": "Luminous Solar"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G PRO X Superlight 2c",
+     "checkedAt": "2025-12-23",
+     "sourceUrl": "https://www.youtube.com/watch?v=rH61MgpgMho",
+     "sourceLabel": "youtube.com"
+    },
+    {
+     "type": "キーボード",
+     "product": "SteelSeries Apex Pro TKL Gen 3",
+     "checkedAt": "2025-12-23",
+     "sourceUrl": "https://www.youtube.com/watch?v=rH61MgpgMho",
+     "sourceLabel": "youtube.com"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "SteelSeries Arctis Nova Pro (Wired)",
+     "checkedAt": "2025-12-23",
+     "sourceUrl": "https://www.youtube.com/watch?v=rH61MgpgMho",
+     "sourceLabel": "youtube.com"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ARTISAN NINJA FX ZERO (Mid)",
+     "checkedAt": "2025-12-23",
+     "sourceUrl": "https://www.youtube.com/watch?v=rH61MgpgMho",
+     "sourceLabel": "youtube.com"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2025-12-23",
+     "sourceUrl": "https://www.youtube.com/watch?v=rH61MgpgMho",
+     "sourceLabel": "youtube.com"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "4",
+     "checkedAt": "2025-12-23",
+     "sourceUrl": "https://www.youtube.com/watch?v=rH61MgpgMho",
+     "sourceLabel": "youtube.com"
+    },
+    {
+     "field": "eDPI",
+     "value": "3200",
+     "checkedAt": "2025-12-23",
+     "sourceUrl": "https://www.youtube.com/watch?v=rH61MgpgMho",
+     "sourceLabel": "youtube.com"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "31",
+     "checkedAt": "2025-12-23",
+     "sourceUrl": "https://www.youtube.com/watch?v=rH61MgpgMho",
+     "sourceLabel": "youtube.com"
+    }
+   ],
    "changes": [],
    "twitch": "viol2t_ow",
    "youtube": "@viol2t417",
@@ -4821,8 +6926,73 @@ window.EOSHI.live = {
      "team": "REJECT"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Razer Viper V2 Pro",
+     "checkedAt": "2021-12-17",
+     "sourceUrl": "https://nightbot.tv/t/dep_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "キーボード",
+     "product": "Logitech G913（White）",
+     "checkedAt": "2021-12-17",
+     "sourceUrl": "https://nightbot.tv/t/dep_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Sennheiser GAME ZERO",
+     "checkedAt": "2021-12-17",
+     "sourceUrl": "https://nightbot.tv/t/dep_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2546K（240Hz）",
+     "checkedAt": "2021-12-17",
+     "sourceUrl": "https://nightbot.tv/t/dep_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Logitech G640",
+     "checkedAt": "2021-12-17",
+     "sourceUrl": "https://nightbot.tv/t/dep_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
+   "settings": [
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2021-12-17",
+     "sourceUrl": "https://nightbot.tv/t/dep_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.516",
+     "checkedAt": "2021-12-17",
+     "sourceUrl": "https://nightbot.tv/t/dep_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "eDPI",
+     "value": "412.8",
+     "checkedAt": "2021-12-17",
+     "sourceUrl": "https://nightbot.tv/t/dep_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "0.95",
+     "checkedAt": "2021-12-17",
+     "sourceUrl": "https://nightbot.tv/t/dep_ow/commands",
+     "sourceLabel": "nightbot.tv"
+    }
+   ],
    "changes": [],
    "twitch": "dep_ow",
    "youtube": "@dep7090"
@@ -4864,8 +7034,87 @@ window.EOSHI.live = {
      "team": "REJECT"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Razer Viper Mini Signature Edition",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "キーボード",
+     "product": "Wooting 60HE+",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud II",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2546K（240Hz）",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "ZOWIE G-SR-SE Rouge",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "DPI",
+     "value": "1600",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.17",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "eDPI",
+     "value": "272",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "1",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "4000Hz",
+     "checkedAt": "2024-04-09",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "youtube": "@Pkmfps"
   },
@@ -4906,8 +7155,87 @@ window.EOSHI.live = {
      "team": "FENNEL"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "VAXEE XE Wireless",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "キーボード",
+     "product": "Wooting 60HE",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "BOSE QC 20（Sound blaster G5）",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "モニター",
+     "product": "BenQ XL2546s（240Hz）",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Artisan ZERO（XL XSOFT）",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "DPI",
+     "value": "800",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.25",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "eDPI",
+     "value": "200",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "1",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "1000Hz",
+     "checkedAt": "2023-03-23",
+     "sourceUrl": null,
+     "sourceLabel": "Liquipedia"
+    }
+   ],
    "changes": [],
    "twitch": "joxjovlrt",
    "youtube": "UCqLR7JNmFwCF8tTg3zA-VIw"
@@ -5057,8 +7385,87 @@ window.EOSHI.live = {
      "team": "MURASH GAMING"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "type": "マウス",
+     "product": "Logitech G PRO X Superlight 2 Dex",
+     "checkedAt": "2022-07-14",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    },
+    {
+     "type": "キーボード",
+     "product": "SteelSeries Apex Pro TKL 2023",
+     "checkedAt": "2022-07-14",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    },
+    {
+     "type": "ヘッドセット",
+     "product": "Logitech G PRO X",
+     "checkedAt": "2022-07-14",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    },
+    {
+     "type": "モニター",
+     "product": "ZOWIE XL2566K（360Hz）",
+     "checkedAt": "2022-07-14",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    },
+    {
+     "type": "マウスパッド",
+     "product": "Lethal Gaming Gear Saturn（Xsoft Red）",
+     "checkedAt": "2022-07-14",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    }
+   ],
+   "settings": [
+    {
+     "field": "解像度",
+     "value": "1920×1080",
+     "checkedAt": "2022-07-14",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    },
+    {
+     "field": "DPI",
+     "value": "1600",
+     "checkedAt": "2024-12-02",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    },
+    {
+     "field": "ゲーム内感度",
+     "value": "0.125",
+     "checkedAt": "2024-12-02",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    },
+    {
+     "field": "eDPI",
+     "value": "200",
+     "checkedAt": "2024-12-02",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    },
+    {
+     "field": "ズーム感度",
+     "value": "None",
+     "checkedAt": "2024-12-02",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    },
+    {
+     "field": "ポーリングレート",
+     "value": "1000Hz",
+     "checkedAt": "2024-12-02",
+     "sourceUrl": "https://b-gamers.net/valorant-seoldam/",
+     "sourceLabel": "b-gamers.net"
+    }
+   ],
    "changes": [],
    "twitch": "seoldam99",
    "youtube": "channel/UC1CYWToiYUgcvrHkmUf-UVw"
