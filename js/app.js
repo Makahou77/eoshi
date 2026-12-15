@@ -604,6 +604,10 @@
     if (!inp && !dev && !set) return '<div class="empty">Liquipedia に記載がありません。</div>';
     return inp + dev + set + '<p class="small">' + (p.gearManual ? "手作業で調べて載せています（" + h(p.gearManual === true ? "" : p.gearManual.replace(/-/g, "/") + " 確認") + "）。" : "Liquipedia の選手ページに載っているものです。") + '「時点」は出典の情報がいつのものか（古いことがあります）。</p>';
   }
+  function rakutenLink(q) {
+    var u = "https://search.rakuten.co.jp/search/mall/" + encodeURIComponent(String(q).replace(/[（(][^）)]*[）)]/g, " ").replace(/\s+/g, " ").trim()) + "/";
+    return "https://hb.afl.rakuten.co.jp/hgc/" + encodeURIComponent(CFG.rakutenAffiliateId) + "/?pc=" + encodeURIComponent(u) + "&m=" + encodeURIComponent(u);
+  }
   function deviceTable(p, titleId) {
     var types = (CFG.deviceTypes || {})[titleId] || [];
     var hasAff = false;
@@ -611,6 +615,8 @@
     var rows = types.filter(function (type) { return (p.devices || []).some(function (x) { return x.type === type; }); }).map(function (type) {
       var d = (p.devices || []).filter(function (x) { return x.type === type; })[0];
       var aff = "";
+      // 楽天アフィリエイト：設定（data/config.js の rakutenAffiliateId）があれば、製品名で楽天市場を検索するリンクを付ける
+      if (d && !d.affiliate && CFG.rakutenAffiliateId) d = Object.assign({}, d, { affiliate: { rakuten: rakutenLink(d.product) } });
       if (d && d.affiliate) {
         hasAff = true;
         aff = '<div class="aff">' + (d.affiliate.amazon ? '<a class="aff-btn" href="' + h(d.affiliate.amazon) + '" rel="sponsored noopener" target="_blank">Amazonで確認</a>' : "") +

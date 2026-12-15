@@ -36,6 +36,9 @@ window.EOSHI_CONFIG = {
     sf6: ["操作タイプ", "使用キャラ"]
   },
 
+  // 楽天アフィリエイトID（楽天アフィリエイトの「アフィリエイトID」。リンクに入る公開の値で、秘密ではない）。空ならリンクを出さない
+  rakutenAffiliateId: "",
+
   // モック表示中は true（公開時に false）
   sampleMode: true,
 
