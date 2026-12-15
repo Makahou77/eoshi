@@ -627,13 +627,16 @@
         if (!af.amazon && CFG.amazonTag) af.amazon = amazonLink(d.product);
         d = Object.assign({}, d, { affiliate: af });
       }
-      // 製品名そのものを楽天のリンクにする（広告なので rel=sponsored と、表の上の PR 表示）。Amazon は別のボタン
+      // 製品名そのものをリンクにする（Amazon があれば Amazon、なければ楽天）。もう一方は横の小さなボタン。広告なので rel=sponsored と、表の上の PR 表示
       var name = d ? h(d.product) : "";
       if (d && d.affiliate) {
-        hasAff = true;
-        if (d.affiliate.rakuten) name = '<a class="aff-name" href="' + h(d.affiliate.rakuten) + '" rel="sponsored noopener" target="_blank">' + name + '<span class="aff-shop">楽天</span></a>';
-        if (d.affiliate.amazon) aff = ' <a class="aff-amz" href="' + h(d.affiliate.amazon) + '" rel="sponsored noopener" target="_blank">Amazon</a>';
-        if (!d.affiliate.rakuten && d.affiliate.amazon) { name = '<a class="aff-name" href="' + h(d.affiliate.amazon) + '" rel="sponsored noopener" target="_blank">' + h(d.product) + "</a>"; aff = ""; }
+        var A = d.affiliate, main = A.amazon || A.rakuten;
+        if (main) {
+          hasAff = true;
+          name = '<a class="aff-name" href="' + h(main) + '" rel="sponsored noopener" target="_blank">' + name + "</a>";
+          if (A.amazon && A.rakuten) aff = ' <a class="aff-shop" href="' + h(A.rakuten) + '" rel="sponsored noopener" target="_blank">楽天</a>';
+          else aff = ' <span class="' + (A.amazon ? "aff-amz" : "aff-shop") + ' is-label">' + (A.amazon ? "Amazon" : "楽天") + "</span>";
+        }
       }
       return "<tr><th>" + h(type) + "</th>" + (d ? "<td>" + name + aff + "</td>" : '<td class="unk">不明</td>') + srcCell(d) + "</tr>";
     }).join("");
