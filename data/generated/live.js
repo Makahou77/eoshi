@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T12:06:54.104Z",
+ "fetchedAt": "2026-12-15T12:14:31.230Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -311,7 +311,8 @@ window.EOSHI.live = {
    "name": "ZETA DIVISION",
    "short": "ZETA",
    "color": "#d9d9d9",
-   "lpPage": "ZETA_DIVISION"
+   "lpPage": "ZETA_DIVISION",
+   "org": null
   },
   "dfm-val": {
    "id": "dfm-val",
@@ -319,7 +320,8 @@ window.EOSHI.live = {
    "name": "DetonatioN FocusMe",
    "short": "DFM",
    "color": "#2f6fdb",
-   "lpPage": "DetonatioN_FocusMe"
+   "lpPage": "DetonatioN_FocusMe",
+   "org": null
   },
   "cr": {
    "id": "cr",
@@ -327,7 +329,8 @@ window.EOSHI.live = {
    "name": "Crazy Raccoon",
    "short": "CR",
    "color": "#e8202a",
-   "lpPage": "Crazy_Raccoon"
+   "lpPage": "Crazy_Raccoon",
+   "org": null
   },
   "ape-crazy-thieves": {
    "id": "ape-crazy-thieves",
@@ -335,7 +338,8 @@ window.EOSHI.live = {
    "name": "Crazy Thieves",
    "short": "CRT",
    "color": "#e8202a",
-   "lpPage": "Crazy_Thieves"
+   "lpPage": "Crazy_Thieves",
+   "org": "Crazy Raccoon"
   },
   "ove-crazy-raccoon": {
    "id": "ove-crazy-raccoon",
@@ -343,7 +347,8 @@ window.EOSHI.live = {
    "name": "Crazy Raccoon",
    "short": "CR",
    "color": "#e8202a",
-   "lpPage": "Crazy_Raccoon"
+   "lpPage": "Crazy_Raccoon",
+   "org": null
   },
   "ove-please-not-hero-ban": {
    "id": "ove-please-not-hero-ban",
@@ -351,7 +356,8 @@ window.EOSHI.live = {
    "name": "Please Not Hero Ban",
    "short": "PNHB",
    "color": "#7c5cff",
-   "lpPage": "Please_Not_Hero_Ban"
+   "lpPage": "Please_Not_Hero_Ban",
+   "org": null
   },
   "ape-reignite": {
    "id": "ape-reignite",
@@ -359,7 +365,8 @@ window.EOSHI.live = {
    "name": "REIGNITE",
    "short": "RIG",
    "color": "#ff4f6d",
-   "lpPage": "REIGNITE"
+   "lpPage": "REIGNITE",
+   "org": null
   },
   "ape-o2-esports": {
    "id": "ape-o2-esports",
@@ -367,7 +374,8 @@ window.EOSHI.live = {
    "name": "O2 esports",
    "short": "O2",
    "color": "#2ee6a6",
-   "lpPage": "O2_esports"
+   "lpPage": "O2_esports",
+   "org": null
   },
   "ape-fennel": {
    "id": "ape-fennel",
@@ -375,7 +383,8 @@ window.EOSHI.live = {
    "name": "FENNEL",
    "short": "FL",
    "color": "#22d3ff",
-   "lpPage": "FENNEL"
+   "lpPage": "FENNEL",
+   "org": null
   },
   "ape-meteor": {
    "id": "ape-meteor",
@@ -383,7 +392,8 @@ window.EOSHI.live = {
    "name": "Meteor",
    "short": "MTR",
    "color": "#22d3ff",
-   "lpPage": "Meteor"
+   "lpPage": "Meteor",
+   "org": null
   },
   "ape-unlimit": {
    "id": "ape-unlimit",
@@ -391,7 +401,8 @@ window.EOSHI.live = {
    "name": "UNLIMIT",
    "short": "UNL",
    "color": "#9be22e",
-   "lpPage": "UNLIMIT"
+   "lpPage": "UNLIMIT",
+   "org": null
   },
   "ape-kinotrope-club": {
    "id": "ape-kinotrope-club",
@@ -399,7 +410,8 @@ window.EOSHI.live = {
    "name": "KINOTROPE Club",
    "short": "KNC",
    "color": "#7c5cff",
-   "lpPage": "KINOTROPE_Club"
+   "lpPage": "KINOTROPE_Club",
+   "org": null
   },
   "ape-riddle-one": {
    "id": "ape-riddle-one",
@@ -407,7 +419,8 @@ window.EOSHI.live = {
    "name": "RIDDLE ONE",
    "short": "RID.1",
    "color": "#ffb020",
-   "lpPage": "RIDDLE_ONE"
+   "lpPage": "RIDDLE_ONE",
+   "org": null
   },
   "ape-syrale": {
    "id": "ape-syrale",
@@ -415,7 +428,8 @@ window.EOSHI.live = {
    "name": "SYRALE",
    "short": "SRL",
    "color": "#2ee6a6",
-   "lpPage": "SYRALE"
+   "lpPage": "SYRALE",
+   "org": null
   },
   "ape-team-function-kyoto": {
    "id": "ape-team-function-kyoto",
@@ -423,7 +437,8 @@ window.EOSHI.live = {
    "name": "Team Function Kyoto",
    "short": "FCN",
    "color": "#ffb020",
-   "lpPage": "Team_Function_Kyoto"
+   "lpPage": "Team_Function_Kyoto",
+   "org": null
   },
   "ape-xect": {
    "id": "ape-xect",
@@ -431,7 +446,8 @@ window.EOSHI.live = {
    "name": "XECT",
    "short": "XECT",
    "color": "#9be22e",
-   "lpPage": "XECT"
+   "lpPage": "XECT",
+   "org": null
   },
   "ape-zeta-division": {
    "id": "ape-zeta-division",
@@ -439,7 +455,8 @@ window.EOSHI.live = {
    "name": "ZETA DIVISION",
    "short": "ZETA",
    "color": "#2ee6a6",
-   "lpPage": "ZETA_DIVISION"
+   "lpPage": "ZETA_DIVISION",
+   "org": null
   },
   "ape-white-grim-reaper": {
    "id": "ape-white-grim-reaper",
@@ -447,7 +464,8 @@ window.EOSHI.live = {
    "name": "White Grim Reaper",
    "short": "WGR",
    "color": "#ffb020",
-   "lpPage": "White_Grim_Reaper"
+   "lpPage": "White_Grim_Reaper",
+   "org": null
   },
   "ape-kinotrope-gaming": {
    "id": "ape-kinotrope-gaming",
@@ -455,7 +473,8 @@ window.EOSHI.live = {
    "name": "KINOTROPE gaming",
    "short": "KN",
    "color": "#ffb020",
-   "lpPage": "KINOTROPE_gaming"
+   "lpPage": "KINOTROPE_gaming",
+   "org": null
   },
   "ape-noez-foxx": {
    "id": "ape-noez-foxx",
@@ -463,7 +482,8 @@ window.EOSHI.live = {
    "name": "NOEZ FOXX",
    "short": "NFX",
    "color": "#4f8cff",
-   "lpPage": "NOEZ_FOXX"
+   "lpPage": "NOEZ_FOXX",
+   "org": null
   },
   "ape-black-sheeps": {
    "id": "ape-black-sheeps",
@@ -471,7 +491,8 @@ window.EOSHI.live = {
    "name": "BLACK Sheeps",
    "short": "BLS",
    "color": "#4f8cff",
-   "lpPage": "BLACK_Sheeps"
+   "lpPage": "BLACK_Sheeps",
+   "org": null
   },
   "ape-rrx": {
    "id": "ape-rrx",
@@ -479,7 +500,8 @@ window.EOSHI.live = {
    "name": "RRX",
    "short": "RRX",
    "color": "#7c5cff",
-   "lpPage": "RRX"
+   "lpPage": "RRX",
+   "org": null
   },
   "ape-riddle-zero": {
    "id": "ape-riddle-zero",
@@ -487,7 +509,8 @@ window.EOSHI.live = {
    "name": "RIDDLE ZERO",
    "short": "RID.0",
    "color": "#ff2e88",
-   "lpPage": "RIDDLE_ZERO"
+   "lpPage": "RIDDLE_ZERO",
+   "org": null
   },
   "ape-reject": {
    "id": "ape-reject",
@@ -495,7 +518,8 @@ window.EOSHI.live = {
    "name": "REJECT",
    "short": "RC",
    "color": "#ff6b3d",
-   "lpPage": "REJECT"
+   "lpPage": "REJECT",
+   "org": null
   },
   "ape-enter-force-36": {
    "id": "ape-enter-force-36",
@@ -503,7 +527,8 @@ window.EOSHI.live = {
    "name": "ENTER FORCE.36",
    "short": "E36",
    "color": "#ff2e88",
-   "lpPage": "ENTER_FORCE.36"
+   "lpPage": "ENTER_FORCE.36",
+   "org": null
   },
   "ape-tie": {
    "id": "ape-tie",
@@ -511,7 +536,8 @@ window.EOSHI.live = {
    "name": "TIE",
    "short": "TIE",
    "color": "#4f8cff",
-   "lpPage": "TIE"
+   "lpPage": "TIE",
+   "org": null
   },
   "ape-alternative-gaming": {
    "id": "ape-alternative-gaming",
@@ -519,7 +545,8 @@ window.EOSHI.live = {
    "name": "Alternative Gaming",
    "short": "ALT",
    "color": "#ffb020",
-   "lpPage": "Alternative_Gaming"
+   "lpPage": "Alternative_Gaming",
+   "org": null
   },
   "ape-lawsonticketxone": {
    "id": "ape-lawsonticketxone",
@@ -527,7 +554,8 @@ window.EOSHI.live = {
    "name": "LawsonTicketXone",
    "short": "LTX",
    "color": "#2ee6a6",
-   "lpPage": "LawsonTicketXone"
+   "lpPage": "LawsonTicketXone",
+   "org": null
   },
   "ape-realize": {
    "id": "ape-realize",
@@ -535,7 +563,8 @@ window.EOSHI.live = {
    "name": "REALIZE",
    "short": "RLZ",
    "color": "#7c5cff",
-   "lpPage": "REALIZE"
+   "lpPage": "REALIZE",
+   "org": null
   },
   "ape-reiga": {
    "id": "ape-reiga",
@@ -543,7 +572,8 @@ window.EOSHI.live = {
    "name": "REIGA",
    "short": "REI",
    "color": "#22d3ff",
-   "lpPage": "REIGA"
+   "lpPage": "REIGA",
+   "org": null
   },
   "ape-red-rams": {
    "id": "ape-red-rams",
@@ -551,7 +581,8 @@ window.EOSHI.live = {
    "name": "RED Rams",
    "short": "RR",
    "color": "#e05cff",
-   "lpPage": "RED_Rams"
+   "lpPage": "RED_Rams",
+   "org": null
   },
   "ove-varrel": {
    "id": "ove-varrel",
@@ -559,7 +590,8 @@ window.EOSHI.live = {
    "name": "VARREL",
    "short": "VL",
    "color": "#22d3ff",
-   "lpPage": "VARREL"
+   "lpPage": "VARREL",
+   "org": null
   },
   "ove-murash-gaming": {
    "id": "ove-murash-gaming",
@@ -567,7 +599,8 @@ window.EOSHI.live = {
    "name": "MURASH GAMING",
    "short": "MRG",
    "color": "#22d3ff",
-   "lpPage": "MURASH_GAMING"
+   "lpPage": "MURASH_GAMING",
+   "org": null
   },
   "ove-enter-force-36": {
    "id": "ove-enter-force-36",
@@ -575,7 +608,8 @@ window.EOSHI.live = {
    "name": "ENTER FORCE.36",
    "short": "E36",
    "color": "#ff2e88",
-   "lpPage": "ENTER_FORCE.36"
+   "lpPage": "ENTER_FORCE.36",
+   "org": null
   },
   "ove-uwinks": {
    "id": "ove-uwinks",
@@ -583,7 +617,8 @@ window.EOSHI.live = {
    "name": "Uwinks",
    "short": "UW",
    "color": "#ff2e88",
-   "lpPage": "Uwinks"
+   "lpPage": "Uwinks",
+   "org": null
   },
   "ove-lazuli": {
    "id": "ove-lazuli",
@@ -591,7 +626,8 @@ window.EOSHI.live = {
    "name": "Lazuli",
    "short": "LAZ",
    "color": "#ff6b3d",
-   "lpPage": "Lazuli"
+   "lpPage": "Lazuli",
+   "org": null
   },
   "ove-zeta-division": {
    "id": "ove-zeta-division",
@@ -599,7 +635,8 @@ window.EOSHI.live = {
    "name": "ZETA DIVISION",
    "short": "ZETA",
    "color": "#2ee6a6",
-   "lpPage": "ZETA_DIVISION"
+   "lpPage": "ZETA_DIVISION",
+   "org": null
   },
   "sf6-varrel": {
    "id": "sf6-varrel",
@@ -607,7 +644,8 @@ window.EOSHI.live = {
    "name": "VARREL",
    "short": "VL",
    "color": "#22d3ff",
-   "lpPage": "VARREL"
+   "lpPage": "VARREL",
+   "org": null
   },
   "sf6-good-8-squad": {
    "id": "sf6-good-8-squad",
@@ -615,7 +653,8 @@ window.EOSHI.live = {
    "name": "Good 8 Squad",
    "short": "G8S",
    "color": "#e05cff",
-   "lpPage": "Good_8_Squad"
+   "lpPage": "Good_8_Squad",
+   "org": null
   },
   "sf6-crazy-raccoon": {
    "id": "sf6-crazy-raccoon",
@@ -623,7 +662,8 @@ window.EOSHI.live = {
    "name": "Crazy Raccoon",
    "short": "CR",
    "color": "#ffb020",
-   "lpPage": "Crazy_Raccoon"
+   "lpPage": "Crazy_Raccoon",
+   "org": null
   },
   "sf6-saishunkan-sol-kumamoto": {
    "id": "sf6-saishunkan-sol-kumamoto",
@@ -631,7 +671,8 @@ window.EOSHI.live = {
    "name": "Saishunkan Sol Kumamoto",
    "short": "SSK",
    "color": "#22d3ff",
-   "lpPage": "Saishunkan_Sol_Kumamoto"
+   "lpPage": "Saishunkan_Sol_Kumamoto",
+   "org": null
   },
   "sf6-riddle": {
    "id": "sf6-riddle",
@@ -639,7 +680,8 @@ window.EOSHI.live = {
    "name": "RIDDLE",
    "short": "RID",
    "color": "#4f8cff",
-   "lpPage": "RIDDLE"
+   "lpPage": "RIDDLE",
+   "org": null
   },
   "sf6-zeta-division": {
    "id": "sf6-zeta-division",
@@ -647,7 +689,8 @@ window.EOSHI.live = {
    "name": "ZETA DIVISION",
    "short": "ZETA",
    "color": "#2ee6a6",
-   "lpPage": "ZETA_DIVISION"
+   "lpPage": "ZETA_DIVISION",
+   "org": null
   },
   "sf6-detonation-focusme": {
    "id": "sf6-detonation-focusme",
@@ -655,7 +698,8 @@ window.EOSHI.live = {
    "name": "DetonatioN FocusMe",
    "short": "DFM",
    "color": "#2ee6a6",
-   "lpPage": "DetonatioN_FocusMe"
+   "lpPage": "DetonatioN_FocusMe",
+   "org": null
   },
   "sf6-nagoya-oja": {
    "id": "sf6-nagoya-oja",
@@ -663,7 +707,8 @@ window.EOSHI.live = {
    "name": "Nagoya OJA",
    "short": "OJA",
    "color": "#22d3ff",
-   "lpPage": "Nagoya_OJA"
+   "lpPage": "Nagoya_OJA",
+   "org": null
   },
   "sf6-ibushigin": {
    "id": "sf6-ibushigin",
@@ -671,7 +716,8 @@ window.EOSHI.live = {
    "name": "IBUSHIGIN",
    "short": "IBSG",
    "color": "#7c5cff",
-   "lpPage": "IBUSHIGIN"
+   "lpPage": "IBUSHIGIN",
+   "org": null
   },
   "sf6-fav-gaming": {
    "id": "sf6-fav-gaming",
@@ -679,7 +725,8 @@ window.EOSHI.live = {
    "name": "FAV gaming",
    "short": "FAV",
    "color": "#ffb020",
-   "lpPage": "FAV_gaming"
+   "lpPage": "FAV_gaming",
+   "org": null
   },
   "sf6-reject": {
    "id": "sf6-reject",
@@ -687,7 +734,8 @@ window.EOSHI.live = {
    "name": "REJECT",
    "short": "RC",
    "color": "#ff6b3d",
-   "lpPage": "REJECT"
+   "lpPage": "REJECT",
+   "org": null
   },
   "val-qt-dig": {
    "id": "val-qt-dig",
@@ -695,7 +743,8 @@ window.EOSHI.live = {
    "name": "QT DIG",
    "short": "QTD",
    "color": "#7c5cff",
-   "lpPage": "QT_DIG"
+   "lpPage": "QT_DIG",
+   "org": null
   },
   "val-reject": {
    "id": "val-reject",
@@ -703,7 +752,8 @@ window.EOSHI.live = {
    "name": "REJECT",
    "short": "RC",
    "color": "#ff6b3d",
-   "lpPage": "REJECT"
+   "lpPage": "REJECT",
+   "org": null
   },
   "val-fennel": {
    "id": "val-fennel",
@@ -711,7 +761,8 @@ window.EOSHI.live = {
    "name": "FENNEL",
    "short": "FL",
    "color": "#22d3ff",
-   "lpPage": "FENNEL"
+   "lpPage": "FENNEL",
+   "org": null
   },
   "val-murash-gaming": {
    "id": "val-murash-gaming",
@@ -719,7 +770,8 @@ window.EOSHI.live = {
    "name": "MURASH GAMING",
    "short": "MRG",
    "color": "#22d3ff",
-   "lpPage": "MURASH_GAMING"
+   "lpPage": "MURASH_GAMING",
+   "org": null
   },
   "val-scarz": {
    "id": "val-scarz",
@@ -727,7 +779,8 @@ window.EOSHI.live = {
    "name": "SCARZ",
    "short": "SZ",
    "color": "#e05cff",
-   "lpPage": "SCARZ"
+   "lpPage": "SCARZ",
+   "org": null
   }
  },
  "players": [

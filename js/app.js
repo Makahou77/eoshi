@@ -226,6 +226,20 @@
     return '<button class="oshi-btn' + (on ? " on" : "") + '" data-oshi="' + kind + '" data-id="' + h(id) + '">' +
       (on ? "推し中" : "＋ 推す") + "</button>";
   }
+  // 同じチーム（組織）の、ほかのゲームの部門。名前が同じか、lineup.json の org で同じ組織にしたもの（CRT → Crazy Raccoon）
+  function orgOf(t) { return (t.org || t.name || "").toLowerCase(); }
+  function orgTeams(t) {
+    return Object.keys(TEAMS).map(function (k) { return TEAMS[k]; }).filter(function (x) { return x.kind !== "amateur" && orgOf(x) === orgOf(t); })
+      .sort(function (a, b) { return SEASON.titles.map(function (ti) { return ti.id; }).indexOf(a.titleId) - SEASON.titles.map(function (ti) { return ti.id; }).indexOf(b.titleId); });
+  }
+  function orgBtn(t) {
+    var all = orgTeams(t);
+    if (all.length < 2) return "";
+    var on = all.every(function (x) { return state.teams.indexOf(x.id) >= 0; });
+    var names = all.map(function (x) { return TITLES[x.titleId] ? TITLES[x.titleId].short : x.titleId; }).join("・");
+    return '<button class="oshi-btn org' + (on ? " on" : "") + '" data-oshiorg="' + h(t.id) + '" title="' + h(names) + '">' +
+      (on ? "チーム全体を推し中" : "＋ チーム全体を推す") + '<span class="org-sub">' + h(names) + "</span></button>";
+  }
   function sourceNote(titleId, page, label) {
     var s = CFG.source;
     var lic = '<a href="' + s.licenseUrl + '" target="_blank" rel="noopener">' + s.license + "</a>";
@@ -326,9 +340,7 @@
         '<a class="w-btn live" href="' + h(tw) + '" target="_blank" rel="noopener">▶ Twitch</a></div>';
     };
     // タブ：すべて／推し（推し選手と推しチームのメンバー）／VALO 2／Apex 6…。表示は1列の横スクロールだけなので、人数が多くても縦に長くならない
-    // 推しチームと同じ名前のチーム（例：VALO の CR を推していれば、スト6・OW の Crazy Raccoon の選手も）も推し扱い
-    var oshiNames = oshiTeamIds().map(function (id) { return TEAMS[id] && TEAMS[id].name; }).filter(Boolean);
-    var isOshi = function (r) { return ids.indexOf(r.p.id) >= 0 || oshiTeamIds().indexOf(r.p.teamId) >= 0 || oshiNames.indexOf(TEAMS[r.p.teamId].name) >= 0; };
+    var isOshi = function (r) { return ids.indexOf(r.p.id) >= 0 || oshiTeamIds().indexOf(r.p.teamId) >= 0; };
     var hasOshi = ids.length || oshiTeamIds().length;
     var nOshi = rows.filter(isOshi).length;
     var tabs = [{ id: "all", short: "すべて", n: rows.length }];
@@ -565,7 +577,7 @@
         '<div class="info"><h1>' + h(t.name) + '</h1><div class="sub"><span class="tag ' + t.titleId + '">' + h(ti.short) + "</span> " +
         (t.kind === "amateur" ? '<span class="am-badge">チャレンジャー</span> 大会の記録から作ったページです' + (t.recent ? "" : " ・ 今シーズンは試合なし" + (t.last ? "（最後の試合 " + h(t.last.replace(/-/g, "/")) + "）" : "")) : h(lg ? lg.name : "") + " ・ " + h(seasonLabel(t.titleId))) + "</div>" +
         (mine.some(function (m) { return m.br; }) ? brRecent(results, id) : '<div class="sub">直近' + results.length + "試合：" + rec[0] + "勝 " + rec[1] + "敗</div>") + "</div>" +
-        oshiBtn("teams", id) + "</section>" +
+        '<div class="oshi-btns">' + oshiBtn("teams", id) + orgBtn(t) + "</div></section>" +
       "<h2>所属選手</h2>" +
       (roster.length ? '<div class="grid">' + roster.map(playerCard).join("") + "</div>" :
         t.members && t.members.length ? '<div class="members">' + t.members.map(function (p) { return "<span>" + h(p.handle) + (p.flag === "jp" ? ' <span class="jp-flag">JP</span>' : "") + "</span>"; }).join("") + '</div><p class="small">大会の参加者欄に載ったメンバーです。</p>' :
@@ -759,9 +771,16 @@
   }
 
   document.addEventListener("click", function (e) {
-    var el = e.target.closest("[data-oshi],[data-title],[data-clear]");
+    var el = e.target.closest("[data-oshi],[data-oshiorg],[data-title],[data-clear]");
     if (!el) return;
-    if (el.hasAttribute("data-oshi")) { e.preventDefault(); toggle(el.getAttribute("data-oshi"), el.getAttribute("data-id")); }
+    if (el.hasAttribute("data-oshiorg")) {
+      e.preventDefault();
+      var all = orgTeams(TEAMS[el.getAttribute("data-oshiorg")]);
+      var on = all.every(function (x) { return state.teams.indexOf(x.id) >= 0; });
+      all.forEach(function (x) { var i = state.teams.indexOf(x.id); if (on && i >= 0) state.teams.splice(i, 1); if (!on && i < 0) state.teams.push(x.id); });
+      save();
+    }
+    else if (el.hasAttribute("data-oshi")) { e.preventDefault(); toggle(el.getAttribute("data-oshi"), el.getAttribute("data-id")); }
     else if (el.hasAttribute("data-title")) { state.title = el.getAttribute("data-title"); save(); }
     else if (el.hasAttribute("data-clear")) { if (!confirm("推し登録をすべて解除しますか？")) return; state.teams = []; state.players = []; save(); }
     var y = window.scrollY; route(); window.scrollTo(0, y);

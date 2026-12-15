@@ -179,7 +179,7 @@ for (const [n, [id, t]] of teamEntries.entries()) {
   log(`[${n + 1}/${teamEntries.length}] ${wiki}/${t.page}`);
   if (TITLE[t.title].br || TITLE[t.title].leagueOnly) {
     // バトロワ・格ゲー（チームページに他のゲームの選手も載る）：チームページは読まない（試合はロビーから、メンバーはリーグの参加者欄から）
-    teamsOut[id] = { id, titleId: t.title, name: t.page.replace(/_/g, " "), short: t.short, color: t.color, lpPage: t.page };
+    teamsOut[id] = { id, titleId: t.title, name: t.page.replace(/_/g, " "), short: t.short, color: t.color, lpPage: t.page, org: t.org || null };
     const srcs = Object.values(LINEUP.seasons).flatMap((s) => s.leagues).filter((lg) => lg.title === t.title && lg.teams.includes(id)).flatMap((lg) => lg.sources || []);
     const got = srcs.length ? await wikitextMany(wiki, srcs, AGE.leagues) : {};
     let mem = [];
@@ -193,7 +193,7 @@ for (const [n, [id, t]] of teamEntries.entries()) {
   // VALORANT 等は /Matches、LoL は /Played_Matches
   const matchesHtml = (await parseHtml(wiki, t.page + "/Matches", AGE.matches)) || (await parseHtml(wiki, t.page + "/Played_Matches", AGE.matches));
   const roster = overview ? parseRoster(overview) : [];
-  teamsOut[id] = { id, titleId: t.title, name: t.page.replace(/_/g, " "), short: t.short, color: t.color, lpPage: t.page };
+  teamsOut[id] = { id, titleId: t.title, name: t.page.replace(/_/g, " "), short: t.short, color: t.color, lpPage: t.page, org: t.org || null };
   for (const p of roster) {
     playersOut.push({
       id: t.title + "-" + (p.page || p.handle).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
