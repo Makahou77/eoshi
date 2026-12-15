@@ -16,7 +16,7 @@ node tools/serve.mjs
 |---|---|
 | `#/` | トップ：推しの次の試合／今週の試合（日本勢のみ・タイトル絞り込み・推しだけ）／開催中の大会 |
 | `#/week/1` `#/week/-1` | 来週・先週 |
-| `#/game/valorant` `#/game/lol` | ゲーム別トップ：大会一覧・今後の日程・チーム一覧 |
+| `#/game/valorant` `#/game/apex` など | ゲーム別トップ：大会一覧・今後の日程・チーム一覧 |
 | `#/event/valorant%3ARed_Bull%2FHome_Ground%2F2026` | 大会ページ：期間・状態・配信先・日本勢の日程と結果 |
 | `#/teams` | チーム一覧＋海外で戦う日本人選手（大谷枠） |
 | `#/team/zeta` | チームページ：所属選手・これからの試合・最近の結果・遍歴 |
@@ -37,7 +37,7 @@ node tools/build-data.mjs --refresh  # 全部取り直す（parse は30秒に1�
 
 - 取得は Liquipedia の MediaWiki API のみ（LPDB・PandaScore は使わない）。User-Agent の連絡先メールは環境変数 `EOSHI_CONTACT` から読む（ファイルにも公開データにも書かない）
 - ロスター：各チームのトップページ（表示済み HTML）の「Active」表
-- 試合：VALORANT は `チーム/Matches`、LoL は `チーム/Played_Matches`（1ゲーム1行なのでシリーズにまとめる）。`matchesSince` 以降のみ
+- 試合：VALORANT は `チーム/Matches`。`matchesSince` 以降のみ
 - 大会：試合に出てくる大会と、チームページの「Upcoming Tournaments」。名前・期間・配信先は大会ページの Infobox
 - 日本勢が出ない試合・大会は表示しない
 
@@ -48,8 +48,8 @@ node tools/build-data.mjs --refresh  # 全部取り直す（parse は30秒に1�
   - `partnerOnly: true` … パートナー枠だけ（VCT Pacific など）
   - `teams` … 手で必ず入れるチーム ／ `exclude` … 入れないチーム
   - Liquipedia にチームページがないチーム（例：大会用の臨時チーム）は拾えない。ログに「拾えなかった」と出る
-- シーズンはタイトルごとに自動で切り替わる（`activeSeason: "auto"`）。そのシーズン年の大会（例 `VCT/2027/...`）が始まった日が開始日。VALORANT は 2026/12/2、LoL は 2026/11/10 から 2027 シーズン
-- 開始日を手で決めたいときは `lineup.json` のシーズンに `"starts": { "lol": "2027-01-01" }` のように書く
+- シーズンはタイトルごとに自動で切り替わる（`activeSeason: "auto"`）。そのシーズン年の大会（例 `VCT/2027/...`）が始まった日が開始日。VALORANT は 2026/12/2
+- 開始日を手で決めたいときは `lineup.json` のシーズンに `"starts": { "apex": "2027-01-01" }` のように書く
 - `?season=2026` などを付けると全タイトルをそのシーズンに固定して表示できる
 - `data/overseas.js` … 大谷枠（いまは空。`approved: true` の選手だけ出る）
 - `data/sample/` … 最初のモック用サンプル（いまは読み込んでいない）
@@ -64,3 +64,5 @@ node tools/build-data.mjs --refresh  # 全部取り直す（parse は30秒に1�
 - GitHub Actions（`.github/workflows/update.yml`）が毎時7分に Liquipedia から取り直し、`data/generated/live.js` をこのリポジトリに保存する。
 - Cloudflare Pages はこのリポジトリとつないであり、保存されるたびに自動で公開し直す（ビルドコマンド `sh tools/dist.sh`、出力 `dist`）。
 - 手元から push するときは、先に `git pull --rebase`（毎時のデータ更新コミットが入っているため）。
+
+- LoL は 2026/12/15 にやめた（見ないため）。戻すときは git の履歴から lineup.json の lol のタイトル・リーグ・チームを戻す

@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T10:33:00.272Z",
+ "fetchedAt": "2026-12-15T10:34:58.942Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -11,13 +11,6 @@ window.EOSHI.live = {
    "short": "VALO",
    "lpWiki": "valorant",
    "color": "#ff4655"
-  },
-  {
-   "id": "lol",
-   "name": "League of Legends",
-   "short": "LoL",
-   "lpWiki": "leagueoflegends",
-   "color": "#c8aa6e"
   },
   {
    "id": "apex",
@@ -52,28 +45,6 @@ window.EOSHI.live = {
      "teams": [
       "zeta",
       "dfm-val"
-     ]
-    },
-    {
-     "id": "lcp",
-     "title": "lol",
-     "name": "LCP",
-     "teams": [
-      "dfm-lol",
-      "shg"
-     ]
-    },
-    {
-     "id": "ljl",
-     "title": "lol",
-     "name": "LJL",
-     "teams": [
-      "fennel",
-      "uwinks",
-      "rayn",
-      "arneb",
-      "lgg",
-      "newmeta"
      ]
     },
     {
@@ -279,19 +250,6 @@ window.EOSHI.live = {
       "val-murash-gaming",
       "val-scarz"
      ]
-    },
-    {
-     "id": "ljl",
-     "title": "lol",
-     "name": "LJL（ELITE・RISING）",
-     "sources": [
-      "LJL/2027/Split 1"
-     ],
-     "teams": [
-      "shg",
-      "dfm-lol",
-      "fennel"
-     ]
     }
    ],
    "japanEvents": {
@@ -300,11 +258,6 @@ window.EOSHI.live = {
      "VCT/2027/Pacific/Cup 1/Japan"
     ],
     "apex": [],
-    "lol": [
-     "LJL/2027/Split 1",
-     "LJL/2027/Split 2",
-     "LJL/2027/Split 3"
-    ],
     "overwatch": [],
     "sf6": []
    },
@@ -318,10 +271,6 @@ window.EOSHI.live = {
     "apex": {
      "prefix": "Apex Legends Global Series/2027/",
      "match": "/APAC North$"
-    },
-    "lol": {
-     "prefix": "LJL/2027/",
-     "match": "^LJL/2027/Split \\d+$"
     },
     "overwatch": [
      {
@@ -344,14 +293,12 @@ window.EOSHI.live = {
  "seasonStarts": {
   "2026": {
    "valorant": "2026-01-22",
-   "lol": "2026-01-16",
    "apex": "2026-02-28",
    "overwatch": "2026-02-13",
    "sf6": "2026-08-25"
   },
   "2027": {
    "valorant": "2026-11-22",
-   "lol": "2026-11-10",
    "apex": "2027-01-28",
    "overwatch": null,
    "sf6": null
@@ -381,70 +328,6 @@ window.EOSHI.live = {
    "short": "CR",
    "color": "#e8202a",
    "lpPage": "Crazy_Raccoon"
-  },
-  "dfm-lol": {
-   "id": "dfm-lol",
-   "titleId": "lol",
-   "name": "DetonatioN FocusMe",
-   "short": "DFM",
-   "color": "#2f6fdb",
-   "lpPage": "DetonatioN_FocusMe"
-  },
-  "shg": {
-   "id": "shg",
-   "titleId": "lol",
-   "name": "Fukuoka SoftBank HAWKS gaming",
-   "short": "SHG",
-   "color": "#f2c200",
-   "lpPage": "Fukuoka_SoftBank_HAWKS_gaming"
-  },
-  "fennel": {
-   "id": "fennel",
-   "titleId": "lol",
-   "name": "FENNEL",
-   "short": "FL",
-   "color": "#ef4b6c",
-   "lpPage": "FENNEL"
-  },
-  "uwinks": {
-   "id": "uwinks",
-   "titleId": "lol",
-   "name": "Uwinks",
-   "short": "UWN",
-   "color": "#22b5c9",
-   "lpPage": "Uwinks"
-  },
-  "rayn": {
-   "id": "rayn",
-   "titleId": "lol",
-   "name": "RAYN Clocks",
-   "short": "RAYN",
-   "color": "#8c7ae6",
-   "lpPage": "RAYN_Clocks"
-  },
-  "arneb": {
-   "id": "arneb",
-   "titleId": "lol",
-   "name": "Arneb",
-   "short": "ANB",
-   "color": "#f39c12",
-   "lpPage": "Arneb"
-  },
-  "lgg": {
-   "id": "lgg",
-   "titleId": "lol",
-   "name": "L Guide Gaming",
-   "short": "LGG",
-   "color": "#2ecc71",
-   "lpPage": "L_Guide_Gaming"
-  },
-  "newmeta": {
-   "id": "newmeta",
-   "titleId": "lol",
-   "name": "New Meta",
-   "short": "NM",
-   "color": "#e67e22",
-   "lpPage": "New_Meta"
   },
   "ape-crazy-thieves": {
    "id": "ape-crazy-thieves",
@@ -1195,493 +1078,6 @@ window.EOSHI.live = {
    "changes": [],
    "twitch": "sugarz3ro",
    "youtube": "sugarz3ro"
-  },
-  {
-   "id": "lol-van-kim-seung-hoo",
-   "teamId": "shg",
-   "handle": "van",
-   "name": "Kim Seung-hoo",
-   "role": "Jungle",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2025-12-06",
-   "lpPage": "Van_(Kim_Seung-Hoo)",
-   "history": [
-    {
-     "period": "2025/12〜",
-     "team": "Fukuoka SoftBank HAWKS gaming"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-aria",
-   "teamId": "shg",
-   "handle": "Aria",
-   "name": "Lee Ga-eul",
-   "role": "Mid",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2025-12-06",
-   "lpPage": "Aria",
-   "history": [
-    {
-     "period": "2025/12〜",
-     "team": "Fukuoka SoftBank HAWKS gaming"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": [],
-   "twitch": "tpgns8829"
-  },
-  {
-   "id": "lol-marble",
-   "teamId": "shg",
-   "handle": "Marble",
-   "name": "Rei Shimaya",
-   "role": "Bot",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2022-02-08",
-   "lpPage": "Marble",
-   "history": [
-    {
-     "period": "2022/02〜",
-     "team": "Fukuoka SoftBank HAWKS gaming"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": [],
-   "twitch": "marbleclz"
-  },
-  {
-   "id": "lol-vsta",
-   "teamId": "shg",
-   "handle": "Vsta",
-   "name": "Oh Hyo-seong",
-   "role": "Support",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2025-12-06",
-   "lpPage": "Vsta",
-   "history": [
-    {
-     "period": "2025/12〜",
-     "team": "Fukuoka SoftBank HAWKS gaming"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": [],
-   "twitch": "dhgytjd123"
-  },
-  {
-   "id": "lol-kkkkkkkkk",
-   "teamId": "fennel",
-   "handle": "kkkkkkkkk",
-   "name": "Kouki Ohno",
-   "role": "Top",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-01-26",
-   "lpPage": "Kkkkkkkkk",
-   "history": [
-    {
-     "period": "2026/01〜",
-     "team": "FENNEL"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": [],
-   "twitch": "kxkxkx3"
-  },
-  {
-   "id": "lol-ellim",
-   "teamId": "fennel",
-   "handle": "Ellim",
-   "name": "Choi El-lim",
-   "role": "Jungle",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2026-01-26",
-   "lpPage": "Ellim",
-   "history": [
-    {
-     "period": "2026/01〜",
-     "team": "FENNEL"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-elative",
-   "teamId": "uwinks",
-   "handle": "Elative",
-   "name": "An Chi-wan",
-   "role": "Jungle",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2025-12-30",
-   "lpPage": "Elative",
-   "history": [
-    {
-     "period": "2025/12〜",
-     "team": "Uwinks"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-anakin",
-   "teamId": "uwinks",
-   "handle": "anakin",
-   "name": "Haruhisa Yamamoto",
-   "role": "Support",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2025-12-30",
-   "lpPage": "Anakin",
-   "history": [
-    {
-     "period": "2025/12〜",
-     "team": "Uwinks"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-f4ke",
-   "teamId": "uwinks",
-   "handle": "f4ke",
-   "name": "Hiroki Ito",
-   "role": "Support (Loan)",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-04-25",
-   "lpPage": "F4ke",
-   "history": [
-    {
-     "period": "2026/04〜",
-     "team": "Uwinks"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-gecko",
-   "teamId": "rayn",
-   "handle": "Gecko",
-   "name": "Jeon Sang-il",
-   "role": "Top",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2026-04-24",
-   "lpPage": "Gecko",
-   "history": [
-    {
-     "period": "2026/04〜",
-     "team": "RAYN Clocks"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-kangkuk",
-   "teamId": "rayn",
-   "handle": "Kangkuk",
-   "name": "Kim Kang-kuk",
-   "role": "Jungle",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2026-04-24",
-   "lpPage": "Kangkuk",
-   "history": [
-    {
-     "period": "2026/04〜",
-     "team": "RAYN Clocks"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-razer-koji-kuwajima",
-   "teamId": "rayn",
-   "handle": "Razer",
-   "name": "Koji Kuwajima",
-   "role": "Mid",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-04-24",
-   "lpPage": "Razer_(Koji_Kuwajima)",
-   "history": [
-    {
-     "period": "2026/04〜",
-     "team": "RAYN Clocks"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": [],
-   "twitch": "razer041221"
-  },
-  {
-   "id": "lol-fluid",
-   "teamId": "rayn",
-   "handle": "Fluid",
-   "name": "Yutaka Inoue",
-   "role": "Bot",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-04-24",
-   "lpPage": "Fluid",
-   "history": [
-    {
-     "period": "2026/04〜",
-     "team": "RAYN Clocks"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-autefu",
-   "teamId": "rayn",
-   "handle": "Autefu",
-   "name": null,
-   "role": "Support (Substitute)",
-   "flag": null,
-   "captain": false,
-   "joinDate": "2026-04-24",
-   "lpPage": null,
-   "history": [
-    {
-     "period": "2026/04〜",
-     "team": "RAYN Clocks"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-horange",
-   "teamId": "arneb",
-   "handle": "HorangE",
-   "name": "Moon In-hyeon",
-   "role": "Top",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2026-11-30",
-   "lpPage": "HorangE",
-   "history": [
-    {
-     "period": "2026/11〜",
-     "team": "Arneb"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-thunderd",
-   "teamId": "arneb",
-   "handle": "ThunderD",
-   "name": null,
-   "role": "Jungle",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-11-30",
-   "lpPage": null,
-   "history": [
-    {
-     "period": "2026/11〜",
-     "team": "Arneb"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-karaage",
-   "teamId": "arneb",
-   "handle": "Karaage",
-   "name": "Koga Kanno",
-   "role": "Mid",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-11-30",
-   "lpPage": "Karaage",
-   "history": [
-    {
-     "period": "2026/11〜",
-     "team": "Arneb"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-vox",
-   "teamId": "arneb",
-   "handle": "Vox",
-   "name": "Kim Yu-Jin",
-   "role": "Bot",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2026-11-30",
-   "lpPage": "Vox",
-   "history": [
-    {
-     "period": "2026/11〜",
-     "team": "Arneb"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": [],
-   "twitch": "yujin_lolad"
-  },
-  {
-   "id": "lol-taiyaki",
-   "teamId": "arneb",
-   "handle": "Taiyaki",
-   "name": "Tojo Taishin",
-   "role": "Support",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-11-30",
-   "lpPage": "Taiyaki",
-   "history": [
-    {
-     "period": "2026/11〜",
-     "team": "Arneb"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-snowrabbit",
-   "teamId": "lgg",
-   "handle": "SnowRabbit",
-   "name": "Yukito Yasuda",
-   "role": "Top",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2025-12-23",
-   "lpPage": "SnowRabbit",
-   "history": [
-    {
-     "period": "2025/12〜",
-     "team": "L Guide Gaming"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-wiz",
-   "teamId": "lgg",
-   "handle": "Wiz",
-   "name": "Na Yoo-joon",
-   "role": "Jungle",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2026-11-01",
-   "lpPage": "Wiz",
-   "history": [
-    {
-     "period": "2026/11〜",
-     "team": "L Guide Gaming"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-rre",
-   "teamId": "lgg",
-   "handle": "rre",
-   "name": "Kodai Tamura",
-   "role": "Mid",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-07-01",
-   "lpPage": "Rre",
-   "history": [
-    {
-     "period": "2026/07〜",
-     "team": "L Guide Gaming"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
-  },
-  {
-   "id": "lol-gimi",
-   "teamId": "lgg",
-   "handle": "Gimi",
-   "name": "Kim Min-gyu",
-   "role": "Bot",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2026-11-01",
-   "lpPage": "Gimi",
-   "history": [
-    {
-     "period": "2026/11〜",
-     "team": "L Guide Gaming"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": [],
-   "twitch": "uwinks1234"
-  },
-  {
-   "id": "lol-chico",
-   "teamId": "lgg",
-   "handle": "Chico",
-   "name": "Hibiki Yamane",
-   "role": "Support",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-11-01",
-   "lpPage": "Chico",
-   "history": [
-    {
-     "period": "2026/11〜",
-     "team": "L Guide Gaming"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
   },
   {
    "id": "apex-phony",
@@ -7287,320 +6683,6 @@ window.EOSHI.live = {
  ],
  "events": [
   {
-   "id": "leagueoflegends:LCP/2026/Split_1",
-   "titleId": "lol",
-   "lpPage": "LCP/2026/Split_1",
-   "name": "LCP 2026 Split 1",
-   "sdate": "2026-01-16",
-   "edate": "2026-03-01",
-   "tier": "1",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/lolpacificen"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@lolpacificen"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "titleId": "lol",
-   "lpPage": "LJL/2026/Winter_Series/Open_Qualifier",
-   "name": "LJL 2026 Winter Series Open Qualifier",
-   "sdate": "2026-01-31",
-   "edate": "2026-02-08",
-   "tier": "2|liquipediatiertype=Qualifier",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/riotgamesjp"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@official_LJL"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:LJL/2026/Winter_Series",
-   "titleId": "lol",
-   "lpPage": "LJL/2026/Winter_Series",
-   "name": "LJL 2026 Winter Series",
-   "sdate": "2026-02-21",
-   "edate": "2026-03-29",
-   "tier": "2",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/riotgamesjp"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@official_LJL"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:LCP/2026/Split_2",
-   "titleId": "lol",
-   "lpPage": "LCP/2026/Split_2",
-   "name": "LCP 2026 Split 2",
-   "sdate": "2026-04-04",
-   "edate": "2026-06-07",
-   "tier": "1",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/lolpacificen"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@lolpacificen"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "titleId": "lol",
-   "lpPage": "LJL/2026/Spring_Series/Open_Qualifier",
-   "name": "LJL 2026 Spring Series Open Qualifier",
-   "sdate": "2026-04-11",
-   "edate": "2026-04-19",
-   "tier": "2|liquipediatiertype=Qualifier",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/riotgamesjp"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@official_LJL"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:LJL/2026/Spring_Series",
-   "titleId": "lol",
-   "lpPage": "LJL/2026/Spring_Series",
-   "name": "LJL 2026 Spring Series",
-   "sdate": "2026-04-29",
-   "edate": "2026-06-14",
-   "tier": "2",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/riotgamesjp"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@official_LJL"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:Esports_World_Cup/2026/APAC",
-   "titleId": "lol",
-   "lpPage": "Esports_World_Cup/2026/APAC",
-   "name": "Esports World Cup 2026 - APAC Qualifier",
-   "sdate": "2026-05-05",
-   "edate": "2026-05-20",
-   "tier": "2|liquipediatiertype=Qualifier",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/EWC_STCArena_EN"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/channel/UCENNtCRTPTdH_IGXs42LuHQ"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:Asia_Masters/2026",
-   "titleId": "lol",
-   "lpPage": "Asia_Masters/2026",
-   "name": "2026 Asia Masters",
-   "sdate": "2026-06-08",
-   "edate": "2026-06-21",
-   "tier": "2",
-   "streams": [],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:LJL/2026/Summer_Championship",
-   "titleId": "lol",
-   "lpPage": "LJL/2026/Summer_Championship",
-   "name": "LJL 2026 Summer Championship",
-   "sdate": "2026-07-17",
-   "edate": "2026-09-06",
-   "tier": "2",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/riotgamesjp"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@official_LJL"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:LCP/2026/Split_3",
-   "titleId": "lol",
-   "lpPage": "LCP/2026/Split_3",
-   "name": "LCP 2026 Split 3",
-   "sdate": "2026-07-24",
-   "edate": "2026-08-30",
-   "tier": "1",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/lolpacificen"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@lolpacificen"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:World_Star_Challengers_Invitational/2026",
-   "titleId": "lol",
-   "lpPage": "World_Star_Challengers_Invitational/2026",
-   "name": "2026 World Star Challengers Invitational",
-   "sdate": "2026-09-20",
-   "edate": "2026-10-02",
-   "tier": "2",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/riotgames"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/lolesports"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:LCP/2027/Promotion",
-   "titleId": "lol",
-   "lpPage": "LCP/2027/Promotion",
-   "name": "LCP 2027 Promotion",
-   "sdate": "2026-11-10",
-   "edate": "2026-11-13",
-   "tier": "1 |liquipediatiertype=qualifier",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/lolpacificen"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@lolpacificen"
-    }
-   ],
-   "official": null,
-   "upcoming": []
-  },
-  {
-   "id": "leagueoflegends:LJL/2027/Split_1",
-   "titleId": "lol",
-   "lpPage": "LJL/2027/Split_1",
-   "name": "LJL 2027 Split 1",
-   "sdate": "2027-01-22",
-   "edate": "2027-02-14",
-   "tier": "2",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/riotgamesjp"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@official_LJL"
-    }
-   ],
-   "official": null,
-   "upcoming": [
-    "dfm-lol",
-    "shg",
-    "fennel"
-   ]
-  },
-  {
-   "id": "leagueoflegends:LJL/2027/Split_2",
-   "titleId": "lol",
-   "lpPage": "LJL/2027/Split_2",
-   "name": "LJL 2027 Split 2",
-   "sdate": "2027-04-16",
-   "edate": "2027-05-16",
-   "tier": "2",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/riotgamesjp"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@official_LJL"
-    }
-   ],
-   "official": null,
-   "upcoming": [
-    "shg"
-   ]
-  },
-  {
-   "id": "leagueoflegends:LJL/2027/Split_3",
-   "titleId": "lol",
-   "lpPage": "LJL/2027/Split_3",
-   "name": "LJL 2027 Split 3",
-   "sdate": "2027-07-31",
-   "edate": "2027-09-05",
-   "tier": "2",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/riotgamesjp"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/@official_LJL"
-    }
-   ],
-   "official": null,
-   "upcoming": [
-    "shg"
-   ]
-  },
-  {
    "id": "valorant:VCT/2026/Pacific_League/Kickoff",
    "titleId": "valorant",
    "lpPage": "VCT/2026/Pacific_League/Kickoff",
@@ -8671,57 +7753,6 @@ window.EOSHI.live = {
  ],
  "matches": [
   {
-   "ts": 1768552200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 1",
-   "tourText": "LCP 2026 Split 1 - Week 1",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Deep Cross Gaming",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1768638600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 1",
-   "tourText": "LCP 2026 Split 1 - Week 1",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "MVK Esports",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1768725000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 1",
-   "tourText": "LCP 2026 Split 1 - Week 1",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Secret Whales",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1769076600,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Kickoff",
@@ -8731,23 +7762,6 @@ window.EOSHI.live = {
    "type": "Literal",
    "a": "zeta",
    "b": "FULL SENSE",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1769148000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 2",
-   "tourText": "LCP 2026 Split 1 - Week 2",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "CTBC Flying Oyster",
    "score": [
     0,
     2
@@ -8770,40 +7784,6 @@ window.EOSHI.live = {
     0
    ],
    "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1769243400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 2",
-   "tourText": "LCP 2026 Split 1 - Week 2",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Ground Zero Gaming",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1769329800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 2",
-   "tourText": "LCP 2026 Split 1 - Week 2",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "GAM Esports",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
    "bo": 3
   },
   {
@@ -8841,23 +7821,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1769675400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 3",
-   "tourText": "LCP 2026 Split 1 - Week 3",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "CTBC Flying Oyster",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1769681100,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Kickoff",
@@ -8875,499 +7838,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1769752800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 3",
-   "tourText": "LCP 2026 Split 1 - Week 3",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Secret Whales",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1769823000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "VelbeliKaizokudan",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769823000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Fast8",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1769823000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "NOVEX",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1769826600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "V3 Esports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769826600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "CAG Osaka",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769826600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "Fast8",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769826600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Bamboo Juice",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769830200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Revolution Victory X",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769830200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "UECeSportsPlusPlus",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769830200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "VelbeliKaizokudan",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769830200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Clocks",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769833800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "NOVEX",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1769833800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "newmeta",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1769833800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Winter Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "CAG Osaka",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769848200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 3",
-   "tourText": "LCP 2026 Split 1 - Week 3",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "MVK Esports",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1769909400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Bamboo Juice",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1769909400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Rising Gaming",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769909400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "V3 Esports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769909400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Fast8",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1769913000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Clocks",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1769913000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1769913000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "UECeSportsPlusPlus",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769913000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "CAG Osaka",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769916600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "arneb",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769916600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "Revolution Victory X",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769916600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "UECeSportsPlusPlus",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769920200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Fast8",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1769920200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Winter Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "newmeta",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
    "ts": 1769932800,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Kickoff",
@@ -9382,23 +7852,6 @@ window.EOSHI.live = {
     1
    ],
    "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1769934600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 3",
-   "tourText": "LCP 2026 Split 1 - Week 3",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Ground Zero Gaming",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
    "bo": 3
   },
   {
@@ -9589,23 +8042,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1770271200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 4",
-   "tourText": "LCP 2026 Split 1 - Week 4",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "GAM Esports",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1770278400,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Kickoff",
@@ -9620,23 +8056,6 @@ window.EOSHI.live = {
     1
    ],
    "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1770280200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 4",
-   "tourText": "LCP 2026 Split 1 - Week 4",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Deep Cross Gaming",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
    "bo": 3
   },
   {
@@ -9657,244 +8076,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1770427800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "CAG Osaka",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770427800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "VelbeliKaizokudan",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770427800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "NOVEX",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1770427800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Rising Gaming",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1770431400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "UECeSportsPlusPlus",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770431400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "V3 Esports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770431400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "Rising Gaming",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770431400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770435000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "newmeta",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770435000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Revolution Victory X",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770435000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "Bamboo Juice",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770438600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Rising Gaming",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1770438600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "NOVEX",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1770438600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Winter Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
    "ts": 1770451200,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Kickoff",
@@ -9910,193 +8091,6 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
-  },
-  {
-   "ts": 1770453000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "レギュラーシーズン Week 4",
-   "tourText": "LCP 2026 Split 1 - Week 4",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "shg",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1770517800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Winter Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1770517800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Winter Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Bamboo Juice",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1770517800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Winter Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "lgg",
-   "b": "Clocks",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1770517800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Winter Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "VelbeliKaizokudan",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770521400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Winter Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "lgg",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1770521400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Winter Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Clocks",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770521400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Winter Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "V3 Esports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770525000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Winter Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "lgg",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1770525000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Winter Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Revolution Victory X",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1770876000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "プレーオフ",
-   "tourText": "LCP 2026 Split 1 - Playoffs",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "GAM Esports",
-   "score": [
-    3,
-    0
-   ],
-   "result": "win",
-   "bo": 5
   },
   {
    "ts": 1770966000,
@@ -10127,23 +8121,6 @@ window.EOSHI.live = {
    "b": "Team Falcons",
    "score": [
     0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
-   "ts": 1771048800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "プレーオフ",
-   "tourText": "LCP 2026 Split 1 - Playoffs",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Secret Whales",
-   "score": [
-    1,
     3
    ],
    "result": "loss",
@@ -10422,74 +8399,6 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
-   "ts": 1771660800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "NOVEX",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1771664400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "Fast8",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1771671600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "newmeta",
-   "b": "VARREL Youth",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1771678800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Yang Yang Gaming",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
    "ts": 1771718400,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
@@ -10541,74 +8450,6 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
-   "ts": 1771747200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "VARREL Youth",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1771750800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Yang Yang Gaming",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1771754400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "newmeta",
-   "b": "DetonatioN FocusMe Academy",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1771758000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Clocks",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
    "ts": 1771761600,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Japan/Open_Qualifier",
@@ -10647,91 +8488,6 @@ window.EOSHI.live = {
    "vods": [],
    "bo": 5,
    "jpEvent": true
-  },
-  {
-   "ts": 1771840800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "uwinks",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1771844400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "DetonatioN FocusMe Academy",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1771851600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Winter Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1772172000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "プレーオフ",
-   "tourText": "LCP 2026 Split 1 - Playoffs",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Ground Zero Gaming",
-   "score": [
-    3,
-    1
-   ],
-   "result": "win",
-   "bo": 5
-  },
-  {
-   "ts": 1772258400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_1",
-   "stage": "プレーオフ",
-   "tourText": "LCP 2026 Split 1 - Playoffs",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Deep Cross Gaming",
-   "score": [
-    2,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
   },
   {
    "ts": 1772334000,
@@ -11383,23 +9139,6 @@ window.EOSHI.live = {
   },
   {
    "ts": 1772442000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Winter Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "NOVEX",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1772442000,
    "end": 1772452800,
    "titleId": "apex",
    "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
@@ -11505,142 +9244,6 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
-  },
-  {
-   "ts": 1772445600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Winter Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Fast8",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1772449200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Winter Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Rising Gaming",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1772452800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Winter Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1772532000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Winter Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Rising Gaming",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1772539200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Winter Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Clocks",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1772542800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Winter Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "newmeta",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1772784000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 3",
-   "tourText": "LJL 2026 Winter Series - Week 3",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "lgg",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1772794800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 3",
-   "tourText": "LJL 2026 Winter Series - Week 3",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
   },
   {
    "ts": 1772938800,
@@ -12291,40 +9894,6 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
-   "ts": 1772956800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 3",
-   "tourText": "LJL 2026 Winter Series - Week 3",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Clocks",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1772967600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 3",
-   "tourText": "LJL 2026 Winter Series - Week 3",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "NOVEX",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
    "ts": 1773046800,
    "end": 1773057600,
    "titleId": "apex",
@@ -12431,40 +10000,6 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
-  },
-  {
-   "ts": 1773388800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 4",
-   "tourText": "LJL 2026 Winter Series - Week 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "VARREL Youth",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1773475200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 4",
-   "tourText": "LJL 2026 Winter Series - Week 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "VARREL Youth",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
   },
   {
    "ts": 1773543600,
@@ -13113,40 +10648,6 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
-  },
-  {
-   "ts": 1773561600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 4",
-   "tourText": "LJL 2026 Winter Series - Week 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Rising Gaming",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1773572400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "メインステージ Week 4",
-   "tourText": "LJL 2026 Winter Series - Week 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "NOVEX",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
   },
   {
    "ts": 1773651600,
@@ -14404,23 +11905,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1774684800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "プレーオフ",
-   "tourText": "LJL 2026 Winter Series - Playoffs",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Clocks",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
    "ts": 1774688400,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -14432,23 +11916,6 @@ window.EOSHI.live = {
    "b": "Crest Gaming Zst",
    "score": [
     1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1774695600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "プレーオフ",
-   "tourText": "LJL 2026 Winter Series - Playoffs",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "Rising Gaming",
-   "score": [
-    0,
     2
    ],
    "result": "loss",
@@ -14470,23 +11937,6 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
-  },
-  {
-   "ts": 1774774800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Winter_Series",
-   "stage": "プレーオフ",
-   "tourText": "LJL 2026 Winter Series - Playoffs",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Rising Gaming",
-   "score": [
-    3,
-    0
-   ],
-   "result": "win",
-   "bo": 5
   },
   {
    "ts": 1774776600,
@@ -14694,23 +12144,6 @@ window.EOSHI.live = {
   },
   {
    "ts": 1775293200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 1",
-   "tourText": "LCP 2026 Split 2 - Week 1",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Ground Zero Gaming",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1775293200,
    "end": 1775304000,
    "titleId": "apex",
    "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
@@ -14846,23 +12279,6 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 5
-  },
-  {
-   "ts": 1775379600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 1",
-   "tourText": "LCP 2026 Split 2 - Week 1",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "CTBC Flying Oyster",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
   },
   {
    "ts": 1775379600,
@@ -15332,193 +12748,6 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
-   "ts": 1775880000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Fast8",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775880000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "VelbeliKaizokudan",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775880000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "NOVEX",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775883600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Bamboo Juice",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775883600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "V3 Esports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775883600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775887200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Yang Yang Gaming",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775887200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "UTeSports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775887200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "CAG Osaka",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775890800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "VARREL Youth",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1775890800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 1",
-   "tourText": "LJL 2026 Spring Qualifier - Day 1",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "newmeta",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
    "ts": 1775892300,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
@@ -15534,23 +12763,6 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 5
-  },
-  {
-   "ts": 1775898000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 2",
-   "tourText": "LCP 2026 Split 2 - Week 2",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "CTBC Flying Oyster",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
   },
   {
    "ts": 1775962800,
@@ -15985,91 +13197,6 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
-   "ts": 1775970000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Spring Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Fast8",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775970000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Spring Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "VelbeliKaizokudan",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775973600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Spring Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "NOVEX",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775973600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Spring Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Bamboo Juice",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775973600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Spring Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "V3 Esports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
    "ts": 1775973600,
    "end": 1775984400,
    "titleId": "apex",
@@ -16286,57 +13413,6 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
-   "ts": 1775977200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Spring Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775977200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Spring Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Yang Yang Gaming",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1775977200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 2",
-   "tourText": "LJL 2026 Spring Qualifier - Day 2",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "UTeSports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
    "ts": 1775979900,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
@@ -16368,23 +13444,6 @@ window.EOSHI.live = {
     2
    ],
    "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1775984400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 2",
-   "tourText": "LCP 2026 Split 2 - Week 2",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Ground Zero Gaming",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
    "bo": 3
   },
   {
@@ -16909,176 +13968,6 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
-   "ts": 1776484800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "CAG Osaka",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776484800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "VARREL Youth",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1776488400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "arneb",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1776488400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Fast8",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776492000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "VelbeliKaizokudan",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776492000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "NOVEX",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776492000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Bamboo Juice",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776495600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "V3 Esports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776495600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "Inferno Drive Tokyo",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776495600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 3",
-   "tourText": "LJL 2026 Spring Qualifier - Day 3",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Yang Yang Gaming",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
    "ts": 1776498000,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1/Korea",
@@ -17122,125 +14011,6 @@ window.EOSHI.live = {
    "type": "Offline",
    "a": "zeta",
    "b": "dfm-val",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1776511800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 3",
-   "tourText": "LCP 2026 Split 2 - Week 3",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "MVK Esports",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1776571200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Spring Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "UTeSports",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776571200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Spring Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "arneb",
-   "b": "CAG Osaka",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776571200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Spring Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "newmeta",
-   "b": "VARREL Youth",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1776574800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Spring Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "newmeta",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1776582000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
-   "stage": "Day 4",
-   "tourText": "LJL 2026 Spring Qualifier - Day 4",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "uwinks",
-   "b": "VARREL Youth",
-   "score": [
-    1,
-    0
-   ],
-   "result": "win",
-   "bo": 1
-  },
-  {
-   "ts": 1776589200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 3",
-   "tourText": "LCP 2026 Split 2 - Week 3",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Secret Whales",
    "score": [
     1,
     2
@@ -17402,23 +14172,6 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 5
-  },
-  {
-   "ts": 1777107600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 4",
-   "tourText": "LCP 2026 Split 2 - Week 4",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "GAM Esports",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
   },
   {
    "ts": 1777113000,
@@ -18138,23 +14891,6 @@ window.EOSHI.live = {
   },
   {
    "ts": 1777194000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 4",
-   "tourText": "LCP 2026 Split 2 - Week 4",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Deep Cross Gaming",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1777194000,
    "end": 1777204800,
    "titleId": "apex",
    "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
@@ -18523,108 +15259,6 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
-   "ts": 1777449600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Spring Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "DetonatioN FocusMe Academy",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1777460400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Spring Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "Rising Gaming",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1777536000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Spring Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "rayn",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1777546800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Spring Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "arneb",
-   "b": "newmeta",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1777622400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Spring Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "DetonatioN FocusMe Academy",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1777633200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 1",
-   "tourText": "LJL 2026 Spring Series - Week 1",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "newmeta",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1777634400,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_1",
@@ -18764,23 +15398,6 @@ window.EOSHI.live = {
    ],
    "bo": 7,
    "jpEvent": false
-  },
-  {
-   "ts": 1777798800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 5",
-   "tourText": "LCP 2026 Split 2 - Week 5",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "shg",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
   },
   {
    "ts": 1777798800,
@@ -19012,40 +15629,6 @@ window.EOSHI.live = {
    "jpEvent": false
   },
   {
-   "ts": 1777881600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Spring Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "arneb",
-   "b": "Rising Gaming",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1777892400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Spring Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "rayn",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
    "ts": 1777960800,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
@@ -19080,23 +15663,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1777968000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Spring Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "DetonatioN FocusMe Academy",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
    "ts": 1777969800,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
@@ -19111,23 +15677,6 @@ window.EOSHI.live = {
     0
    ],
    "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1777971600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:Esports_World_Cup/2026/APAC",
-   "stage": null,
-   "tourText": "EWC 2026 - APAC Qualifier",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Secret Whales",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
    "bo": 3
   },
   {
@@ -19162,23 +15711,6 @@ window.EOSHI.live = {
     2
    ],
    "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1777978800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Spring Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "newmeta",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
    "bo": 3
   },
   {
@@ -19233,23 +15765,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1778054400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Spring Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "Rising Gaming",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1778056800,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_1",
@@ -19264,23 +15779,6 @@ window.EOSHI.live = {
     2
    ],
    "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1778058000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:Esports_World_Cup/2026/APAC",
-   "stage": null,
-   "tourText": "EWC 2026 - APAC Qualifier",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "shg",
-   "b": "MVK Esports",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
    "bo": 3
   },
   {
@@ -19315,40 +15813,6 @@ window.EOSHI.live = {
     2
    ],
    "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1778065200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 2",
-   "tourText": "LJL 2026 Spring Series - Week 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "rayn",
-   "b": "arneb",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1778144400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:Esports_World_Cup/2026/APAC",
-   "stage": null,
-   "tourText": "EWC 2026 - APAC Qualifier",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "shg",
-   "b": "CTBC Flying Oyster",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
    "bo": 3
   },
   {
@@ -19531,40 +15995,6 @@ window.EOSHI.live = {
    "jpEvent": false
   },
   {
-   "ts": 1778403600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 6",
-   "tourText": "LCP 2026 Split 2 - Week 6",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Deep Cross Gaming",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1778412600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 6",
-   "tourText": "LCP 2026 Split 2 - Week 6",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "GAM Esports",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1778484600,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2/Advance_Stage",
@@ -19693,23 +16123,6 @@ window.EOSHI.live = {
    "type": "Online",
    "a": "zeta",
    "b": "Gen.G Esports",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1778576400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:Esports_World_Cup/2026/APAC",
-   "stage": null,
-   "tourText": "EWC 2026 - APAC Qualifier",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Deep Cross Gaming",
    "score": [
     0,
     2
@@ -20229,40 +16642,6 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
-   "ts": 1778745600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 3",
-   "tourText": "LJL 2026 Spring Series - Week 3",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "lgg",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1778749200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:Esports_World_Cup/2026/APAC",
-   "stage": null,
-   "tourText": "EWC 2026 - APAC Qualifier",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "shg",
-   "b": "Secret Whales",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1778749200,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
@@ -20496,23 +16875,6 @@ window.EOSHI.live = {
   },
   {
    "ts": 1778756400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 3",
-   "tourText": "LJL 2026 Spring Series - Week 3",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "arneb",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1778756400,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Japan/Open_Qualifier",
    "stage": "Day 3",
@@ -20686,108 +17048,6 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
-   "ts": 1778842800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 3",
-   "tourText": "LJL 2026 Spring Series - Week 3",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "rayn",
-   "b": "newmeta",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1778931000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 7",
-   "tourText": "LCP 2026 Split 2 - Week 7",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "MVK Esports",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1779008400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "レギュラーシーズン Week 7",
-   "tourText": "LCP 2026 Split 2 - Week 7",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Secret Whales",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1779181200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:Esports_World_Cup/2026/APAC",
-   "stage": null,
-   "tourText": "EWC 2026 - APAC Qualifier",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "shg",
-   "b": "GAM Esports",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1779350400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 4",
-   "tourText": "LJL 2026 Spring Series - Week 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "uwinks",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1779361200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 4",
-   "tourText": "LJL 2026 Spring Series - Week 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "newmeta",
-   "b": "Rising Gaming",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1779424200,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Champions_Clash",
@@ -20864,40 +17124,6 @@ window.EOSHI.live = {
     2
    ],
    "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1779436800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 4",
-   "tourText": "LJL 2026 Spring Series - Week 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "rayn",
-   "b": "DetonatioN FocusMe Academy",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1779447600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 4",
-   "tourText": "LJL 2026 Spring Series - Week 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "arneb",
-   "b": "lgg",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
    "bo": 3
   },
   {
@@ -21829,23 +18055,6 @@ window.EOSHI.live = {
   },
   {
    "ts": 1779613200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_2",
-   "stage": "プレーオフ",
-   "tourText": "LCP 2026 Split 2 - Playoffs",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Deep Cross Gaming",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
-   "ts": 1779613200,
    "end": 1779624000,
    "titleId": "apex",
    "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
@@ -22231,74 +18440,6 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
-   "ts": 1779868800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 5",
-   "tourText": "LJL 2026 Spring Series - Week 5",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "newmeta",
-   "b": "DetonatioN FocusMe Academy",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1779879600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 5",
-   "tourText": "LJL 2026 Spring Series - Week 5",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "arneb",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1779955200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 5",
-   "tourText": "LJL 2026 Spring Series - Week 5",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "lgg",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1779966000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 5",
-   "tourText": "LJL 2026 Spring Series - Week 5",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "rayn",
-   "b": "Rising Gaming",
-   "score": [
-    1,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1780038000,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2",
@@ -22681,23 +18822,6 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
-   "ts": 1780473600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 6",
-   "tourText": "LJL 2026 Spring Series - Week 6",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "arneb",
-   "b": "DetonatioN FocusMe Academy",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
    "ts": 1780480800,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2",
@@ -22710,23 +18834,6 @@ window.EOSHI.live = {
    "score": [
     2,
     0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1780484400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 6",
-   "tourText": "LJL 2026 Spring Series - Week 6",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "newmeta",
-   "score": [
-    2,
-    1
    ],
    "result": "win",
    "bo": 3
@@ -22746,40 +18853,6 @@ window.EOSHI.live = {
     0
    ],
    "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1780560000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 6",
-   "tourText": "LJL 2026 Spring Series - Week 6",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "rayn",
-   "b": "lgg",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1780570800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "メインステージ Week 6",
-   "tourText": "LJL 2026 Spring Series - Week 6",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Rising Gaming",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
    "bo": 3
   },
   {
@@ -23711,23 +19784,6 @@ window.EOSHI.live = {
    "jpEvent": false
   },
   {
-   "ts": 1780902000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:Asia_Masters/2026",
-   "stage": "グループステージ Group B",
-   "tourText": "Asia Masters 2026 - Group B",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Bilibili Gaming Junior",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
    "ts": 1780909200,
    "end": 1780920000,
    "titleId": "apex",
@@ -23938,23 +19994,6 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
-   "ts": 1781078400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:Asia_Masters/2026",
-   "stage": "グループステージ Group B",
-   "tourText": "Asia Masters 2026 - Group B",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "KT Rolster Challengers",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1781256900,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
@@ -23989,23 +20028,6 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
-   "ts": 1781337600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "プレーオフ",
-   "tourText": "LJL 2026 Spring Series - Playoffs",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "uwinks",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
    "ts": 1781340300,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
@@ -24023,23 +20045,6 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
-   "ts": 1781348400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "プレーオフ",
-   "tourText": "LJL 2026 Spring Series - Playoffs",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "arneb",
-   "b": "Rising Gaming",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1781422200,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
@@ -24052,23 +20057,6 @@ window.EOSHI.live = {
    "score": [
     3,
     0
-   ],
-   "result": "win",
-   "bo": 5
-  },
-  {
-   "ts": 1781424000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Spring_Series",
-   "stage": "プレーオフ",
-   "tourText": "LJL 2026 Spring Series - Playoffs",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Rising Gaming",
-   "score": [
-    3,
-    2
    ],
    "result": "win",
    "bo": 5
@@ -24742,23 +20730,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1784275200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "rayn",
-   "b": "lgg",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
    "ts": 1784286000,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_2",
@@ -24776,57 +20747,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1784361600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "arneb",
-   "b": "newmeta",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
-   "ts": 1784448000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "lgg",
-   "score": [
-    3,
-    1
-   ],
-   "result": "win",
-   "bo": 5
-  },
-  {
-   "ts": 1784534400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "newmeta",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
    "ts": 1784880000,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_2",
@@ -24842,23 +20762,6 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
-  },
-  {
-   "ts": 1784880000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "rayn",
-   "b": "arneb",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
   },
   {
    "ts": 1784880000,
@@ -25236,23 +21139,6 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
-   "ts": 1784979000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_3",
-   "stage": "スイスステージ Round 1 (0-0)",
-   "tourText": "LCP 2026 Split 3 - Round 1 (0-0)",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Secret Whales",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1785042000,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Season_Finals",
@@ -25378,40 +21264,6 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
-   "ts": 1785056400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_3",
-   "stage": "スイスステージ Round 1 (0-0)",
-   "tourText": "LCP 2026 Split 3 - Round 1 (0-0)",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "GAM Esports",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
-   "ts": 1785312000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "arneb",
-   "b": "lgg",
-   "score": [
-    2,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
    "ts": 1785320100,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
@@ -25483,23 +21335,6 @@ window.EOSHI.live = {
    "type": "Offline",
    "a": "dfm-val",
    "b": "VARREL",
-   "score": [
-    2,
-    1
-   ],
-   "result": "win",
-   "bo": 3
-  },
-  {
-   "ts": 1785402000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_3",
-   "stage": "スイスステージ Low (0-1)",
-   "tourText": "LCP 2026 Split 3 - Low (0-1)",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "shg",
    "score": [
     2,
     1
@@ -25666,23 +21501,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1785574800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_3",
-   "stage": "スイスステージ Middle (1-1)",
-   "tourText": "LCP 2026 Split 3 - Middle (1-1)",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Deep Cross Gaming",
-   "score": [
-    0,
-    2
-   ],
-   "result": "loss",
-   "bo": 3
-  },
-  {
    "ts": 1785578400,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Midseason_Championship",
@@ -25824,40 +21642,6 @@ window.EOSHI.live = {
    "jpEvent": false
   },
   {
-   "ts": 1785916800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "newmeta",
-   "score": [
-    3,
-    0
-   ],
-   "result": "win",
-   "bo": 5
-  },
-  {
-   "ts": 1786006800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_3",
-   "stage": "スイスステージ Low (0-2)",
-   "tourText": "LCP 2026 Split 3 - Low (0-2)",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "shg",
-   "b": "Ground Zero Gaming",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
    "ts": 1786089600,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_2",
@@ -25873,23 +21657,6 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
-  },
-  {
-   "ts": 1786093200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_3",
-   "stage": "スイスステージ Low (1-2)",
-   "tourText": "LCP 2026 Split 3 - Low (1-2)",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "GAM Esports",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
   },
   {
    "ts": 1786165200,
@@ -25960,23 +21727,6 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
-   "ts": 1786435200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "uwinks",
-   "b": "lgg",
-   "score": [
-    2,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
    "ts": 1786694400,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_2",
@@ -26009,23 +21759,6 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
-  },
-  {
-   "ts": 1786784400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2026/Split_3",
-   "stage": "スイスステージ Seeding Matches",
-   "tourText": "LCP 2026 Split 3 - Seeding Matches",
-   "tier": "S-Tier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Ground Zero Gaming",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
   },
   {
    "ts": 1786792800,
@@ -29088,23 +24821,6 @@ window.EOSHI.live = {
    "jpEvent": false
   },
   {
-   "ts": 1788588000,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "lgg",
-   "b": "newmeta",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
    "ts": 1788598800,
    "end": 1788609600,
    "titleId": "apex",
@@ -29747,23 +25463,6 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
-  },
-  {
-   "ts": 1788673200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
-   "stage": null,
-   "tourText": "LJL 2026 Summer Championship",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "newmeta",
-   "score": [
-    3,
-    2
-   ],
-   "result": "win",
-   "bo": 5
   },
   {
    "ts": 1788674400,
@@ -30496,23 +26195,6 @@ window.EOSHI.live = {
    "jpEvent": false
   },
   {
-   "ts": 1789973400,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:World_Star_Challengers_Invitational/2026",
-   "stage": "グループステージ Day 2",
-   "tourText": "WSCI 2026 - Day 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Cupid eSports",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
    "ts": 1789981800,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
@@ -30545,23 +26227,6 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 5
-  },
-  {
-   "ts": 1789987800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:World_Star_Challengers_Invitational/2026",
-   "stage": "グループステージ Day 2",
-   "tourText": "WSCI 2026 - Day 2",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Keyd Stars Academy",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
   },
   {
    "ts": 1789995000,
@@ -30630,74 +26295,6 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 5
-  },
-  {
-   "ts": 1790149800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:World_Star_Challengers_Invitational/2026",
-   "stage": "グループステージ Day 4",
-   "tourText": "WSCI 2026 - Day 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Dplus Challengers",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1790166900,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:World_Star_Challengers_Invitational/2026",
-   "stage": "グループステージ Day 4",
-   "tourText": "WSCI 2026 - Day 4",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Cupid eSports",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1790320200,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:World_Star_Challengers_Invitational/2026",
-   "stage": "グループステージ Day 6",
-   "tourText": "WSCI 2026 - Day 6",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Keyd Stars Academy",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
-  },
-  {
-   "ts": 1790326500,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:World_Star_Challengers_Invitational/2026",
-   "stage": "グループステージ Day 6",
-   "tourText": "WSCI 2026 - Day 6",
-   "tier": "A-Tier",
-   "type": null,
-   "a": "fennel",
-   "b": "Dplus Challengers",
-   "score": [
-    0,
-    1
-   ],
-   "result": "loss",
-   "bo": 1
   },
   {
    "ts": 1790478000,
@@ -33959,23 +29556,6 @@ window.EOSHI.live = {
    "dateOnly": true
   },
   {
-   "ts": 1794286800,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2027/Promotion",
-   "stage": "Free-for-All",
-   "tourText": "LCP 2027 Promotion - Free-for-All",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "fennel",
-   "b": "Nothin'Here",
-   "score": [
-    0,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
-  },
-  {
    "ts": 1794392400,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3",
@@ -34166,23 +29746,6 @@ window.EOSHI.live = {
    "vods": [],
    "jpEvent": true,
    "dateOnly": true
-  },
-  {
-   "ts": 1794549600,
-   "titleId": "lol",
-   "eventId": "leagueoflegends:LCP/2027/Promotion",
-   "stage": "Free-for-All",
-   "tourText": "LCP 2027 Promotion - Free-for-All",
-   "tier": "Qualifier",
-   "type": null,
-   "a": "dfm-lol",
-   "b": "Saigon Warriors",
-   "score": [
-    1,
-    3
-   ],
-   "result": "loss",
-   "bo": 5
   },
   {
    "ts": 1794557700,

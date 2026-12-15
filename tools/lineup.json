@@ -9,13 +9,6 @@
       "color": "#ff4655"
     },
     {
-      "id": "lol",
-      "name": "League of Legends",
-      "short": "LoL",
-      "wiki": "leagueoflegends",
-      "color": "#c8aa6e"
-    },
-    {
       "id": "apex",
       "name": "Apex Legends",
       "short": "Apex",
@@ -58,54 +51,6 @@
       "short": "CR",
       "color": "#e8202a"
     },
-    "dfm-lol": {
-      "title": "lol",
-      "page": "DetonatioN_FocusMe",
-      "short": "DFM",
-      "color": "#2f6fdb"
-    },
-    "shg": {
-      "title": "lol",
-      "page": "Fukuoka_SoftBank_HAWKS_gaming",
-      "short": "SHG",
-      "color": "#f2c200"
-    },
-    "fennel": {
-      "title": "lol",
-      "page": "FENNEL",
-      "short": "FL",
-      "color": "#ef4b6c"
-    },
-    "uwinks": {
-      "title": "lol",
-      "page": "Uwinks",
-      "short": "UW",
-      "color": "#22b5c9"
-    },
-    "rayn": {
-      "title": "lol",
-      "page": "RAYN_Clocks",
-      "short": "RC",
-      "color": "#8c7ae6"
-    },
-    "arneb": {
-      "title": "lol",
-      "page": "Arneb",
-      "short": "ARB",
-      "color": "#f39c12"
-    },
-    "lgg": {
-      "title": "lol",
-      "page": "L_Guide_Gaming",
-      "short": "LGG",
-      "color": "#2ecc71"
-    },
-    "newmeta": {
-      "title": "lol",
-      "page": "New_Meta",
-      "short": "NM",
-      "color": "#e67e22"
-    },
     "ape-crazy-thieves": {
       "title": "apex",
       "page": "Crazy_Thieves",
@@ -137,28 +82,6 @@
           "teams": [
             "zeta",
             "dfm-val"
-          ]
-        },
-        {
-          "id": "lcp",
-          "title": "lol",
-          "name": "LCP",
-          "teams": [
-            "dfm-lol",
-            "shg"
-          ]
-        },
-        {
-          "id": "ljl",
-          "title": "lol",
-          "name": "LJL",
-          "teams": [
-            "fennel",
-            "uwinks",
-            "rayn",
-            "arneb",
-            "lgg",
-            "newmeta"
           ]
         },
         {
@@ -269,15 +192,6 @@
             "VCT/2027/Pacific/Cup 1/Japan"
           ],
           "teams": []
-        },
-        {
-          "id": "ljl",
-          "title": "lol",
-          "name": "LJL（ELITE・RISING）",
-          "sources": [
-            "LJL/2027/Split 1"
-          ],
-          "teams": []
         }
       ],
       "japanEvents": {
@@ -295,10 +209,6 @@
         "apex": {
           "prefix": "Apex Legends Global Series/2027/",
           "match": "/APAC North$"
-        },
-        "lol": {
-          "prefix": "LJL/2027/",
-          "match": "^LJL/2027/Split \\d+$"
         },
         "overwatch": [
           {
