@@ -49,5 +49,5 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           # 初回だけ：Pages のプロジェクトがなければ作る
-          npx --yes wrangler@4 pages project list | grep -q " eoshi " || npx --yes wrangler@4 pages project create eoshi --production-branch main
+          npx --yes wrangler@4 pages project create eoshi --production-branch main || echo "（作成済み）"
           npx --yes wrangler@4 pages deploy dist --project-name eoshi --branch main --commit-dirty=true
