@@ -491,6 +491,21 @@ for (const m of matches) if (!events[m.eventId]) events[m.eventId] = { id: m.eve
   log(`twitch channels: ${n}`);
 }
 
+// 手作業のデバイス・感度（tools/devices.json）。ここにある選手は Liquipedia の値より優先する
+{
+  const M = JSON.parse(await readFile(new URL("./devices.json", import.meta.url), "utf8")).players || {};
+  let n = 0;
+  for (const p of playersOut) {
+    const m = M[p.id]; if (!m) continue;
+    const src = { checkedAt: m.source?.checkedAt || null, sourceUrl: m.source?.url || null, sourceLabel: m.source?.label || "出典" };
+    if ((m.devices || []).length) p.devices = m.devices.map((d) => ({ ...src, ...d }));
+    if ((m.settings || []).length) p.settings = m.settings.map((s) => ({ ...src, ...s }));
+    p.gearManual = m.verifiedAt || true;
+    n++;
+  }
+  log(`manual devices: ${n}`);
+}
+
 // アイコンの略称：Liquipedia の {{TeamShort}}（大会の表で使われる略称。ZETA・CR・QTD・E36 など）。取れなければ3文字の規則で作る
 function short3(name) {
   const w = name.replace(/[^A-Za-z0-9 ]/g, " ").split(/\s+/).filter(Boolean);

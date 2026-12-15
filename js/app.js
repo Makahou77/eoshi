@@ -602,11 +602,12 @@
     var dev = (p.devices || []).length ? deviceTable(p, titleId) : "";
     var set = (p.settings || []).length ? "<h3>感度・設定</h3>" + settingTable(p, titleId) : "";
     if (!inp && !dev && !set) return '<div class="empty">Liquipedia に記載がありません。</div>';
-    return inp + dev + set + '<p class="small">Liquipedia の選手ページに載っているものです。「時点」はその情報がいつのものか（古いことがあります）。出典は本人の配信のコマンドなど。</p>';
+    return inp + dev + set + '<p class="small">' + (p.gearManual ? "手作業で調べて載せています（" + h(p.gearManual === true ? "" : p.gearManual.replace(/-/g, "/") + " 確認") + "）。" : "Liquipedia の選手ページに載っているものです。") + '「時点」は出典の情報がいつのものか（古いことがあります）。</p>';
   }
   function deviceTable(p, titleId) {
     var types = (CFG.deviceTypes || {})[titleId] || [];
     var hasAff = false;
+    (p.devices || []).forEach(function (x) { if (types.indexOf(x.type) < 0) types = types.concat([x.type]); });
     var rows = types.filter(function (type) { return (p.devices || []).some(function (x) { return x.type === type; }); }).map(function (type) {
       var d = (p.devices || []).filter(function (x) { return x.type === type; })[0];
       var aff = "";
@@ -622,6 +623,7 @@
   }
   function settingTable(p, titleId) {
     var fields = (CFG.settingFields || {})[titleId] || [];
+    (p.settings || []).forEach(function (x) { if (fields.indexOf(x.field) < 0) fields = fields.concat([x.field]); });
     var rows = fields.filter(function (f) { return (p.settings || []).some(function (x) { return x.field === f; }); }).map(function (f) {
       var s = (p.settings || []).filter(function (x) { return x.field === f; })[0];
       return "<tr><th>" + h(f) + "</th>" + (s ? "<td>" + h(s.value) + "</td>" : '<td class="unk">不明</td>') + srcCell(s) + "</tr>";

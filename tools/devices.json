@@ -1,0 +1,537 @@
+{
+  "_説明": "選手のデバイス・感度（手作業）。自動更新はしない。定期的に出典を見直して、変わっていたら直す。source.checkedAt＝出典の更新日、verifiedAt＝こちらで確かめた日。ここにある選手は Liquipedia の値より優先する。tools/bb-extract.mjs は Better Buy から下書きを作る補助。",
+  "players": {
+    "valorant-aace": {
+      "source": {
+        "url": "https://better-buy.jp/aace-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-25"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Razer Viper V3 Pro Faker Edition"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "SONY INZONE Mat-F"
+        },
+        {
+          "type": "キーボード",
+          "product": "Razer Huntsman V3 Pro Mini"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566K"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "HyperX Cloud III"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "eDPI",
+          "value": "140"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.175"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "0.78"
+        },
+        {
+          "field": "ADS感度",
+          "value": "0.64"
+        },
+        {
+          "field": "Windows感度",
+          "value": "6"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "valorant-akame": {
+      "source": {
+        "url": "https://better-buy.jp/akame-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-22"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Lamzu Maya X Purple"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "ARTISAN 99式 抹茶"
+        },
+        {
+          "type": "キーボード",
+          "product": "Geon Venom 60 HE"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566K"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "400"
+        },
+        {
+          "field": "eDPI",
+          "value": "140"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.35"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "0.7"
+        },
+        {
+          "field": "ADS感度",
+          "value": "0.7"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "valorant-clz": {
+      "source": {
+        "url": "https://better-buy.jp/clz-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-25"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO X SUPERLIGHT 2 WHITE"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "HyperX Pulsefire Mat"
+        },
+        {
+          "type": "キーボード",
+          "product": "HyperX Origins 2 Pro 65"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2586X"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "HyperX Cloud III"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "1600"
+        },
+        {
+          "field": "eDPI",
+          "value": "256"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.16"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "0.789"
+        },
+        {
+          "field": "Windows感度",
+          "value": "6"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "valorant-meiy": {
+      "source": {
+        "url": "https://better-buy.jp/meiy-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-24"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Razer Viper V3 Pro WHITE"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "AbyssGaming 炎珀"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566X+"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "Logicool G PRO X"
+        },
+        {
+          "type": "マイク",
+          "product": "SHURE SM7dB"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "eDPI",
+          "value": "140"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "4000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.35"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "0.9"
+        },
+        {
+          "field": "ADS感度",
+          "value": "0.9"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "valorant-sugarz3ro": {
+      "source": {
+        "url": "https://better-buy.jp/sugarz3ro-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-29"
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Razer Viper V4 Pro"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "ARTISAN 99式 MID"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE v2"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566K"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "Logicool G PRO X G-PHS-003"
+        },
+        {
+          "type": "マイク",
+          "product": "Logicool G Blue Yeti X"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "eDPI",
+          "value": "200"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.25"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "0.8"
+        },
+        {
+          "field": "ADS感度",
+          "value": "0.8"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "apex-phony": {
+      "source": {
+        "url": "https://better-buy.jp/phony-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-14"
+      },
+      "devices": [
+        {
+          "type": "コントローラー",
+          "product": "Razer Raiju V3 Pro"
+        },
+        {
+          "type": "モニター",
+          "product": "SONY INZONE M10S"
+        },
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO G-PPD-002"
+        },
+        {
+          "type": "キーボード",
+          "product": "SteelSeries Apex Pro Mini"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "Razer BlackShark V3 Pro"
+        },
+        {
+          "type": "マイク",
+          "product": "Logicool G Blue Yeti Nano"
+        }
+      ],
+      "settings": [
+        {
+          "field": "視点感度（パッド）",
+          "value": "4"
+        },
+        {
+          "field": "ADS感度（パッド）",
+          "value": "4"
+        },
+        {
+          "field": "視点デッドゾーン",
+          "value": "なし"
+        },
+        {
+          "field": "移動デッドゾーン",
+          "value": "小"
+        },
+        {
+          "field": "振動",
+          "value": "オフ"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "apex-genburten": {
+      "source": {
+        "url": "https://better-buy.jp/genburten-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-14"
+      },
+      "devices": [
+        {
+          "type": "コントローラー",
+          "product": "BBC Battle Beaver Custom"
+        },
+        {
+          "type": "モニター",
+          "product": "SONY INZONE M10S"
+        },
+        {
+          "type": "マウス",
+          "product": "Razer Viper V3 Pro BLACK"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "ARTISAN 零 XSOFT XL"
+        },
+        {
+          "type": "キーボード",
+          "product": "Ducky One 2 Mini RGB 60% version Cherry MX Silver"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "HyperX Cloud Alpha S"
+        },
+        {
+          "type": "マイク",
+          "product": "Blue Yeti Nano"
+        }
+      ],
+      "settings": [
+        {
+          "field": "視点感度（パッド）",
+          "value": "4"
+        },
+        {
+          "field": "ADS感度（パッド）",
+          "value": "3"
+        },
+        {
+          "field": "視点デッドゾーン",
+          "value": "なし"
+        },
+        {
+          "field": "移動デッドゾーン",
+          "value": "小"
+        },
+        {
+          "field": "振動",
+          "value": "オフ"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "apex-koyful": {
+      "source": {
+        "url": "https://better-buy.jp/koyful-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-15"
+      },
+      "devices": [
+        {
+          "type": "コントローラー",
+          "product": "Battle Beaver Custom"
+        },
+        {
+          "type": "モニター",
+          "product": "SONY INZONE M10S"
+        }
+      ],
+      "settings": [
+        {
+          "field": "視点感度（パッド）",
+          "value": "4"
+        },
+        {
+          "field": "ADS感度（パッド）",
+          "value": "3"
+        },
+        {
+          "field": "視点デッドゾーン",
+          "value": "なし"
+        },
+        {
+          "field": "移動デッドゾーン",
+          "value": "小"
+        },
+        {
+          "field": "振動",
+          "value": "オフ"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "sf6-dogura": {
+      "source": {
+        "url": "https://better-buy.jp/dogura-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-08-16"
+      },
+      "devices": [
+        {
+          "type": "アケコン",
+          "product": "iO どぐら Edition"
+        },
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO X SUPERLIGHT"
+        },
+        {
+          "type": "マイク",
+          "product": "HyperX Quadcast S"
+        }
+      ],
+      "settings": [],
+      "verifiedAt": "2026-12-15"
+    },
+    "sf6-bonchan": {
+      "source": {
+        "url": "https://better-buy.jp/bonchan-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-08-16"
+      },
+      "devices": [
+        {
+          "type": "アケコン",
+          "product": "Qanba Obsidian"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "HyperX Cloud Earbuds"
+        },
+        {
+          "type": "マイク",
+          "product": "HyperX Quadcast S"
+        }
+      ],
+      "settings": [],
+      "verifiedAt": "2026-12-15"
+    },
+    "sf6-kazunoko": {
+      "source": {
+        "url": "https://better-buy.jp/kazunoko-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-08-16"
+      },
+      "devices": [
+        {
+          "type": "アケコン",
+          "product": "PUNK WORKSHOP PWS FS-30"
+        }
+      ],
+      "settings": [],
+      "verifiedAt": "2026-12-15"
+    },
+    "sf6-shuto": {
+      "source": {
+        "url": "https://better-buy.jp/shuto-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-08-16"
+      },
+      "devices": [
+        {
+          "type": "アケコン",
+          "product": "PWS R14 Shuto Model"
+        },
+        {
+          "type": "マウス",
+          "product": "Logicool G G703h"
+        },
+        {
+          "type": "キーボード",
+          "product": "Logicool G PRO X G-PKB-002"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "GRAPHT THE DRIVE IMPACT スト6"
+        }
+      ],
+      "settings": [],
+      "verifiedAt": "2026-12-15"
+    }
+  }
+}

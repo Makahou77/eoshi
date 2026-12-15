@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T12:14:31.230Z",
+ "fetchedAt": "2026-12-15T12:17:41.228Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -1207,11 +1207,98 @@ window.EOSHI.live = {
      "team": "Crazy Raccoon"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Razer Viper V3 Pro Faker Edition"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "SONY INZONE Mat-F"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "Razer Huntsman V3 Pro Mini"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566K"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud III"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "140"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.175"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "0.78"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "0.64"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/aace-device/",
+     "sourceLabel": "Better Buy",
+     "field": "Windows感度",
+     "value": "6"
+    }
+   ],
    "changes": [],
    "twitch": "aaceful",
-   "youtube": "@Aaceful"
+   "youtube": "@Aaceful",
+   "gearManual": "2026-12-15"
   },
   {
    "id": "valorant-akame",
@@ -1231,87 +1318,81 @@ window.EOSHI.live = {
    ],
    "devices": [
     {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
      "type": "マウス",
-     "product": "logitech G PRO X SUPERLIGHT",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
+     "product": "Lamzu Maya X Purple"
     },
     {
-     "type": "キーボード",
-     "product": "CORSAIR K70 TKL",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
-    },
-    {
-     "type": "ヘッドセット",
-     "product": "AZLA AZEL EDITION G",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
-    },
-    {
-     "type": "モニター",
-     "product": "BenQ XL2566K（240Hz）",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
-    },
-    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
      "type": "マウスパッド",
-     "product": "ZOWIE G-SR-SE",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
+     "product": "ARTISAN 99式 抹茶"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "Geon Venom 60 HE"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566K"
     }
    ],
    "settings": [
     {
-     "field": "解像度",
-     "value": "1920×1080",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
-    },
-    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
      "field": "DPI",
-     "value": "400",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
+     "value": "400"
     },
     {
-     "field": "ゲーム内感度",
-     "value": "0.35",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
-    },
-    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
      "field": "eDPI",
-     "value": "140",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
+     "value": "140"
     },
     {
-     "field": "ズーム感度",
-     "value": "0.7",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
-    },
-    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
      "field": "ポーリングレート",
-     "value": "1000Hz",
-     "checkedAt": "2023-04-01",
-     "sourceUrl": null,
-     "sourceLabel": "Liquipedia"
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.35"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "0.7"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/akame-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "0.7"
     }
    ],
    "changes": [],
-   "twitch": "akame_o3"
+   "twitch": "akame_o3",
+   "gearManual": "2026-12-15"
   },
   {
    "id": "valorant-clz",
@@ -1329,11 +1410,91 @@ window.EOSHI.live = {
      "team": "Crazy Raccoon"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Logicool G PRO X SUPERLIGHT 2 WHITE"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "HyperX Pulsefire Mat"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "HyperX Origins 2 Pro 65"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2586X"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud III"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "1600"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "256"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.16"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "0.789"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/clz-device/",
+     "sourceLabel": "Better Buy",
+     "field": "Windows感度",
+     "value": "6"
+    }
+   ],
    "changes": [],
    "twitch": "cluzqhi3",
-   "youtube": "@cluzqhi_3"
+   "youtube": "@cluzqhi_3",
+   "gearManual": "2026-12-15"
   },
   {
    "id": "valorant-meiy",
@@ -1353,81 +1514,96 @@ window.EOSHI.live = {
    ],
    "devices": [
     {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
      "type": "マウス",
-     "product": "Razer Viper V3 Pro",
-     "checkedAt": "2024-09-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
+     "product": "Razer Viper V3 Pro WHITE"
     },
     {
-     "type": "キーボード",
-     "product": "Wooting 60HE",
-     "checkedAt": "2024-09-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
-    },
-    {
-     "type": "ヘッドセット",
-     "product": "Shure SE846",
-     "checkedAt": "2024-09-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
-    },
-    {
-     "type": "モニター",
-     "product": "ZOWIE XL2566K（360Hz）",
-     "checkedAt": "2024-09-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
-    },
-    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
      "type": "マウスパッド",
-     "product": "Pulsar Superglide 2",
-     "checkedAt": "2024-09-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
+     "product": "AbyssGaming 炎珀"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "Wooting 60HE"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566X+"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "Logicool G PRO X"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マイク",
+     "product": "SHURE SM7dB"
     }
    ],
    "settings": [
     {
-     "field": "解像度",
-     "value": "1920×1080",
-     "checkedAt": "2024-09-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
-    },
-    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
      "field": "DPI",
-     "value": "800",
-     "checkedAt": "2024-12-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
+     "value": "800"
     },
     {
-     "field": "ゲーム内感度",
-     "value": "0.27",
-     "checkedAt": "2024-12-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
-    },
-    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
      "field": "eDPI",
-     "value": "216",
-     "checkedAt": "2024-12-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
+     "value": "140"
     },
     {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
      "field": "ポーリングレート",
-     "value": "4000Hz",
-     "checkedAt": "2024-12-02",
-     "sourceUrl": "https://nightbot.tv/t/meiyvlrt/commands",
-     "sourceLabel": "nightbot.tv"
+     "value": "4000Hz"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.35"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "0.9"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/meiy-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "0.9"
     }
    ],
    "changes": [],
    "twitch": "meiy_vl",
-   "youtube": "Meiyzz"
+   "youtube": "Meiyzz",
+   "gearManual": "2026-12-15"
   },
   {
    "id": "valorant-sugarz3ro",
@@ -1445,11 +1621,98 @@ window.EOSHI.live = {
      "team": "Crazy Raccoon"
     }
    ],
-   "devices": [],
-   "settings": [],
+   "devices": [
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Razer Viper V4 Pro"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "ARTISAN 99式 MID"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "Wooting 60HE v2"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566K"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "Logicool G PRO X G-PHS-003"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マイク",
+     "product": "Logicool G Blue Yeti X"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "200"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.25"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "0.8"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "0.8"
+    }
+   ],
    "changes": [],
    "twitch": "sugarz3ro",
-   "youtube": "sugarz3ro"
+   "youtube": "sugarz3ro",
+   "gearManual": "2026-12-15"
   },
   {
    "id": "apex-phony",
@@ -1464,61 +1727,90 @@ window.EOSHI.live = {
    "history": [],
    "devices": [
     {
-     "type": "ヘッドセット",
-     "product": "HyperX Cloud Earbuds",
-     "checkedAt": "2022-11-18",
-     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
-     "sourceLabel": "streamelements.com"
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
+     "type": "コントローラー",
+     "product": "Razer Raiju V3 Pro"
     },
     {
-     "type": "コントローラー",
-     "product": "Microsoft Xbox",
-     "checkedAt": "2022-11-18",
-     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
-     "sourceLabel": "streamelements.com"
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "SONY INZONE M10S"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Logicool G PRO G-PPD-002"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "SteelSeries Apex Pro Mini"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "Razer BlackShark V3 Pro"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マイク",
+     "product": "Logicool G Blue Yeti Nano"
     }
    ],
    "settings": [
     {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
      "field": "視点感度（パッド）",
-     "value": "4",
-     "checkedAt": "2022-11-18",
-     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
-     "sourceLabel": "streamelements.com"
+     "value": "4"
     },
     {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
      "field": "ADS感度（パッド）",
-     "value": "3",
-     "checkedAt": "2022-11-18",
-     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
-     "sourceLabel": "streamelements.com"
+     "value": "4"
     },
     {
-     "field": "レスポンスカーブ",
-     "value": "Classic",
-     "checkedAt": "2022-11-18",
-     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
-     "sourceLabel": "streamelements.com"
-    },
-    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
      "field": "視点デッドゾーン",
-     "value": "None",
-     "checkedAt": "2022-11-18",
-     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
-     "sourceLabel": "streamelements.com"
+     "value": "なし"
     },
     {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
      "field": "移動デッドゾーン",
-     "value": "Small",
-     "checkedAt": "2022-11-18",
-     "sourceUrl": "https://streamelements.com/Phonyhead/commands",
-     "sourceLabel": "streamelements.com"
+     "value": "小"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/phony-device/",
+     "sourceLabel": "Better Buy",
+     "field": "振動",
+     "value": "オフ"
     }
    ],
    "changes": [],
    "twitch": "phonyhead",
    "youtube": "channel/UCg4RRJVz0P1dson_mR4zV3w",
-   "input": "パッド"
+   "input": "パッド",
+   "gearManual": "2026-12-15"
   },
   {
    "id": "apex-genburten",
@@ -1533,40 +1825,97 @@ window.EOSHI.live = {
    "history": [],
    "devices": [
     {
-     "type": "ヘッドセット",
-     "product": "HyperX Earbuds",
-     "checkedAt": "2021-06-27",
-     "sourceUrl": "https://www.twitch.tv/genburten/about",
-     "sourceLabel": "twitch.tv"
-    },
-    {
-     "type": "モニター",
-     "product": "ZOWIE XL2546k",
-     "checkedAt": "2021-06-27",
-     "sourceUrl": "https://www.twitch.tv/genburten/about",
-     "sourceLabel": "twitch.tv"
-    },
-    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
      "type": "コントローラー",
-     "product": "Battle Beaver PS4（Smart Bumpers）",
-     "checkedAt": "2021-06-27",
-     "sourceUrl": "https://www.twitch.tv/genburten/about",
-     "sourceLabel": "twitch.tv"
+     "product": "BBC Battle Beaver Custom"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "SONY INZONE M10S"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Razer Viper V3 Pro BLACK"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "ARTISAN 零 XSOFT XL"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "Ducky One 2 Mini RGB 60% version Cherry MX Silver"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud Alpha S"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マイク",
+     "product": "Blue Yeti Nano"
     }
    ],
    "settings": [
     {
-     "field": "解像度",
-     "value": "1920×1080",
-     "checkedAt": "2021-06-27",
-     "sourceUrl": "https://www.twitch.tv/genburten/about",
-     "sourceLabel": "twitch.tv"
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "field": "視点感度（パッド）",
+     "value": "4"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度（パッド）",
+     "value": "3"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "field": "視点デッドゾーン",
+     "value": "なし"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "field": "移動デッドゾーン",
+     "value": "小"
+    },
+    {
+     "checkedAt": "2026-06-14",
+     "sourceUrl": "https://better-buy.jp/genburten-device/",
+     "sourceLabel": "Better Buy",
+     "field": "振動",
+     "value": "オフ"
     }
    ],
    "changes": [],
    "twitch": "genburten",
    "youtube": "channel/UCvbsmO-lljcY5IEBFcpv6lA",
-   "input": "パッド"
+   "input": "パッド",
+   "gearManual": "2026-12-15"
   },
   {
    "id": "apex-koyful",
@@ -1581,61 +1930,62 @@ window.EOSHI.live = {
    "history": [],
    "devices": [
     {
+     "checkedAt": "2026-06-15",
+     "sourceUrl": "https://better-buy.jp/koyful-device/",
+     "sourceLabel": "Better Buy",
      "type": "コントローラー",
-     "product": "Battle Beaver PS4",
-     "checkedAt": "2024-02-22",
-     "sourceUrl": "https://streamelements.com/koyful/commands",
-     "sourceLabel": "streamelements.com"
+     "product": "Battle Beaver Custom"
+    },
+    {
+     "checkedAt": "2026-06-15",
+     "sourceUrl": "https://better-buy.jp/koyful-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "SONY INZONE M10S"
     }
    ],
    "settings": [
     {
-     "field": "解像度",
-     "value": "1680×1050",
-     "checkedAt": "2024-02-22",
-     "sourceUrl": "https://streamelements.com/koyful/commands",
-     "sourceLabel": "streamelements.com"
-    },
-    {
+     "checkedAt": "2026-06-15",
+     "sourceUrl": "https://better-buy.jp/koyful-device/",
+     "sourceLabel": "Better Buy",
      "field": "視点感度（パッド）",
-     "value": "4",
-     "checkedAt": "2024-02-22",
-     "sourceUrl": "https://streamelements.com/koyful/commands",
-     "sourceLabel": "streamelements.com"
+     "value": "4"
     },
     {
+     "checkedAt": "2026-06-15",
+     "sourceUrl": "https://better-buy.jp/koyful-device/",
+     "sourceLabel": "Better Buy",
      "field": "ADS感度（パッド）",
-     "value": "3",
-     "checkedAt": "2024-02-22",
-     "sourceUrl": "https://streamelements.com/koyful/commands",
-     "sourceLabel": "streamelements.com"
+     "value": "3"
     },
     {
-     "field": "レスポンスカーブ",
-     "value": "Linear",
-     "checkedAt": "2024-02-22",
-     "sourceUrl": "https://streamelements.com/koyful/commands",
-     "sourceLabel": "streamelements.com"
-    },
-    {
+     "checkedAt": "2026-06-15",
+     "sourceUrl": "https://better-buy.jp/koyful-device/",
+     "sourceLabel": "Better Buy",
      "field": "視点デッドゾーン",
-     "value": "None",
-     "checkedAt": "2024-02-22",
-     "sourceUrl": "https://streamelements.com/koyful/commands",
-     "sourceLabel": "streamelements.com"
+     "value": "なし"
     },
     {
+     "checkedAt": "2026-06-15",
+     "sourceUrl": "https://better-buy.jp/koyful-device/",
+     "sourceLabel": "Better Buy",
      "field": "移動デッドゾーン",
-     "value": "Small",
-     "checkedAt": "2024-02-22",
-     "sourceUrl": "https://streamelements.com/koyful/commands",
-     "sourceLabel": "streamelements.com"
+     "value": "小"
+    },
+    {
+     "checkedAt": "2026-06-15",
+     "sourceUrl": "https://better-buy.jp/koyful-device/",
+     "sourceLabel": "Better Buy",
+     "field": "振動",
+     "value": "オフ"
     }
    ],
    "changes": [],
    "twitch": "koyful",
    "youtube": "@koyful",
-   "input": "パッド"
+   "input": "パッド",
+   "gearManual": "2026-12-15"
   },
   {
    "id": "apex-stuhni",
@@ -5723,12 +6073,35 @@ window.EOSHI.live = {
      "team": "Hail Mary"
     }
    ],
-   "devices": [],
+   "devices": [
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/dogura-device/",
+     "sourceLabel": "Better Buy",
+     "type": "アケコン",
+     "product": "iO どぐら Edition"
+    },
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/dogura-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Logicool G PRO X SUPERLIGHT"
+    },
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/dogura-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マイク",
+     "product": "HyperX Quadcast S"
+    }
+   ],
    "settings": [],
    "changes": [],
    "twitch": "cyclops_dogura",
    "youtube": "@ikoma_dogura",
-   "historyFull": true
+   "historyFull": true,
+   "gearManual": "2026-12-15"
   },
   {
    "id": "sf6-bonchan",
@@ -5750,12 +6123,35 @@ window.EOSHI.live = {
      "team": "Red Bull eSports"
     }
    ],
-   "devices": [],
+   "devices": [
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/bonchan-device/",
+     "sourceLabel": "Better Buy",
+     "type": "アケコン",
+     "product": "Qanba Obsidian"
+    },
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/bonchan-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud Earbuds"
+    },
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/bonchan-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マイク",
+     "product": "HyperX Quadcast S"
+    }
+   ],
    "settings": [],
    "changes": [],
    "twitch": "bonchan0311",
    "youtube": "channel/UCJn2kguDu7hLn8rQGCUMgXQ",
-   "historyFull": true
+   "historyFull": true,
+   "gearManual": "2026-12-15"
   },
   {
    "id": "sf6-kazunoko",
@@ -5789,12 +6185,21 @@ window.EOSHI.live = {
      "team": "Zeveron"
     }
    ],
-   "devices": [],
+   "devices": [
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/kazunoko-device/",
+     "sourceLabel": "Better Buy",
+     "type": "アケコン",
+     "product": "PUNK WORKSHOP PWS FS-30"
+    }
+   ],
    "settings": [],
    "changes": [],
    "twitch": "kazunokon",
    "youtube": "KazunokoChannel",
-   "historyFull": true
+   "historyFull": true,
+   "gearManual": "2026-12-15"
   },
   {
    "id": "sf6-shuto",
@@ -5824,11 +6229,41 @@ window.EOSHI.live = {
      "team": "AXIZ"
     }
    ],
-   "devices": [],
+   "devices": [
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/shuto-device/",
+     "sourceLabel": "Better Buy",
+     "type": "アケコン",
+     "product": "PWS R14 Shuto Model"
+    },
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/shuto-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Logicool G G703h"
+    },
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/shuto-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "Logicool G PRO X G-PKB-002"
+    },
+    {
+     "checkedAt": "2026-08-16",
+     "sourceUrl": "https://better-buy.jp/shuto-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "GRAPHT THE DRIVE IMPACT スト6"
+    }
+   ],
    "settings": [],
    "changes": [],
    "twitch": "shuto_fgc",
-   "historyFull": true
+   "historyFull": true,
+   "gearManual": "2026-12-15"
   },
   {
    "id": "sf6-cosa",
