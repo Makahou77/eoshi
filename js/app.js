@@ -159,9 +159,9 @@
           hm(m.start) + '<span class="status ' + st + '">' + stLabel + "</span></div>" +
         "<div>" +
           '<div class="meta"><span class="tag ' + h(m.titleId) + '">' + h(t.short) + "</span>" +
-            (opts.hideEvent ? "" : evName) + (m.stage ? (opts.hideEvent ? "" : " ・ ") + h(m.stage) : "") + (m.bo ? " ・ Bo" + h(m.bo) : "") + (m.type ? " ・ " + h(m.type === "Offline" ? "オフライン" : m.type === "Online" ? "オンライン" : m.type) : "") +
+            (opts.hideEvent ? "" : evName) + (m.stage ? (opts.hideEvent ? "" : " ・ ") + h(m.stage) : "") + (m.type ? " ・ " + h(m.type === "Offline" ? "オフライン" : m.type === "Online" ? "オンライン" : m.type) : "") +
             (m.note ? ' <span class="tag note">' + h(m.note) + "</span>" : "") + "</div>" +
-          '<div class="versus">' + sideHtml(m.a, false, aWin) + scoreHtml + sideHtml(m.b, true, bWin) + "</div>" + watchRow(m, st) +
+          '<div class="versus">' + sideHtml(m.a, false, aWin) + '<div class="mid">' + scoreHtml + (m.bo ? '<span class="bo">Bo' + h(m.bo) + "</span>" : "") + "</div>" + sideHtml(m.b, true, bWin) + "</div>" + watchRow(m, st) +
         "</div>" +
       "</article>"
     );

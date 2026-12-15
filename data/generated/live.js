@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T04:42:40.068Z",
+ "fetchedAt": "2026-12-15T05:36:21.421Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -108,6 +108,11 @@ window.EOSHI.live = {
     "valorant": [
      "VCT/2027/Pacific/Kickoff/Japan",
      "VCT/2027/Pacific/Cup 1/Japan"
+    ]
+   },
+   "watchEvents": {
+    "valorant": [
+     "VCT/2027/Pacific/Kickoff"
     ]
    }
   }
@@ -3248,7 +3253,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1768638600,
@@ -3264,7 +3270,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1768725000,
@@ -3280,7 +3287,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1769076600,
@@ -3296,7 +3304,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1769148000,
@@ -3312,7 +3321,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1769163600,
@@ -3328,7 +3338,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1769243400,
@@ -3344,7 +3355,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1769329800,
@@ -3360,7 +3372,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1769339400,
@@ -3376,7 +3389,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1769673600,
@@ -3392,7 +3406,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1769675400,
@@ -3408,7 +3423,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1769681100,
@@ -3424,7 +3440,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1769752800,
@@ -3440,7 +3457,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1769823000,
@@ -3456,7 +3474,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769823000,
@@ -3472,7 +3491,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1769823000,
@@ -3488,7 +3508,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1769826600,
@@ -3504,7 +3525,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769826600,
@@ -3520,7 +3542,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769826600,
@@ -3536,7 +3559,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769826600,
@@ -3552,7 +3576,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769830200,
@@ -3568,7 +3593,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769830200,
@@ -3584,7 +3610,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769830200,
@@ -3600,7 +3627,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769830200,
@@ -3616,7 +3644,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769833800,
@@ -3632,7 +3661,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1769833800,
@@ -3648,7 +3678,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1769833800,
@@ -3664,7 +3695,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769848200,
@@ -3680,7 +3712,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1769909400,
@@ -3696,7 +3729,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1769909400,
@@ -3712,7 +3746,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769909400,
@@ -3728,7 +3763,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769909400,
@@ -3744,7 +3780,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1769913000,
@@ -3760,7 +3797,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1769913000,
@@ -3776,7 +3814,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1769913000,
@@ -3792,7 +3831,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769913000,
@@ -3808,7 +3848,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769916600,
@@ -3824,7 +3865,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769916600,
@@ -3840,7 +3882,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769916600,
@@ -3856,7 +3899,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769920200,
@@ -3872,7 +3916,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769920200,
@@ -3888,7 +3933,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1769932800,
@@ -3904,7 +3950,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1769934600,
@@ -3920,7 +3967,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1770017400,
@@ -3936,7 +3984,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770017400,
@@ -3952,7 +4001,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1770025800,
@@ -3968,7 +4018,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770028200,
@@ -3984,7 +4035,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770028200,
@@ -4000,7 +4052,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770103800,
@@ -4016,7 +4069,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770103800,
@@ -4032,7 +4086,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770114600,
@@ -4048,7 +4103,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1770190200,
@@ -4064,7 +4120,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770190200,
@@ -4080,7 +4137,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770190200,
@@ -4096,7 +4154,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770271200,
@@ -4112,7 +4171,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1770278400,
@@ -4128,7 +4188,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770280200,
@@ -4144,7 +4205,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1770364800,
@@ -4160,7 +4222,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1770427800,
@@ -4176,7 +4239,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770427800,
@@ -4192,7 +4256,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770427800,
@@ -4208,7 +4273,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770427800,
@@ -4224,7 +4290,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770431400,
@@ -4240,7 +4307,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770431400,
@@ -4256,7 +4324,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770431400,
@@ -4272,7 +4341,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770431400,
@@ -4288,7 +4358,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770435000,
@@ -4304,7 +4375,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770435000,
@@ -4320,7 +4392,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770435000,
@@ -4336,7 +4409,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770438600,
@@ -4352,7 +4426,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770438600,
@@ -4368,7 +4443,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770438600,
@@ -4384,7 +4460,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770451200,
@@ -4400,7 +4477,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1770453000,
@@ -4416,7 +4494,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1770517800,
@@ -4432,7 +4511,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770517800,
@@ -4448,7 +4528,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770517800,
@@ -4464,7 +4545,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770517800,
@@ -4480,7 +4562,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770521400,
@@ -4496,7 +4579,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770521400,
@@ -4512,7 +4596,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770521400,
@@ -4528,7 +4613,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770525000,
@@ -4544,7 +4630,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1770525000,
@@ -4560,7 +4647,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1770876000,
@@ -4576,7 +4664,8 @@ window.EOSHI.live = {
     3,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1770966000,
@@ -4592,7 +4681,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1771048800,
@@ -4608,7 +4698,8 @@ window.EOSHI.live = {
     1,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1771052400,
@@ -4624,7 +4715,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1771660800,
@@ -4640,7 +4732,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1771664400,
@@ -4656,7 +4749,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1771671600,
@@ -4672,7 +4766,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1771678800,
@@ -4688,7 +4783,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1771747200,
@@ -4704,7 +4800,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1771750800,
@@ -4720,7 +4817,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1771754400,
@@ -4736,7 +4834,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1771758000,
@@ -4752,7 +4851,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1771840800,
@@ -4768,7 +4868,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1771844400,
@@ -4784,7 +4885,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1771851600,
@@ -4800,7 +4902,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1772172000,
@@ -4816,7 +4919,8 @@ window.EOSHI.live = {
     3,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1772258400,
@@ -4832,7 +4936,8 @@ window.EOSHI.live = {
     2,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1772442000,
@@ -4848,7 +4953,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1772445600,
@@ -4864,7 +4970,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1772449200,
@@ -4880,7 +4987,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1772452800,
@@ -4896,7 +5004,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1772532000,
@@ -4912,7 +5021,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1772539200,
@@ -4928,7 +5038,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1772542800,
@@ -4944,7 +5055,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1772784000,
@@ -4960,7 +5072,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1772794800,
@@ -4976,7 +5089,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1772956800,
@@ -4992,7 +5106,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1772967600,
@@ -5008,7 +5123,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1773388800,
@@ -5024,7 +5140,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1773475200,
@@ -5040,7 +5157,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1773561600,
@@ -5056,7 +5174,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1773572400,
@@ -5072,7 +5191,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1773914400,
@@ -5088,7 +5208,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1773990600,
@@ -5104,7 +5225,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1774000800,
@@ -5120,7 +5242,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1774090200,
@@ -5136,7 +5259,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1774173600,
@@ -5152,7 +5276,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1774508400,
@@ -5168,7 +5293,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1774519200,
@@ -5184,7 +5310,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1774594800,
@@ -5200,7 +5327,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1774605600,
@@ -5216,7 +5344,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1774680300,
@@ -5232,7 +5361,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1774684800,
@@ -5248,7 +5378,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1774688400,
@@ -5264,7 +5395,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1774695600,
@@ -5280,7 +5412,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1774767600,
@@ -5296,7 +5429,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1774774800,
@@ -5312,7 +5446,8 @@ window.EOSHI.live = {
     3,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1774776600,
@@ -5328,7 +5463,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1775037600,
@@ -5344,7 +5480,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1775113200,
@@ -5360,7 +5497,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1775124900,
@@ -5376,7 +5514,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1775293200,
@@ -5392,7 +5531,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1775301000,
@@ -5408,7 +5548,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1775379600,
@@ -5424,7 +5565,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1775384400,
@@ -5440,7 +5582,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1775458800,
@@ -5456,7 +5599,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1775473200,
@@ -5472,7 +5616,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1775620800,
@@ -5488,7 +5633,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1775642400,
@@ -5504,7 +5650,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1775728800,
@@ -5520,7 +5667,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1775808000,
@@ -5536,7 +5684,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1775880000,
@@ -5552,7 +5701,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775880000,
@@ -5568,7 +5718,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775880000,
@@ -5584,7 +5735,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775883600,
@@ -5600,7 +5752,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775883600,
@@ -5616,7 +5769,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775883600,
@@ -5632,7 +5786,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775887200,
@@ -5648,7 +5803,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775887200,
@@ -5664,7 +5820,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775887200,
@@ -5680,7 +5837,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775890800,
@@ -5696,7 +5854,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1775890800,
@@ -5712,7 +5871,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1775898000,
@@ -5728,7 +5888,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1775970000,
@@ -5744,7 +5905,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775970000,
@@ -5760,7 +5922,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775973600,
@@ -5776,7 +5939,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775973600,
@@ -5792,7 +5956,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775973600,
@@ -5808,7 +5973,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775977200,
@@ -5824,7 +5990,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775977200,
@@ -5840,7 +6007,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775977200,
@@ -5856,7 +6024,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1775980800,
@@ -5872,7 +6041,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1775984400,
@@ -5888,7 +6058,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1776247200,
@@ -5904,7 +6075,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1776326400,
@@ -5920,7 +6092,8 @@ window.EOSHI.live = {
     1,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1776484800,
@@ -5936,7 +6109,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776484800,
@@ -5952,7 +6126,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1776488400,
@@ -5968,7 +6143,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1776488400,
@@ -5984,7 +6160,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776492000,
@@ -6000,7 +6177,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776492000,
@@ -6016,7 +6194,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776492000,
@@ -6032,7 +6211,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776495600,
@@ -6048,7 +6228,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776495600,
@@ -6064,7 +6245,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776495600,
@@ -6080,7 +6262,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776507600,
@@ -6096,7 +6279,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1776511800,
@@ -6112,7 +6296,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1776571200,
@@ -6128,7 +6313,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776571200,
@@ -6144,7 +6330,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776571200,
@@ -6160,7 +6347,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1776574800,
@@ -6176,7 +6364,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1776582000,
@@ -6192,7 +6381,8 @@ window.EOSHI.live = {
     1,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 1
   },
   {
    "ts": 1776589200,
@@ -6208,7 +6398,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1777107600,
@@ -6224,7 +6415,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777116600,
@@ -6240,7 +6432,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777190400,
@@ -6256,7 +6449,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1777194000,
@@ -6272,7 +6466,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777202400,
@@ -6320,7 +6515,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777449600,
@@ -6336,7 +6532,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777460400,
@@ -6352,7 +6549,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777536000,
@@ -6368,7 +6566,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777546800,
@@ -6384,7 +6583,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777622400,
@@ -6400,7 +6600,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777633200,
@@ -6416,7 +6617,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1777634400,
@@ -6432,7 +6634,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777798800,
@@ -6448,7 +6651,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1777801800,
@@ -6464,7 +6668,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1777881600,
@@ -6480,7 +6685,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1777892400,
@@ -6496,7 +6702,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777968000,
@@ -6512,7 +6719,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1777971600,
@@ -6528,7 +6736,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1777978800,
@@ -6544,7 +6753,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778054400,
@@ -6560,7 +6770,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778058000,
@@ -6576,7 +6787,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778065200,
@@ -6592,7 +6804,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778144400,
@@ -6608,7 +6821,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778313600,
@@ -6624,7 +6838,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778403600,
@@ -6640,7 +6855,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778412600,
@@ -6656,7 +6872,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778484600,
@@ -6672,7 +6889,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778484600,
@@ -6688,7 +6906,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778484600,
@@ -6704,7 +6923,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778486400,
@@ -6720,7 +6940,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778571000,
@@ -6736,7 +6957,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778571000,
@@ -6752,7 +6974,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778571000,
@@ -6768,7 +6991,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778572800,
@@ -6784,7 +7008,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778576400,
@@ -6800,7 +7025,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778579640,
@@ -6816,7 +7042,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778581800,
@@ -6832,7 +7059,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778581800,
@@ -6848,7 +7076,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778657400,
@@ -6864,7 +7093,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778657400,
@@ -6880,7 +7110,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778668200,
@@ -6896,7 +7127,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778668200,
@@ -6912,7 +7144,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778668200,
@@ -6928,7 +7161,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778745600,
@@ -6944,7 +7178,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778749200,
@@ -6960,7 +7195,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778756400,
@@ -6976,7 +7212,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1778842800,
@@ -6992,7 +7229,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1778931000,
@@ -7008,7 +7246,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1779008400,
@@ -7024,7 +7263,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1779181200,
@@ -7040,7 +7280,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1779350400,
@@ -7056,7 +7297,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1779361200,
@@ -7072,7 +7314,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1779436800,
@@ -7088,7 +7331,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1779436800,
@@ -7104,7 +7348,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1779447600,
@@ -7120,7 +7365,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1779530400,
@@ -7136,7 +7382,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1779606000,
@@ -7152,7 +7399,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1779609600,
@@ -7168,7 +7416,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1779613200,
@@ -7184,7 +7433,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1779616800,
@@ -7200,7 +7450,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1779692400,
@@ -7216,7 +7467,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1779868800,
@@ -7232,7 +7484,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1779879600,
@@ -7248,7 +7501,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1779955200,
@@ -7264,7 +7518,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1779966000,
@@ -7280,7 +7535,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1780038000,
@@ -7296,7 +7552,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1780048500,
@@ -7312,7 +7569,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1780124400,
@@ -7328,7 +7586,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1780222500,
@@ -7344,7 +7603,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1780473600,
@@ -7360,7 +7620,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1780480800,
@@ -7376,7 +7637,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1780484400,
@@ -7392,7 +7654,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1780557000,
@@ -7408,7 +7671,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1780560000,
@@ -7424,7 +7688,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1780570800,
@@ -7440,7 +7705,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1780902000,
@@ -7456,7 +7722,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1781078400,
@@ -7472,7 +7739,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1781337600,
@@ -7488,7 +7756,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1781348400,
@@ -7504,7 +7773,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1781424000,
@@ -7520,7 +7790,8 @@ window.EOSHI.live = {
     3,
     2
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1782198000,
@@ -7536,7 +7807,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1782295200,
@@ -7552,7 +7824,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1782370800,
@@ -7568,7 +7841,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1782457200,
@@ -7584,7 +7858,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1782468000,
@@ -7600,7 +7875,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1782554400,
@@ -7616,7 +7892,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1782630000,
@@ -7632,7 +7909,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1782640800,
@@ -7648,7 +7926,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1783250100,
@@ -7664,7 +7943,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1784188800,
@@ -7680,7 +7960,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1784275200,
@@ -7696,7 +7977,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1784286000,
@@ -7712,7 +7994,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1784361600,
@@ -7728,7 +8011,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1784448000,
@@ -7744,7 +8028,8 @@ window.EOSHI.live = {
     3,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1784534400,
@@ -7760,7 +8045,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1784880000,
@@ -7776,7 +8062,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1784880000,
@@ -7792,7 +8079,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1784887200,
@@ -7808,7 +8096,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1784948400,
@@ -7824,7 +8113,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1784964600,
@@ -7840,7 +8130,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1784979000,
@@ -7856,7 +8147,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1785042000,
@@ -7872,7 +8164,8 @@ window.EOSHI.live = {
     3,
     2
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1785056400,
@@ -7888,7 +8181,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1785312000,
@@ -7904,7 +8198,8 @@ window.EOSHI.live = {
     2,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1785398400,
@@ -7920,7 +8215,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1785402000,
@@ -7936,7 +8232,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1785410400,
@@ -7952,7 +8249,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1785571200,
@@ -7968,7 +8266,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1785574800,
@@ -7984,7 +8283,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1785668400,
@@ -8000,7 +8300,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1785916800,
@@ -8016,7 +8317,8 @@ window.EOSHI.live = {
     3,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1786006800,
@@ -8032,7 +8334,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1786089600,
@@ -8048,7 +8351,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1786093200,
@@ -8064,7 +8368,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1786183800,
@@ -8080,7 +8385,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1786435200,
@@ -8096,7 +8402,8 @@ window.EOSHI.live = {
     2,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1786694400,
@@ -8112,7 +8419,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1786780800,
@@ -8128,7 +8436,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1786784400,
@@ -8144,7 +8453,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1786792800,
@@ -8160,7 +8470,8 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1787212800,
@@ -8176,7 +8487,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1787224200,
@@ -8192,7 +8504,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1787393400,
@@ -8208,7 +8521,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1787482800,
@@ -8224,7 +8538,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1788588000,
@@ -8240,7 +8555,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1788673200,
@@ -8256,7 +8572,8 @@ window.EOSHI.live = {
     3,
     2
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 5
   },
   {
    "ts": 1789973400,
@@ -8272,7 +8589,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1789987800,
@@ -8288,7 +8606,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1790149800,
@@ -8304,7 +8623,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1790166900,
@@ -8320,7 +8640,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1790320200,
@@ -8336,7 +8657,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1790326500,
@@ -8352,7 +8674,8 @@ window.EOSHI.live = {
     0,
     1
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 1
   },
   {
    "ts": 1794286800,
@@ -8368,7 +8691,8 @@ window.EOSHI.live = {
     0,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1794549600,
@@ -8384,7 +8708,8 @@ window.EOSHI.live = {
     1,
     3
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 5
   },
   {
    "ts": 1795323600,
@@ -11979,7 +12304,8 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1796958000,
@@ -11995,7 +12321,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1796961600,
@@ -12075,7 +12402,8 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1797037800,
@@ -12091,7 +12419,8 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3
   },
   {
    "ts": 1797051600,
@@ -12141,6 +12470,58 @@ window.EOSHI.live = {
     13
    ],
    "result": "loss"
+  },
+  {
+   "ts": 1799661600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "val-qt-dig",
+   "b": "Gen.G Esports",
+   "score": null,
+   "result": null,
+   "bo": 3,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_pacific"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@VCTPacific/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
+   "ts": 1799672400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "zeta",
+   "b": "cr",
+   "score": null,
+   "result": null,
+   "bo": 3,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_pacific"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@VCTPacific/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
   }
  ]
 };

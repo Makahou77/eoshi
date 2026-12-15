@@ -159,6 +159,11 @@
           "VCT/2027/Pacific/Kickoff/Japan",
           "VCT/2027/Pacific/Cup 1/Japan"
         ]
+      },
+      "watchEvents": {
+        "valorant": [
+          "VCT/2027/Pacific/Kickoff"
+        ]
       }
     }
   },
