@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>e推しsports｜日本の推しの、次の試合が一発で分かる</title>
+  <meta name="description" content="e推しsports：日本の推しの、次の試合が一発で分かる。VALORANT・LoLの日本チーム／日本人選手の試合日程と選手データ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#/" aria-label="e推し トップへ"><span class="logo-e">e</span><span class="logo-stamp">推</span><span class="logo-shi">し</span><span class="logo-sub">日本の推しの、次の試合。</span></a>
+      <nav class="main-nav" id="mainNav"></nav>
+    </div>
+  </header>
+
+  <div class="wrap status-bar"><span class="updated" id="updatedAt"></span><span class="sample-banner" id="sampleBanner" hidden>試作版　デバイス・設定欄は準備中です</span></div>
+
+  <main class="wrap" id="app"></main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="credit" id="footerCredit"></p>
+      <p class="small">推し登録はこのブラウザにだけ保存されます（ログイン不要）。</p>
+      <p class="small">© e推しsports　esports.makahou.jp</p>
+    </div>
+  </footer>
+
+  <!-- データ：data/generated/live.js は tools/build-data.mjs が Liquipedia から作る自動生成ファイル。
+       編成（どのチームをどのリーグで載せるか）は tools/lineup.json。モック用サンプルは data/sample/ -->
+  <script src="data/config.js"></script>
+  <script src="data/generated/live.js"></script>
+  <script src="data/live-adapter.js"></script>
+  <script src="data/overseas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

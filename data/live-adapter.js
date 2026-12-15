@@ -1,0 +1,76 @@
+/*
+ * data/generated/live.js（Liquipedia から自動生成）を、サイトが読む形に組み替える。
+ * 編成（どのチームがどのリーグか）は tools/lineup.json のシーズン定義に従う。
+ *
+ * シーズンはタイトルごとに決まる：
+ *   VALORANT は12月の予選から翌年シーズン、LoL は入れ替え戦の時期…と切り替わりが違うため、
+ *   live.seasonStarts（タイトル別のシーズン開始日）と今日の日付から、タイトルごとに今のシーズンを選ぶ。
+ *   config.js の activeSeason が "auto" のときこの判定を使い、"2027" などを指定すると全タイトルをそのシーズンに固定する。
+ */
+(function () {
+  var L = window.EOSHI && window.EOSHI.live;
+  if (!L) return;
+  var E = window.EOSHI;
+  E.seasons = {};
+
+  function buildSeason(sid, onlyTitle) {
+    var s = L.seasons[sid], teams = [], leagues = [];
+    s.leagues.forEach(function (lg) {
+      if (onlyTitle && lg.title !== onlyTitle) return;
+      leagues.push({ id: lg.id, titleId: lg.title, name: lg.name });
+      lg.teams.forEach(function (tid) {
+        var t = L.teams[tid];
+        if (t) teams.push(Object.assign({}, t, { leagueId: lg.id, history: [] }));
+      });
+    });
+    var ids = teams.map(function (t) { return t.id; });
+    return {
+      leagues: leagues, teams: teams,
+      players: L.players.filter(function (p) { return ids.indexOf(p.teamId) >= 0; })
+    };
+  }
+  function label(sid, titleId) {
+    var start = L.seasonStarts && L.seasonStarts[sid] && L.seasonStarts[sid][titleId];
+    return sid + "シーズン" + (start ? "（" + +start.slice(5, 7) + "/" + +start.slice(8, 10) + "〜）" : "");
+  }
+
+  // シーズン固定（?season=2027 など）用
+  Object.keys(L.seasons).forEach(function (sid) {
+    var b = buildSeason(sid);
+    var labels = {}, bySeason = {};
+    L.titles.forEach(function (t) { labels[t.id] = label(sid, t.id); bySeason[t.id] = sid; });
+    E.seasons[sid] = Object.assign({ label: L.seasons[sid].label, titles: L.titles, titleSeason: bySeason, titleLabels: labels }, b);
+  });
+
+  // タイトルごとに今のシーズンを選んだ組み合わせ
+  var now = new Date(Date.now() + (new Date().getTimezoneOffset() + 540) * 60000);
+  var today = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
+  var keys = Object.keys(L.seasons).sort();
+  var cur = { label: "", titles: L.titles, titleSeason: {}, titleLabels: {}, leagues: [], teams: [], players: [] };
+  L.titles.forEach(function (t) {
+    var sid = keys[0];
+    keys.forEach(function (k) {
+      var st = L.seasonStarts && L.seasonStarts[k] && L.seasonStarts[k][t.id];
+      if (st && st <= today) sid = k;
+    });
+    var b = buildSeason(sid, t.id);
+    cur.titleSeason[t.id] = sid;
+    cur.titleLabels[t.id] = label(sid, t.id);
+    cur.leagues = cur.leagues.concat(b.leagues);
+    cur.teams = cur.teams.concat(b.teams);
+    cur.players = cur.players.concat(b.players);
+  });
+  cur.label = L.titles.map(function (t) { return t.short + " " + cur.titleSeason[t.id]; }).join(" ／ ");
+  E.seasons.auto = cur;
+
+  E.events = L.events;
+  E.fetchedAt = L.fetchedAt;
+  E.buildMatches = function () {
+    return L.matches.map(function (m, i) {
+      return {
+        id: "m" + i, start: new Date(m.ts * 1000), titleId: m.titleId, eventId: m.eventId,
+        stage: m.stage, a: m.a, b: m.b, bo: null, score: m.score, result: m.result, tier: m.tier, type: m.type
+      };
+    });
+  };
+})();

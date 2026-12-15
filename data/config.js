@@ -1,0 +1,46 @@
+/*
+ * e推し サイト設定
+ * ---------------------------------------------
+ * activeSeason："auto" ならタイトルごとに今のシーズンを自動で選ぶ（VALORANT は12月の予選から翌年、など）。
+ * "2026" や "2027" を入れると全タイトルをそのシーズンに固定します。
+ * 編成の中身は tools/lineup.json（シーズンごとのリーグとチーム）。2027年の編成は定義済みで、
+ * ここを "2027" にするだけで切り替わります（URLに ?season=2027 を付けても試せます）。
+ */
+window.EOSHI_CONFIG = {
+  siteName: "e推し",
+  siteNameLong: "e推しsports",
+  tagline: "日本の推しの、次の試合が一発で分かる",
+  siteUrl: "https://esports.makahou.jp/",
+  activeSeason: "auto",
+
+  // 出典（Liquipedia / CC BY-SA 3.0）
+  source: {
+    name: "Liquipedia",
+    baseUrl: "https://liquipedia.net/",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.ja"
+  },
+
+  // 選手ページの「使用デバイス」「設定」の項目（タイトル別）。
+  // 各項目は 製品名/値・確認日・出典URL が必須。分からない項目は「不明」と表示する。
+  deviceTypes: {
+    valorant: ["マウス", "キーボード", "ヘッドセット", "モニター", "マウスパッド"],
+    lol: ["マウス", "キーボード", "ヘッドセット", "モニター", "マウスパッド"]
+  },
+  settingFields: {
+    valorant: ["DPI", "ゲーム内感度", "解像度"],
+    lol: ["DPI", "マウス速度", "解像度"]
+  },
+
+  // モック表示中は true（公開時に false）
+  sampleMode: true,
+
+  // 推し登録の保存先（ブラウザの localStorage のみ・ログインなし）
+  storageKey: "eoshi:v1"
+};
+
+// URLの ?season=XXXX で編成を一時的に切り替え（確認用）
+(function () {
+  var m = location.search.match(/[?&]season=(\d{4})/);
+  if (m) window.EOSHI_CONFIG.activeSeason = m[1];
+})();

@@ -1,0 +1,50 @@
+# 1時間ごとに Liquipedia から取り直して、Cloudflare Pages（esports.makahou.jp）に公開する。
+# 必要な Secrets（リポジトリの Settings → Secrets and variables → Actions）
+#   EOSHI_CONTACT         … Liquipedia に名乗る連絡先（User-Agent に入る。サイトには出ない）
+#   CLOUDFLARE_API_TOKEN  … Cloudflare Pages の編集権限だけを持つ API トークン
+#   CLOUDFLARE_ACCOUNT_ID … Cloudflare のアカウント ID
+name: update
+
+on:
+  schedule:
+    - cron: "7 * * * *"   # 毎時7分（UTC。日本時間でも毎時7分）
+  workflow_dispatch: {}    # 手動実行ボタン
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # 取ったページのキャッシュを持ち越す（古くなった分だけ取り直すため）
+      - uses: actions/cache@v4
+        with:
+          path: tools/.cache
+          key: lp-cache-${{ github.run_id }}
+          restore-keys: lp-cache-
+
+      - name: Liquipedia から取得
+        env:
+          EOSHI_CONTACT: ${{ secrets.EOSHI_CONTACT }}
+        run: node tools/build-data.mjs
+
+      - name: 公開するファイルをまとめる
+        run: |
+          mkdir -p dist/data
+          cp -r index.html css js dist/
+          cp -r data/config.js data/live-adapter.js data/overseas.js data/generated dist/data/
+
+      - name: Cloudflare Pages に公開
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 pages deploy dist --project-name eoshi --branch main --commit-dirty=true
