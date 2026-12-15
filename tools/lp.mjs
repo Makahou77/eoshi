@@ -102,7 +102,7 @@ export async function wikitextMany(wiki, titles, maxAge) {
 }
 
 // ページ名の前方一致検索（大会のサブページ探しなど）
-export async function prefix(wiki, pfx, limit = 100) {
-  const j = await api(wiki, { action: "query", list: "allpages", apprefix: pfx, aplimit: String(limit) });
+export async function prefix(wiki, pfx, limit = 100, maxAge) {
+  const j = await api(wiki, { action: "query", list: "allpages", apprefix: pfx, aplimit: String(limit) }, maxAge);
   return (j?.query?.allpages || []).map((p) => p.title);
 }

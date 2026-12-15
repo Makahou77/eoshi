@@ -63,13 +63,23 @@
   cur.label = L.titles.map(function (t) { return t.short + " " + cur.titleSeason[t.id]; }).join(" ／ ");
   E.seasons.auto = cur;
 
+  // アマチュア（チームページのないチーム）。活動中のものだけチームとして扱い、ほかは試合に名前だけ出す
+  var AM = {};
+  (L.amateurs || []).forEach(function (a) { AM[a.id] = a; });
+  var amTeams = (L.amateurs || []).filter(function (a) { return a.active; }).map(function (a) {
+    return { id: a.id, titleId: a.titleId, name: a.name, short: a.short, color: "#8a8fa6", kind: "amateur", leagueId: null, lpPage: a.lpPage, members: a.members, history: [] };
+  });
+  Object.keys(E.seasons).forEach(function (k) { E.seasons[k].teams = E.seasons[k].teams.concat(amTeams); });
+  function side(id) { return AM[id] && !AM[id].active ? AM[id].name : id; }
+
   E.events = L.events;
   E.fetchedAt = L.fetchedAt;
   E.buildMatches = function () {
     return L.matches.map(function (m, i) {
       return {
         id: "m" + i, start: new Date(m.ts * 1000), titleId: m.titleId, eventId: m.eventId,
-        stage: m.stage, a: m.a, b: m.b, bo: null, score: m.score, result: m.result, tier: m.tier, type: m.type
+        stage: m.stage, a: side(m.a), b: side(m.b), bo: m.bo || null, score: m.score, result: m.result, tier: m.tier, type: m.type,
+        streams: m.streams || [], vods: m.vods || [], jpEvent: !!m.jpEvent
       };
     });
   };

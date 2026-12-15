@@ -281,3 +281,30 @@ table.rec td.unk { color: var(--dim); }
 .updated::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 7px; background: #2ee6a6; box-shadow: 0 0 8px #2ee6a6; vertical-align: 1px; }
 .updated b { color: var(--text); margin-right: 4px; }
 .updated.stale::before { background: #ffb020; box-shadow: 0 0 8px #ffb020; }
+
+/* ---------- 今日の配信（トップの一番上） ---------- */
+.onair { margin-top: 14px; }
+.onair-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.onair-head h1 { font-size: 30px; margin: 0; }
+.onair-date { font-family: var(--num); font-weight: 700; font-size: 18px; color: var(--muted); }
+.onair-badge { font-family: var(--num); font-weight: 800; font-style: italic; font-size: 14px; letter-spacing: .1em; padding: 2px 12px; border: 1px solid var(--line-2); color: var(--muted); clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); }
+.onair-badge.on { background: var(--live); border-color: var(--live); color: #fff; box-shadow: 0 0 16px var(--live); animation: blink 1.6s infinite; }
+.onair-sub { font-size: 12px; font-weight: 900; color: var(--muted); letter-spacing: .08em; margin: 12px 0 6px; }
+.onair-sub.is-live { color: var(--live); text-shadow: 0 0 8px var(--live); }
+.onair-sub.is-live::before { content: "● "; }
+.onair-empty { padding: 16px 18px; background: var(--panel); border: 1px dashed var(--line-2); color: var(--muted); font-size: 14px; margin-bottom: 8px; }
+.onair-empty b { color: #fff; font-family: var(--num); font-size: 18px; margin-left: 4px; }
+
+/* 配信ボタン */
+.watch { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.w-btn { display: inline-block; font-size: 12px; font-weight: 900; padding: 3px 12px; border: 1px solid var(--line-2); color: var(--text); background: rgba(255,255,255,.03); }
+.w-btn:hover { background: #fff; color: #06070c; border-color: #fff; text-decoration: none; }
+.w-btn.live { background: var(--live); border-color: var(--live); color: #fff; box-shadow: 0 0 10px var(--live); }
+.w-btn.vod { color: var(--muted); }
+
+/* アマチュアのメンバー一覧 */
+.members { display: flex; flex-wrap: wrap; gap: 6px; }
+.members span { padding: 6px 12px; background: var(--panel); border: 1px solid var(--line); font-weight: 700; }
+.am-badge { font-size: 11px; font-weight: 900; padding: 0 6px; border: 1px solid var(--cyan); color: var(--cyan); }
+.minor-row { display: block; padding: 10px 14px; margin-bottom: 6px; background: var(--panel); border: 1px dashed var(--line-2); font-size: 13px; font-weight: 700; }
+.minor-row:hover { border-color: var(--line-2); background: var(--panel-2); text-decoration: none; }

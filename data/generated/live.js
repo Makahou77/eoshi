@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T02:47:25.196Z",
+ "fetchedAt": "2026-12-15T03:57:53.446Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -103,7 +103,13 @@ window.EOSHI.live = {
       "fennel"
      ]
     }
-   ]
+   ],
+   "japanEvents": {
+    "valorant": [
+     "VCT/2027/Pacific/Kickoff/Japan",
+     "VCT/2027/Pacific/Cup 1/Japan"
+    ]
+   }
   }
  },
  "seasonStarts": {
@@ -1548,6 +1554,1094 @@ window.EOSHI.live = {
    "changes": []
   }
  ],
+ "amateurs": [
+  {
+   "id": "am-val-雨のち晴れ",
+   "titleId": "valorant",
+   "name": "雨のち晴れ",
+   "short": "AMHR",
+   "lpPage": null,
+   "active": true,
+   "members": [
+    {
+     "handle": "ayuta",
+     "flag": "jp"
+    },
+    {
+     "handle": "kellsea",
+     "flag": "jp"
+    },
+    {
+     "handle": "Sayu",
+     "flag": "jp"
+    },
+    {
+     "handle": "yuki",
+     "flag": "jp"
+    },
+    {
+     "handle": "yurimu",
+     "flag": "jp"
+    }
+   ],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-lft-tennns-team",
+   "titleId": "valorant",
+   "name": "LFT (TENNN's team)",
+   "short": "LFT",
+   "lpPage": null,
+   "active": true,
+   "members": [
+    {
+     "handle": "TENNN",
+     "flag": null
+    },
+    {
+     "handle": "Medusa",
+     "flag": null
+    },
+    {
+     "handle": "Anthem",
+     "flag": null
+    },
+    {
+     "handle": "fukukeN",
+     "flag": null
+    },
+    {
+     "handle": "winnable",
+     "flag": "jp"
+    }
+   ],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-iceplanetfuture",
+   "titleId": "valorant",
+   "name": "IcePlanetFuture",
+   "short": "IPF",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-rescure-center",
+   "titleId": "valorant",
+   "name": "Rescure Center",
+   "short": "Rescure Center",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-rescue-center",
+   "titleId": "valorant",
+   "name": "Rescue Center",
+   "short": "Rescue Center",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-acris",
+   "titleId": "valorant",
+   "name": "Acris",
+   "short": "Acris",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-qwqhegdgdew",
+   "titleId": "valorant",
+   "name": "QwQhegdgdew",
+   "short": "QwQhegdgdew",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-big-j",
+   "titleId": "valorant",
+   "name": "BIG J",
+   "short": "BIG J",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-team-lft",
+   "titleId": "valorant",
+   "name": "TEAM LFT",
+   "short": "TEAM LFT",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-igzist-academy",
+   "titleId": "valorant",
+   "name": "IGZIST ACADEMY",
+   "short": "IGZ.A",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-ちゃったーず",
+   "titleId": "valorant",
+   "name": "ちゃったーず",
+   "short": "ちゃったーず",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-fishing-gang",
+   "titleId": "valorant",
+   "name": "Fishing Gang",
+   "short": "Fishing Gang",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-soleil-gaming",
+   "titleId": "valorant",
+   "name": "Soleil Gaming",
+   "short": "SOL",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-cr創造性開発",
+   "titleId": "valorant",
+   "name": "CR創造性開発",
+   "short": "CR創造性開発",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-記念受験",
+   "titleId": "valorant",
+   "name": "記念受験",
+   "short": "記念受験",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-nathan",
+   "titleId": "valorant",
+   "name": "Nathan",
+   "short": "Nathan",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-osw",
+   "titleId": "valorant",
+   "name": "OSW",
+   "short": "OSW",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-neo-prime-aegis-esports",
+   "titleId": "valorant",
+   "name": "Neo Prime Aegis Esports",
+   "short": "NPA",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-吉川qbチャレンジャーズ",
+   "titleId": "valorant",
+   "name": "吉川Q.B.チャレンジャーズ",
+   "short": "KQBC",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-amoris-vega",
+   "titleId": "valorant",
+   "name": "AMORIS Vega",
+   "short": "ASV",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-raven",
+   "titleId": "valorant",
+   "name": "RAVEN",
+   "short": "RAVEN",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-blue-ocean-gaming",
+   "titleId": "valorant",
+   "name": "Blue Ocean Gaming",
+   "short": "BOG",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-どこのどいつ",
+   "titleId": "valorant",
+   "name": "どこのどいつ",
+   "short": "どこのどいつ",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-crest-gaming-academy",
+   "titleId": "valorant",
+   "name": "Crest Gaming ACADEMY",
+   "short": "CGA",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-vibe-for-win",
+   "titleId": "valorant",
+   "name": "Vibe For Win",
+   "short": "Vibe For Win",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-ecs-e-sports",
+   "titleId": "valorant",
+   "name": "ECS e-Sports",
+   "short": "ECS",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-sovereign-japanese-team",
+   "titleId": "valorant",
+   "name": "Sovereign (Japanese team)",
+   "short": "Sovereign",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-jg-gap",
+   "titleId": "valorant",
+   "name": "JG GAP",
+   "short": "JG GAP",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-oze",
+   "titleId": "valorant",
+   "name": "OZE",
+   "short": "OZE",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-team-teshirogi",
+   "titleId": "valorant",
+   "name": "TEAM Teshirogi",
+   "short": "TEAM Teshirogi",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-function-kyoto",
+   "titleId": "valorant",
+   "name": "FUNCTION KYOTO",
+   "short": "FCN",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-next-innovation",
+   "titleId": "valorant",
+   "name": "Next Innovation",
+   "short": "Next Innovation",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-sunflower-field",
+   "titleId": "valorant",
+   "name": "SuNFlower Field",
+   "short": "SFF",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-bounty-seekers",
+   "titleId": "valorant",
+   "name": "Bounty Seekers",
+   "short": "Bounty Seekers",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-ping-diff",
+   "titleId": "valorant",
+   "name": "Ping diff",
+   "short": "ping diff",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-elafi",
+   "titleId": "valorant",
+   "name": "Elafi",
+   "short": "Elafi",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-手つなぎエントリー",
+   "titleId": "valorant",
+   "name": "手つなぎエントリー",
+   "short": "手つなぎエントリー",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-delight",
+   "titleId": "valorant",
+   "name": "Delight",
+   "short": "DLT",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-reauth",
+   "titleId": "valorant",
+   "name": "Re:AUTH",
+   "short": "AUTH",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-gents",
+   "titleId": "valorant",
+   "name": "Gents",
+   "short": "GNT",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-teamkonamon",
+   "titleId": "valorant",
+   "name": "TeamKonamon",
+   "short": "TeamKonamon",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-fav-gaming-youth",
+   "titleId": "valorant",
+   "name": "FAV gaming Youth",
+   "short": "FAV.Y",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-whitefox",
+   "titleId": "valorant",
+   "name": "WhiteFox",
+   "short": "WhiteFox",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-kirihana-academy",
+   "titleId": "valorant",
+   "name": "Kirihana Academy",
+   "short": "KRHN",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-へべれけバニーホップ",
+   "titleId": "valorant",
+   "name": "へべれけバニーホップ",
+   "short": "へべれけバニーホップ",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-nextナウマンゾウ",
+   "titleId": "valorant",
+   "name": "NEXTナウマンゾウ",
+   "short": "NEXTナウマンゾウ",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-中卒ゲーミング",
+   "titleId": "valorant",
+   "name": "中卒ゲーミング",
+   "short": "中卒ゲーミング",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-insomnia",
+   "titleId": "valorant",
+   "name": "INSOMNIA",
+   "short": "INS",
+   "lpPage": "INSOMNIA",
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-amplify-peanuts-academy",
+   "titleId": "valorant",
+   "name": "Amplify PEANUTS ACADEMY",
+   "short": "AMP.A",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-the-weakest",
+   "titleId": "valorant",
+   "name": "The weakest",
+   "short": "The weakest",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-carry-or-feed",
+   "titleId": "valorant",
+   "name": "Carry or feed",
+   "short": "carry or feed",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-pippi-wars",
+   "titleId": "valorant",
+   "name": "Pippi Wars",
+   "short": "Pippi Wars",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-reiam",
+   "titleId": "valorant",
+   "name": "RE:IAM",
+   "short": "RE:IAM",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-hal-gaming-pot",
+   "titleId": "valorant",
+   "name": "HAL Gaming PoT",
+   "short": "HAL Gaming PoT",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-heroes-japanese-team",
+   "titleId": "valorant",
+   "name": "Heroes (Japanese team)",
+   "short": "Heroes",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-enjoy",
+   "titleId": "valorant",
+   "name": "ENJOY",
+   "short": "ENJOY",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-もずくファイターズ",
+   "titleId": "valorant",
+   "name": "もずくファイターズ",
+   "short": "もずくファイターズ",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-北海道大学esportsサークル",
+   "titleId": "valorant",
+   "name": "北海道大学esportsサークル",
+   "short": "HUES",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-zzz-japanese-team",
+   "titleId": "valorant",
+   "name": "Zzz (Japanese team)",
+   "short": "zzz",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-pxlarized",
+   "titleId": "valorant",
+   "name": "Pxlarized",
+   "short": "Pxlarized",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-ガッポイコーポレーションdx",
+   "titleId": "valorant",
+   "name": "ガッポイコーポレーションDX",
+   "short": "ガッポイコーポレーションDX",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-team-z-japanese-team",
+   "titleId": "valorant",
+   "name": "Team Z (Japanese team)",
+   "short": "AMZ",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-aura-gaming",
+   "titleId": "valorant",
+   "name": "Aura Gaming",
+   "short": "ARG",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-team-friend",
+   "titleId": "valorant",
+   "name": "TEAM FRIEND",
+   "short": "TEAM FRIEND",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-micarex",
+   "titleId": "valorant",
+   "name": "MicareX",
+   "short": "MicareX",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-青春バスガイド",
+   "titleId": "valorant",
+   "name": "青春バスガイド",
+   "short": "SBG",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-ワニワニふれあいランド",
+   "titleId": "valorant",
+   "name": "ワニワニふれあいランド",
+   "short": "ワニワニふれあいランド",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-cat-aggression",
+   "titleId": "valorant",
+   "name": "Cat Aggression",
+   "short": "Cat Aggression",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-熱血デイヨンッ",
+   "titleId": "valorant",
+   "name": "熱血デイヨンッ",
+   "short": "熱血デイヨンッ",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-helix",
+   "titleId": "valorant",
+   "name": "HELIX",
+   "short": "HLX",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-nix-vision",
+   "titleId": "valorant",
+   "name": "NIX VISION",
+   "short": "NIX",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-fa-club",
+   "titleId": "valorant",
+   "name": "FA CLUB",
+   "short": "FA.C",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-thirst-for-victory",
+   "titleId": "valorant",
+   "name": "Thirst for victory",
+   "short": "TFV",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-fancy-esports",
+   "titleId": "valorant",
+   "name": "FANCY Esports",
+   "short": "FCY",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-question-japanese-team",
+   "titleId": "valorant",
+   "name": "Question (Japanese Team)",
+   "short": "QT",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-axelia-nova",
+   "titleId": "valorant",
+   "name": "AXELIA NOVA",
+   "short": "AXELIA NOVA",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-ho-lu",
+   "titleId": "valorant",
+   "name": "Ho Lu",
+   "short": "Ho Lu",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-八女学-in-pride",
+   "titleId": "valorant",
+   "name": "八女学 in Pride",
+   "short": "八女学 in Pride",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-astreva",
+   "titleId": "valorant",
+   "name": "ASTREVA",
+   "short": "ATR",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-team-kamashi",
+   "titleId": "valorant",
+   "name": "Team KAMASHI",
+   "short": "Team KAMASHI",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-mkc",
+   "titleId": "valorant",
+   "name": "MKC",
+   "short": "MKC",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-setouchi-sparks",
+   "titleId": "valorant",
+   "name": "SETOUCHI SPARKS",
+   "short": "3S",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-crazy-cats",
+   "titleId": "valorant",
+   "name": "Crazy Cats",
+   "short": "Crazy Cats",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-unchain",
+   "titleId": "valorant",
+   "name": "UNCHAIN",
+   "short": "UC",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-ocs-hiroshima",
+   "titleId": "valorant",
+   "name": "OCS HIROSHIMA",
+   "short": "OCS",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-team-seibi",
+   "titleId": "valorant",
+   "name": "TEAM SEIBI",
+   "short": "SIB",
+   "lpPage": "TEAM_SEIBI",
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  },
+  {
+   "id": "am-val-wec-c",
+   "titleId": "valorant",
+   "name": "WEC C",
+   "short": "WECC",
+   "lpPage": null,
+   "active": false,
+   "members": [],
+   "events": [
+    "VCT/2027/Pacific/Kickoff/Japan"
+   ]
+  }
+ ],
  "events": [
   {
    "id": "leagueoflegends:LCP/2026/Split_1",
@@ -2040,9 +3134,9 @@ window.EOSHI.live = {
    "upcoming": []
   },
   {
-   "id": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
+   "id": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
    "titleId": "valorant",
-   "lpPage": "VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
+   "lpPage": "VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
    "name": "VCT 2027: Pacific Kickoff: Japan - Open Qualifier",
    "sdate": "2026-11-22",
    "edate": "2026-11-29",
@@ -7295,274 +8389,3222 @@ window.EOSHI.live = {
   {
    "ts": 1795323600,
    "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
    "stage": "Group E",
    "tourText": "VCT Pacific: Kickoff - JP OQ - Group E",
    "tier": "Qualifier",
    "type": "Online",
    "a": "val-scarz",
-   "b": "ワニワニふれあいランド",
+   "b": "am-val-ワニワニふれあいランド",
    "score": [
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
   },
   {
-   "ts": 1795334400,
+   "ts": 1795323600,
    "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group A",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group A",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-reject",
-   "b": "Rescue Center",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-iceplanetfuture",
+   "b": "am-val-rescure-center",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-acris",
+   "b": "am-val-qwqhegdgdew",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-big-j",
+   "b": "am-val-team-lft",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-igzist-academy",
+   "b": "am-val-ちゃったーず",
    "score": [
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
   },
   {
-   "ts": 1795334400,
+   "ts": 1795323600,
    "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group B",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group B",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-fennel",
-   "b": "Neo Prime Aegis Esports",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-fishing-gang",
+   "b": "am-val-soleil-gaming",
    "score": [
-    2,
-    0
+    0,
+    2
    ],
-   "result": "win"
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
   },
   {
-   "ts": 1795334400,
+   "ts": 1795323600,
    "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group C",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group C",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-murash-gaming",
-   "b": "SuNFlower Field",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795334400,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group E",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group E",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-scarz",
-   "b": "熱血デイヨンッ",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795410000,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group A",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group A",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-reject",
-   "b": "TEAM LFT",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795410000,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group B",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group B",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-fennel",
-   "b": "どこのどいつ",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795410000,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group C",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group C",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-murash-gaming",
-   "b": "手つなぎエントリー",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795410000,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group E",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group E",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-scarz",
-   "b": "FA CLUB",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795420800,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group A",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group A",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-reject",
-   "b": "IGZIST ACADEMY",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795420800,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group B",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group B",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-fennel",
-   "b": "Crest Gaming ACADEMY",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795420800,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group C",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group C",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-murash-gaming",
-   "b": "FAV gaming Youth",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795420800,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group E",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group E",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-scarz",
-   "b": "Team Z (Japanese team)",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795939200,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group A",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group A",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-reject",
-   "b": "IGZIST ACADEMY",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795939200,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group B",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group B",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-fennel",
-   "b": "Crest Gaming ACADEMY",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795939200,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group C",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group C",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-murash-gaming",
-   "b": "FAV gaming Youth",
-   "score": [
-    2,
-    0
-   ],
-   "result": "win"
-  },
-  {
-   "ts": 1795939200,
-   "titleId": "valorant",
-   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier/Results",
-   "stage": "Group E",
-   "tourText": "VCT Pacific: Kickoff - JP OQ - Group E",
-   "tier": "Qualifier",
-   "type": "Online",
-   "a": "val-scarz",
-   "b": "Team Z (Japanese team)",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-cr創造性開発",
+   "b": "am-val-記念受験",
    "score": [
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-nathan",
+   "b": "am-val-osw",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-neo-prime-aegis-esports",
+   "b": "am-val-吉川qbチャレンジャーズ",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-amoris-vega",
+   "b": "am-val-raven",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-blue-ocean-gaming",
+   "b": "am-val-どこのどいつ",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-crest-gaming-academy",
+   "b": "am-val-vibe-for-win",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-ecs-e-sports",
+   "b": "am-val-sovereign-japanese-team",
+   "score": null,
+   "result": "win",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-jg-gap",
+   "b": "am-val-oze",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-team-teshirogi",
+   "b": "am-val-function-kyoto",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-next-innovation",
+   "b": "am-val-sunflower-field",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-bounty-seekers",
+   "b": "am-val-ping-diff",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-elafi",
+   "b": "am-val-手つなぎエントリー",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-delight",
+   "b": "am-val-reauth",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-gents",
+   "b": "am-val-teamkonamon",
+   "score": null,
+   "result": "win",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-fav-gaming-youth",
+   "b": "am-val-whitefox",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-kirihana-academy",
+   "b": "am-val-へべれけバニーホップ",
+   "score": null,
+   "result": "win",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-nextナウマンゾウ",
+   "b": "am-val-中卒ゲーミング",
+   "score": null,
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-amplify-peanuts-academy",
+   "b": "am-val-the-weakest",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-carry-or-feed",
+   "b": "am-val-pippi-wars",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-lft-tennns-team",
+   "b": "am-val-reiam",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-hal-gaming-pot",
+   "b": "am-val-heroes-japanese-team",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-enjoy",
+   "b": "am-val-もずくファイターズ",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-北海道大学esportsサークル",
+   "b": "am-val-zzz-japanese-team",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-pxlarized",
+   "b": "am-val-ガッポイコーポレーションdx",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-aura-gaming",
+   "b": "am-val-team-friend",
+   "score": null,
+   "result": "win",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-micarex",
+   "b": "am-val-青春バスガイド",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-cat-aggression",
+   "b": "am-val-熱血デイヨンッ",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-helix",
+   "b": "am-val-nix-vision",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-fa-club",
+   "b": "am-val-thirst-for-victory",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-fancy-esports",
+   "b": "am-val-question-japanese-team",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-axelia-nova",
+   "b": "am-val-雨のち晴れ",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-ho-lu",
+   "b": "am-val-八女学-in-pride",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-astreva",
+   "b": "am-val-team-kamashi",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-mkc",
+   "b": "am-val-setouchi-sparks",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-crazy-cats",
+   "b": "am-val-unchain",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795323600,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-ocs-hiroshima",
+   "b": "am-val-team-seibi",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group A",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group A",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-reject",
+   "b": "am-val-rescue-center",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group B",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-fennel",
+   "b": "am-val-neo-prime-aegis-esports",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group C",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group C",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-murash-gaming",
+   "b": "am-val-sunflower-field",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group E",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group E",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-scarz",
+   "b": "am-val-熱血デイヨンッ",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-qwqhegdgdew",
+   "b": "am-val-team-lft",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-igzist-academy",
+   "b": "am-val-soleil-gaming",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-cr創造性開発",
+   "b": "am-val-nathan",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-acris",
+   "b": "am-val-big-j",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-ちゃったーず",
+   "b": "am-val-fishing-gang",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-記念受験",
+   "b": "am-val-osw",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-raven",
+   "b": "am-val-どこのどいつ",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-crest-gaming-academy",
+   "b": "am-val-ecs-e-sports",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-oze",
+   "b": "am-val-function-kyoto",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-amoris-vega",
+   "b": "am-val-blue-ocean-gaming",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-vibe-for-win",
+   "b": "am-val-sovereign-japanese-team",
+   "score": null,
+   "result": "win",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-jg-gap",
+   "b": "am-val-team-teshirogi",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-ping-diff",
+   "b": "am-val-手つなぎエントリー",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-delight",
+   "b": "am-val-gents",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-fav-gaming-youth",
+   "b": "am-val-kirihana-academy",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-bounty-seekers",
+   "b": "am-val-elafi",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-reauth",
+   "b": "am-val-teamkonamon",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-whitefox",
+   "b": "am-val-へべれけバニーホップ",
+   "score": null,
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-insomnia",
+   "b": "am-val-nextナウマンゾウ",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-the-weakest",
+   "b": "am-val-carry-or-feed",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-lft-tennns-team",
+   "b": "am-val-heroes-japanese-team",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-enjoy",
+   "b": "am-val-zzz-japanese-team",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-amplify-peanuts-academy",
+   "b": "am-val-pippi-wars",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-reiam",
+   "b": "am-val-hal-gaming-pot",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-もずくファイターズ",
+   "b": "am-val-北海道大学esportsサークル",
+   "score": null,
+   "result": "win",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-team-z-japanese-team",
+   "b": "am-val-pxlarized",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-aura-gaming",
+   "b": "am-val-青春バスガイド",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-helix",
+   "b": "am-val-fa-club",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-team-friend",
+   "b": "am-val-micarex",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-ワニワニふれあいランド",
+   "b": "am-val-cat-aggression",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-nix-vision",
+   "b": "am-val-thirst-for-victory",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-astreva",
+   "b": "am-val-setouchi-sparks",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-unchain",
+   "b": "am-val-team-seibi",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-crazy-cats",
+   "b": "am-val-ocs-hiroshima",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group A",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group A",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-reject",
+   "b": "am-val-team-lft",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group B",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-fennel",
+   "b": "am-val-どこのどいつ",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group C",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group C",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-murash-gaming",
+   "b": "am-val-手つなぎエントリー",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group E",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group E",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-scarz",
+   "b": "am-val-fa-club",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-igzist-academy",
+   "b": "am-val-nathan",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-cr創造性開発",
+   "b": "am-val-iceplanetfuture",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-soleil-gaming",
+   "b": "am-val-acris",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-qwqhegdgdew",
+   "b": "am-val-fishing-gang",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-rescue-center",
+   "b": "am-val-osw",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-crest-gaming-academy",
+   "b": "am-val-oze",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-function-kyoto",
+   "b": "am-val-吉川qbチャレンジャーズ",
+   "score": null,
+   "result": "win",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-ecs-e-sports",
+   "b": "am-val-amoris-vega",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-raven",
+   "b": "am-val-vibe-for-win",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-neo-prime-aegis-esports",
+   "b": "am-val-team-teshirogi",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-gents",
+   "b": "am-val-fav-gaming-youth",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-kirihana-academy",
+   "b": "am-val-next-innovation",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-delight",
+   "b": "am-val-elafi",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-ping-diff",
+   "b": "am-val-reauth",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-sunflower-field",
+   "b": "am-val-whitefox",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-insomnia",
+   "b": "am-val-carry-or-feed",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-lft-tennns-team",
+   "b": "am-val-enjoy",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-zzz-japanese-team",
+   "b": "am-val-中卒ゲーミング",
+   "score": null,
+   "result": "win",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-heroes-japanese-team",
+   "b": "am-val-pippi-wars",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-the-weakest",
+   "b": "am-val-reiam",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-nextナウマンゾウ",
+   "b": "am-val-もずくファイターズ",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-team-z-japanese-team",
+   "b": "am-val-青春バスガイド",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-helix",
+   "b": "am-val-ガッポイコーポレーションdx",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-熱血デイヨンッ",
+   "b": "am-val-micarex",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-aura-gaming",
+   "b": "am-val-ワニワニふれあいランド",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-pxlarized",
+   "b": "am-val-nix-vision",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-question-japanese-team",
+   "b": "am-val-雨のち晴れ",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-astreva",
+   "b": "am-val-team-seibi",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-unchain",
+   "b": "am-val-fancy-esports",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-setouchi-sparks",
+   "b": "am-val-axelia-nova",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-八女学-in-pride",
+   "b": "am-val-team-kamashi",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795410000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-wec-c",
+   "b": "am-val-ocs-hiroshima",
+   "score": null,
+   "result": "loss",
+   "bo": null,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group A",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group A",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-reject",
+   "b": "am-val-igzist-academy",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group B",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-fennel",
+   "b": "am-val-crest-gaming-academy",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group C",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group C",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-murash-gaming",
+   "b": "am-val-fav-gaming-youth",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group E",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group E",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-scarz",
+   "b": "am-val-team-z-japanese-team",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-cr創造性開発",
+   "b": "am-val-acris",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-qwqhegdgdew",
+   "b": "am-val-osw",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-function-kyoto",
+   "b": "am-val-amoris-vega",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-raven",
+   "b": "am-val-neo-prime-aegis-esports",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-kirihana-academy",
+   "b": "am-val-delight",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-reauth",
+   "b": "am-val-whitefox",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-insomnia",
+   "b": "am-val-lft-tennns-team",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-zzz-japanese-team",
+   "b": "am-val-heroes-japanese-team",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-reiam",
+   "b": "am-val-もずくファイターズ",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-helix",
+   "b": "am-val-熱血デイヨンッ",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-ワニワニふれあいランド",
+   "b": "am-val-pxlarized",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-雨のち晴れ",
+   "b": "am-val-astreva",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-unchain",
+   "b": "am-val-setouchi-sparks",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795420800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-team-kamashi",
+   "b": "am-val-ocs-hiroshima",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-team-lft",
+   "b": "am-val-acris",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-nathan",
+   "b": "am-val-qwqhegdgdew",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-どこのどいつ",
+   "b": "am-val-function-kyoto",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-oze",
+   "b": "am-val-neo-prime-aegis-esports",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-手つなぎエントリー",
+   "b": "am-val-delight",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-gents",
+   "b": "am-val-reauth",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-carry-or-feed",
+   "b": "am-val-heroes-japanese-team",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-enjoy",
+   "b": "am-val-reiam",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-青春バスガイド",
+   "b": "am-val-helix",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-fa-club",
+   "b": "am-val-ワニワニふれあいランド",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-question-japanese-team",
+   "b": "am-val-setouchi-sparks",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795842000,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-team-seibi",
+   "b": "am-val-ocs-hiroshima",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795852800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-team-lft",
+   "b": "am-val-qwqhegdgdew",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795852800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-どこのどいつ",
+   "b": "am-val-neo-prime-aegis-esports",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795852800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-delight",
+   "b": "am-val-reauth",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795852800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-carry-or-feed",
+   "b": "am-val-reiam",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795852800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-青春バスガイド",
+   "b": "am-val-fa-club",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795852800,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-setouchi-sparks",
+   "b": "am-val-team-seibi",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795928400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-igzist-academy",
+   "b": "am-val-qwqhegdgdew",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795928400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-crest-gaming-academy",
+   "b": "am-val-どこのどいつ",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795928400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-fav-gaming-youth",
+   "b": "am-val-reauth",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795928400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-lft-tennns-team",
+   "b": "am-val-carry-or-feed",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795928400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-team-z-japanese-team",
+   "b": "am-val-fa-club",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795928400,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-astreva",
+   "b": "am-val-team-seibi",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795939200,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group A",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group A",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-reject",
+   "b": "am-val-igzist-academy",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795939200,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group B",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group B",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-fennel",
+   "b": "am-val-crest-gaming-academy",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795939200,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group C",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group C",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-murash-gaming",
+   "b": "am-val-fav-gaming-youth",
+   "score": [
+    2,
+    0
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795939200,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": "Group E",
+   "tourText": "VCT Pacific: Kickoff - JP OQ - Group E",
+   "tier": "Qualifier",
+   "type": "Online",
+   "a": "val-scarz",
+   "b": "am-val-team-z-japanese-team",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "streams": [],
+   "vods": [],
+   "bo": 3,
+   "jpEvent": true
+  },
+  {
+   "ts": 1795939200,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-insomnia",
+   "b": "am-val-lft-tennns-team",
+   "score": [
+    0,
+    2
+   ],
+   "result": "loss",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795939200,
+   "titleId": "valorant",
+   "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-val-雨のち晴れ",
+   "b": "am-val-astreva",
+   "score": [
+    2,
+    1
+   ],
+   "result": "win",
+   "bo": 3,
+   "streams": [],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1796194800,
@@ -7573,12 +11615,28 @@ window.EOSHI.live = {
    "tier": "A-Tier",
    "type": "Online",
    "a": "val-reject",
-   "b": "雨のち晴れ",
+   "b": "am-val-雨のち晴れ",
    "score": [
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/0xw0Jb5pZP4?t=2832",
+    "https://youtu.be/0xw0Jb5pZP4?t=6573"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796205600,
@@ -7594,7 +11652,24 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/0xw0Jb5pZP4?t=12077",
+    "https://youtu.be/0xw0Jb5pZP4?t=16782",
+    "https://youtu.be/0xw0Jb5pZP4?t=20630"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796281200,
@@ -7605,12 +11680,29 @@ window.EOSHI.live = {
    "tier": "A-Tier",
    "type": "Online",
    "a": "val-qt-dig",
-   "b": "LFT (TENNN's team)",
+   "b": "am-val-lft-tennns-team",
    "score": [
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/fOsiZuwRGi4?t=2684",
+    "https://youtu.be/fOsiZuwRGi4?t=6024",
+    "https://youtu.be/fOsiZuwRGi4?t=9681"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796293200,
@@ -7626,7 +11718,24 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/fOsiZuwRGi4?t=14489",
+    "https://youtu.be/fOsiZuwRGi4?t=18528",
+    "https://youtu.be/fOsiZuwRGi4?t=22008"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796367600,
@@ -7637,12 +11746,29 @@ window.EOSHI.live = {
    "tier": "A-Tier",
    "type": "Online",
    "a": "dfm-val",
-   "b": "雨のち晴れ",
+   "b": "am-val-雨のち晴れ",
    "score": [
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/k1BHRwoNn_A?t=3119",
+    "https://youtu.be/k1BHRwoNn_A?t=6039",
+    "https://youtu.be/k1BHRwoNn_A?t=9597"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796379600,
@@ -7653,12 +11779,29 @@ window.EOSHI.live = {
    "tier": "A-Tier",
    "type": "Online",
    "a": "val-fennel",
-   "b": "LFT (TENNN's team)",
+   "b": "am-val-lft-tennns-team",
    "score": [
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/k1BHRwoNn_A?t=14054",
+    "https://youtu.be/k1BHRwoNn_A?t=19019",
+    "https://youtu.be/k1BHRwoNn_A?t=23163"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796454000,
@@ -7674,7 +11817,23 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/zqI-Oubc4aM?t=2236",
+    "https://youtu.be/zqI-Oubc4aM?t=5548"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796461800,
@@ -7690,7 +11849,24 @@ window.EOSHI.live = {
     2,
     1
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/zqI-Oubc4aM?t=10120",
+    "https://youtu.be/zqI-Oubc4aM?t=13666",
+    "https://youtu.be/zqI-Oubc4aM?t=16741"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796529600,
@@ -7706,7 +11882,23 @@ window.EOSHI.live = {
     0,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/L9HYrOqtjsI?t=2324",
+    "https://youtu.be/L9HYrOqtjsI?t=5854"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796540400,
@@ -7722,7 +11914,23 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/L9HYrOqtjsI?t=11374",
+    "https://youtu.be/L9HYrOqtjsI?t=14868"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796547600,
@@ -7738,7 +11946,24 @@ window.EOSHI.live = {
     1,
     2
    ],
-   "result": "loss"
+   "result": "loss",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/L9HYrOqtjsI?t=21196",
+    "https://youtu.be/L9HYrOqtjsI?t=25094",
+    "https://youtu.be/L9HYrOqtjsI?t=28521"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796936400,
@@ -7786,7 +12011,23 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/K1haixf-sGs?t=5842",
+    "https://youtu.be/K1haixf-sGs?t=8751"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1796972400,
@@ -7802,7 +12043,23 @@ window.EOSHI.live = {
     2,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://youtu.be/K1haixf-sGs?t=16115",
+    "https://youtu.be/K1haixf-sGs?t=20336"
+   ],
+   "bo": 3,
+   "jpEvent": true
   },
   {
    "ts": 1797026400,
@@ -7850,7 +12107,24 @@ window.EOSHI.live = {
     3,
     0
    ],
-   "result": "win"
+   "result": "win",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/valorant_jpn"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/VALORANTjp/live"
+    }
+   ],
+   "vods": [
+    "https://www.youtube.com/live/klLTkpO52Bw?si=Vi7DYLKyxJUJwWkx&t=8963",
+    "https://www.youtube.com/live/klLTkpO52Bw?si=BnQ1RQrfsKUJi5O1&t=13437",
+    "https://www.youtube.com/live/klLTkpO52Bw?si=G5GgNBsVLU24qxMU&t=16623"
+   ],
+   "bo": 5,
+   "jpEvent": true
   },
   {
    "ts": 1797119100,

@@ -28,7 +28,7 @@
   OVERSEAS.forEach(function (p) { (OVERSEAS_TEAMS[p.teamName] = OVERSEAS_TEAMS[p.teamName] || []).push(p); });
 
   function isJp(side) { return !!TEAMS[side]; }
-  function involvesJapan(m) { return isJp(m.a) || isJp(m.b) || !!OVERSEAS_TEAMS[m.a] || !!OVERSEAS_TEAMS[m.b]; }
+  function involvesJapan(m) { return m.jpEvent || isJp(m.a) || isJp(m.b) || !!OVERSEAS_TEAMS[m.a] || !!OVERSEAS_TEAMS[m.b]; }
 
   // 表示はすべて日本時間：内部の日付を「JSTの壁時計」に寄せて扱う
   function J(d) { return new Date(d.getTime() + (d.getTimezoneOffset() + 540) * 60000); }
@@ -161,11 +161,24 @@
           '<div class="meta"><span class="tag ' + h(m.titleId) + '">' + h(t.short) + "</span>" +
             (opts.hideEvent ? "" : evName) + (m.stage ? (opts.hideEvent ? "" : " ・ ") + h(m.stage) : "") + (m.bo ? " ・ Bo" + h(m.bo) : "") + (m.type ? " ・ " + h(m.type === "Offline" ? "オフライン" : m.type === "Online" ? "オンライン" : m.type) : "") +
             (m.note ? ' <span class="tag note">' + h(m.note) + "</span>" : "") + "</div>" +
-          '<div class="versus">' + sideHtml(m.a, false, aWin) + scoreHtml + sideHtml(m.b, true, bWin) + "</div>" +
+          '<div class="versus">' + sideHtml(m.a, false, aWin) + scoreHtml + sideHtml(m.b, true, bWin) + "</div>" + watchRow(m, st) +
         "</div>" +
       "</article>"
     );
   }
+  // 見る場所：試合ごとの配信 → なければ大会の配信。終わった試合はアーカイブ
+  function watchLinks(m) {
+    var ev = EVENTS[m.eventId];
+    return (m.streams && m.streams.length ? m.streams : (ev && ev.streams) || []);
+  }
+  function watchRow(m, st) {
+    if (st === "finished") {
+      return m.vods && m.vods.length ? '<div class="watch">' + m.vods.slice(0, 1).map(function (u) { return '<a class="w-btn vod" href="' + h(u) + '" target="_blank" rel="noopener">アーカイブ</a>'; }).join("") + "</div>" : "";
+    }
+    var ls = watchLinks(m);
+    return ls.length ? '<div class="watch">' + ls.map(function (x) { return '<a class="w-btn' + (st === "live" ? " live" : "") + '" href="' + h(x.url) + '" target="_blank" rel="noopener">▶ ' + h(x.label) + "</a>"; }).join("") + "</div>" : "";
+  }
+
   function matchList(list, opts, emptyText) {
     return list.length ? list.map(function (m) { return matchCard(m, opts); }).join("") : '<div class="empty">' + emptyText + "</div>";
   }
@@ -189,7 +202,7 @@
     var lg = LEAGUES[t.leagueId];
     var on = state.teams.indexOf(t.id) >= 0;
     return '<a class="card' + (on ? " is-oshi" : "") + '" style="--c:' + h(t.color) + '" href="#/team/' + h(t.id) + '">' + crest(t.id) +
-      '<div><div class="t">' + h(t.name) + (on ? ' <span class="star">推し</span>' : "") + '</div><div class="s">' + h(TITLES[t.titleId].short) + " ・ " + h(lg ? lg.name : "") + "</div></div></a>";
+      '<div><div class="t">' + h(t.name) + (on ? ' <span class="star">推し</span>' : "") + '</div><div class="s">' + h(TITLES[t.titleId].short) + " ・ " + h(lg ? lg.name : t.kind === "amateur" ? "チャレンジャー" : "") + "</div></div></a>";
   }
   function playerCard(p) {
     var on = state.players.indexOf(p.id) >= 0;
@@ -247,6 +260,42 @@
   }
 
   // ---------- 画面：トップ（今週の試合） ----------
+  // トップの一番上：配信中・今日の配信（なければ次に配信がある日）
+  function onAirSection() {
+    var today = dayKey(NOW);
+    var withLinks = MATCHES.filter(function (m) { return titleOk(m.titleId) && watchLinks(m).length && (!state.onlyOshi || isOshiMatch(m)); });
+    var live = withLinks.filter(function (m) { return status(m) === "live"; });
+    var todays = withLinks.filter(function (m) { return dayKey(m.start) === today && status(m) !== "live"; });
+    var card = function (m) { return matchCard(m); };
+    var body = "";
+    if (live.length) body += '<div class="onair-sub is-live">配信中</div>' + live.map(card).join("");
+    if (todays.length) body += '<div class="onair-sub">今日の配信</div>' + todays.map(card).join("");
+    if (!body) {
+      var nxt = withLinks.filter(function (m) { return m.start > NOW; })[0];
+      if (nxt) {
+        var same = withLinks.filter(function (m) { return dayKey(m.start) === dayKey(nxt.start); }).slice(0, 6);
+        body = '<div class="onair-empty">今日の配信はありません。次の配信は <b>' + md(nxt.start) + " " + hm(nxt.start) + "〜</b></div>" + same.map(function (m) { return matchCard(m, { showDate: true }); }).join("");
+      } else {
+        body = '<div class="onair-empty">配信の予定はまだ出ていません。組み合わせが決まりしだい、ここに出ます。</div>';
+      }
+    }
+    return '<section class="onair"><div class="onair-head"><span class="onair-badge' + (live.length ? " on" : "") + '">' + (live.length ? "ON AIR" : "TODAY") + '</span><h1>今日の配信</h1><span class="onair-date">' + md(NOW) + "</span></div>" + body + "</section>";
+  }
+
+  // 日本チームも配信も絡まない予選の試合（アマチュア同士）は、大会ごとに件数だけまとめる
+  function isMinor(m) { return m.jpEvent && !isJp(m.a) && !isJp(m.b) && !watchLinks(m).length; }
+  function dayMatches(list) {
+    var minor = {};
+    var html = list.filter(function (m) { if (!isMinor(m)) return true; (minor[m.eventId] = minor[m.eventId] || []).push(m); return false; })
+      .map(function (m) { return matchCard(m); }).join("");
+    Object.keys(minor).forEach(function (eid) {
+      var ev = EVENTS[eid], ms = minor[eid];
+      html += '<a class="minor-row" href="#/event/' + h(encodeURIComponent(eid)) + '"><span class="tag ' + h(ms[0].titleId) + '">' + h(TITLES[ms[0].titleId].short) + "</span> " +
+        h(ev ? ev.name : eid) + '<span class="muted">　ほか ' + ms.length + "試合（配信なし） →</span></a>";
+    });
+    return html;
+  }
+
   function viewWeek(offset) {
     var mon = addDays(mondayOf(NOW), offset * 7);
     var next = addDays(mon, 7);
@@ -280,7 +329,7 @@
       if (!groups[k]) continue;
       days += '<section class="day"><div class="day-head">' + dayHead(d) + (k === todayKey ? '<span class="today-badge">TODAY</span>' : "") +
         '<span class="cnt">' + groups[k].length + "試合</span></div>" +
-        groups[k].map(function (m) { return matchCard(m); }).join("") + "</section>";
+        dayMatches(groups[k]) + "</section>";
     }
     if (!days) {
       days = '<div class="empty" style="margin-top:16px">' +
@@ -293,7 +342,7 @@
     }
 
     $app.innerHTML =
-      
+      (offset === 0 ? onAirSection() : "") +
       nextOshi +
       '<div class="week-head" style="margin-top:20px"><div><h1>' + label + '</h1><div class="muted" style="font-size:13px">' +
         md(mon) + " 〜 " + md(addDays(mon, 6)) + " ・ 日本勢が出る試合のみ ・ 日本時間</div></div>" +
@@ -361,6 +410,8 @@
       '<div class="toolbar">' + titleChips() + "</div>";
     SEASON.titles.filter(function (t) { return titleOk(t.id); }).forEach(function (t) {
       html += '<h2><a href="#/game/' + t.id + '"><span class="tag ' + t.id + '">' + h(t.short) + "</span> " + h(t.name) + " →</a> <span class=\"muted\" style=\"font-size:12px;font-weight:500\">" + h(seasonLabel(t.id)) + "</span></h2>" + teamsByLeague(t.id);
+      var am = SEASON.teams.filter(function (x) { return x.kind === "amateur" && x.titleId === t.id; });
+      if (am.length) html += '<div class="league-block"><div class="league-name">チャレンジャー <span class="muted" style="font-weight:500">本戦に出た・複数の大会に出たチーム</span></div><div class="grid">' + am.map(teamCard).join("") + "</div></div>";
     });
     html += overseasSection();
     $app.innerHTML = html;
@@ -406,11 +457,13 @@
       '<a class="back" href="#/game/' + h(t.titleId) + '">← ' + h(ti.name) + "</a>" +
       '<section class="hero" style="--c:' + h(t.color) + '">' + crest(id, true) +
         '<div class="info"><h1>' + h(t.name) + '</h1><div class="sub"><span class="tag ' + t.titleId + '">' + h(ti.short) + "</span> " +
-        h(lg ? lg.name : "") + " ・ " + h(seasonLabel(t.titleId)) + "</div>" +
+        (t.kind === "amateur" ? '<span class="am-badge">チャレンジャー</span> 大会の記録から作ったページです' : h(lg ? lg.name : "") + " ・ " + h(seasonLabel(t.titleId))) + "</div>" +
         '<div class="sub">直近' + results.length + "試合：" + rec[0] + "勝 " + rec[1] + "敗</div></div>" +
         oshiBtn("teams", id) + "</section>" +
       "<h2>所属選手</h2>" +
-      (roster.length ? '<div class="grid">' + roster.map(playerCard).join("") + "</div>" : '<div class="empty">ロスター情報はまだありません。</div>') +
+      (roster.length ? '<div class="grid">' + roster.map(playerCard).join("") + "</div>" :
+        t.members && t.members.length ? '<div class="members">' + t.members.map(function (p) { return "<span>" + h(p.handle) + (p.flag === "jp" ? ' <span class="jp-flag">JP</span>' : "") + "</span>"; }).join("") + '</div><p class="small">大会の参加者欄に載ったメンバーです。</p>' :
+        '<div class="empty">ロスター情報はまだありません。</div>') +
       "<h2>これからの試合</h2>" + matchList(upcoming, { showDate: true }, "決まっている試合はまだありません。") +
       teamUpcomingEvents(id) +
       "<h2>最近の結果</h2>" + matchList(results, { showDate: true }, "結果はまだありません。") +

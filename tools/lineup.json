@@ -153,7 +153,13 @@
           ],
           "teams": []
         }
-      ]
+      ],
+      "japanEvents": {
+        "valorant": [
+          "VCT/2027/Pacific/Kickoff/Japan",
+          "VCT/2027/Pacific/Cup 1/Japan"
+        ]
+      }
     }
   },
   "matchesSince": "2026-01-01"
