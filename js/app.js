@@ -606,7 +606,8 @@
   }
   function rakutenLink(q) {
     var u = "https://search.rakuten.co.jp/search/mall/" + encodeURIComponent(String(q).replace(/[（(][^）)]*[）)]/g, " ").replace(/\s+/g, " ").trim()) + "/";
-    return "https://hb.afl.rakuten.co.jp/hgc/" + encodeURIComponent(CFG.rakutenAffiliateId) + "/?pc=" + encodeURIComponent(u) + "&m=" + encodeURIComponent(u);
+    // 楽天アフィリエイトの管理画面が作るリンクと同じ形（/ichiba/ID/?pc=行き先&link_type=hybrid_url）
+    return "https://hb.afl.rakuten.co.jp/ichiba/" + encodeURIComponent(CFG.rakutenAffiliateId) + "/?pc=" + encodeURIComponent(u) + "&link_type=hybrid_url";
   }
   function deviceTable(p, titleId) {
     var types = (CFG.deviceTypes || {})[titleId] || [];

@@ -37,7 +37,7 @@ window.EOSHI_CONFIG = {
   },
 
   // 楽天アフィリエイトID（楽天アフィリエイトの「アフィリエイトID」。リンクに入る公開の値で、秘密ではない）。空ならリンクを出さない
-  rakutenAffiliateId: "",
+  rakutenAffiliateId: "5af41c15.2fc98928.5af41c16.c78f890d",
 
   // モック表示中は true（公開時に false）
   sampleMode: true,
