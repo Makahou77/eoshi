@@ -618,12 +618,14 @@
       var aff = "";
       // 楽天アフィリエイト：設定（data/config.js の rakutenAffiliateId）があれば、製品名で楽天市場を検索するリンクを付ける
       if (d && !d.affiliate && CFG.rakutenAffiliateId) d = Object.assign({}, d, { affiliate: { rakuten: rakutenLink(d.product) } });
+      // 製品名そのものを楽天のリンクにする（広告なので rel=sponsored と、表の上の PR 表示）。Amazon は別のボタン
+      var name = d ? h(d.product) : "";
       if (d && d.affiliate) {
         hasAff = true;
-        aff = '<div class="aff">' + (d.affiliate.amazon ? '<a class="aff-btn" href="' + h(d.affiliate.amazon) + '" rel="sponsored noopener" target="_blank">Amazonで確認</a>' : "") +
-          (d.affiliate.rakuten ? '<a class="aff-btn" href="' + h(d.affiliate.rakuten) + '" rel="sponsored noopener" target="_blank">楽天で見る</a>' : "") + "</div>";
+        if (d.affiliate.rakuten) name = '<a class="aff-name" href="' + h(d.affiliate.rakuten) + '" rel="sponsored noopener" target="_blank">' + name + '<span class="aff-shop">楽天</span></a>';
+        if (d.affiliate.amazon) aff = '<div class="aff"><a class="aff-btn" href="' + h(d.affiliate.amazon) + '" rel="sponsored noopener" target="_blank">Amazonで確認</a></div>';
       }
-      return "<tr><th>" + h(type) + "</th>" + (d ? "<td>" + h(d.product) + aff + "</td>" : '<td class="unk">不明</td>') + srcCell(d) + "</tr>";
+      return "<tr><th>" + h(type) + "</th>" + (d ? "<td>" + name + aff + "</td>" : '<td class="unk">不明</td>') + srcCell(d) + "</tr>";
     }).join("");
     return (hasAff ? '<p class="pr">PR：このページの商品リンクには広告（アフィリエイト）を含みます。価格は各ストアでご確認ください。</p>' : "") +
       '<div class="table-wrap"><table class="rec"><thead><tr><th>種別</th><th>製品</th><th>時点</th><th>出典</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
