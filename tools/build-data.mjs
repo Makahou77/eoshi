@@ -5,7 +5,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { parseHtml, wikitextMany, prefix, stats } from "./lp.mjs";
+import { api, parseHtml, wikitextMany, prefix, stats } from "./lp.mjs";
 import { parseBracketMatches } from "./brackets.mjs";
 import { parseBrMatches } from "./br.mjs";
 
@@ -456,6 +456,42 @@ for (const m of matches) if (!events[m.eventId]) events[m.eventId] = { id: m.eve
     }
   }
   log(`twitch channels: ${n}`);
+}
+
+// アイコンの略称：Liquipedia の {{TeamShort}}（大会の表で使われる略称。ZETA・CR・QTD・E36 など）。取れなければ3文字の規則で作る
+function short3(name) {
+  const w = name.replace(/[^A-Za-z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
+  if (!w.length) return name.slice(0, 2);
+  if (w.length === 1) return w[0].slice(0, 3).toUpperCase();
+  return w.slice(0, 3).map((x) => x[0]).join("").toUpperCase();
+}
+async function lpShorts(wiki, names) {
+  const out = {};
+  for (let i = 0; i < names.length; i += 50) {
+    const chunk = names.slice(i, i + 50);
+    const j = await api(wiki, { action: "expandtemplates", text: chunk.map((n) => "{{TeamShort|" + n + "}}").join("\n@@\n"), prop: "wikitext" }, 7 * 86400);
+    const parts = (j?.expandtemplates?.wikitext || "").split("\n@@\n");
+    chunk.forEach((n, k) => {
+      // <span class="team-template-text">[[ページ|略称]]</span>（ページのないチームは文字だけ）
+      const m = (parts[k] || "").match(/team-template-text">(?:\[\[(?:[^\]|]*\|)?([^\]]+)\]\]|([^<]+))/);
+      const tok = ((m && (m[1] || m[2])) || "").replace(/∞/g, "").trim();
+      if (tok && tok.length <= 5 && tok.toLowerCase() !== n.toLowerCase()) out[n] = tok.toUpperCase();
+      else if (tok && tok.length <= 4) out[n] = tok.toUpperCase();
+    });
+  }
+  return out;
+}
+{
+  const byWiki = {};
+  const add = (titleId, name) => { const w = TITLE[titleId].wiki; (byWiki[w] = byWiki[w] || new Set()).add(name); };
+  for (const t of Object.values(teamsOut)) if (!LINEUP.teams[t.id]?.shortFixed) add(t.titleId, t.name);
+  for (const a of Object.values(amateurs)) add(a.titleId, a.name);
+  const got = {};
+  for (const [w, set] of Object.entries(byWiki)) Object.assign(got, Object.fromEntries(Object.entries(await lpShorts(w, [...set])).map(([k, v]) => [w + "|" + k, v])));
+  let n = 0;
+  for (const t of Object.values(teamsOut)) { if (LINEUP.teams[t.id]?.shortFixed) continue; const s = got[TITLE[t.titleId].wiki + "|" + t.name]; if (s) { t.short = s; n++; } else t.short = short3(t.name); }
+  for (const a of Object.values(amateurs)) { const s = got[TITLE[a.titleId].wiki + "|" + a.name]; a.short = s || (a.short && a.short.length <= 4 ? a.short.toUpperCase() : short3(a.name)); }
+  log(`short names: Liquipedia ${n} / 規則 ${Object.keys(teamsOut).length - n}`);
 }
 
 const seasonStarts = {};
