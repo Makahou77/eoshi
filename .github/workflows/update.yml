@@ -26,7 +26,7 @@ jobs:
           node-version: 22
 
       # 取ったページのキャッシュを持ち越す（古くなった分だけ取り直すため）
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: tools/.cache
           key: lp-cache-${{ github.run_id }}
@@ -36,6 +36,13 @@ jobs:
         env:
           EOSHI_CONTACT: ${{ secrets.EOSHI_CONTACT }}
         run: node tools/build-data.mjs
+
+      # 公開に失敗しても、取ったページは次回に使い回す
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: tools/.cache
+          key: lp-cache-${{ github.run_id }}
 
       - name: 公開するファイルをまとめる
         run: |
