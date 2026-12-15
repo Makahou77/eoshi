@@ -491,6 +491,30 @@ for (const m of matches) if (!events[m.eventId]) events[m.eventId] = { id: m.eve
   log(`twitch channels: ${n}`);
 }
 
+// チームの公式リンク（Liquipedia のチームページの Infobox：website・twitter・youtube・twitch）
+const ytUrl = (v) => /^https?:/.test(v) ? v : "https://www.youtube.com/" + (/^(@|channel\/|c\/|user\/)/.test(v) ? v : "@" + v);
+{
+  const byWiki = {};
+  for (const t of Object.values(teamsOut)) (byWiki[TITLE[t.titleId].wiki] = byWiki[TITLE[t.titleId].wiki] || []).push(t);
+  let n = 0;
+  for (const [wiki, ts] of Object.entries(byWiki)) {
+    const wt = await wikitextMany(wiki, [...new Set(ts.map((t) => t.lpPage.replace(/_/g, " ")))], AGE.roster * 8);
+    for (const t of ts) {
+      const tx = wt[t.lpPage.replace(/_/g, " ")]?.text || "";
+      const ib = (tx.match(/\{\{\s*Infobox team[\s\S]*?\n\}\}/i) || [""])[0];
+      if (!ib) continue;
+      const get = (k) => ((ib.match(new RegExp("\\|\\s*" + k + "\\s*=\\s*([^\\n|}]*)")) || [])[1] || "").replace(/<!--[\s\S]*?-->/g, "").trim();
+      const L = [];
+      const web = get("website"); if (/^https?:\/\//.test(web)) L.push({ label: "公式サイト", url: web });
+      const yt = get("youtube"); if (yt) L.push({ label: "YouTube", url: ytUrl(yt) });
+      const tw = get("twitter").replace(/^https?:\/\/(www\.)?(twitter|x)\.com\//i, "").replace(/\/.*/, ""); if (/^\w{1,15}$/.test(tw)) L.push({ label: "X", url: "https://x.com/" + tw });
+      const tv = get("twitch").replace(/^https?:\/\/(www\.)?twitch\.tv\//i, "").replace(/\/.*/, ""); if (/^\w{3,25}$/.test(tv)) L.push({ label: "Twitch", url: "https://www.twitch.tv/" + tv });
+      if (L.length) { t.links = L; n++; }
+    }
+  }
+  log(`team links: ${n}`);
+}
+
 // 手作業のデバイス・感度（tools/devices.json）。ここにある選手は Liquipedia の値より優先する
 {
   const M = JSON.parse(await readFile(new URL("./devices.json", import.meta.url), "utf8")).players || {};

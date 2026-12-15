@@ -403,3 +403,10 @@ a.aff-shop:hover, a.aff-amz:hover { color: #fff; filter: none; text-decoration: 
 .fold > summary h2::after { content: "＋"; margin-left: auto; font-size: 14px; color: var(--muted); }
 .fold[open] > summary h2::after { content: "－"; }
 .fold > summary h2 .muted { font-size: 12px; font-weight: 500; }
+/* 外部リンク（公式サイト・YouTube・X・Twitch） */
+.ext-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.facts .ext-links { margin-top: 0; }
+.ext { font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line, #333); color: var(--muted); text-decoration: none; }
+.ext:hover { color: inherit; border-color: currentColor; }
+.ext.youtube:hover { color: #ff4e45; }
+.ext.twitch:hover { color: #a970ff; }

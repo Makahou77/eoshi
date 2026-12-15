@@ -576,7 +576,7 @@
       '<section class="hero" style="--c:' + h(t.color) + '">' + crest(id, true) +
         '<div class="info"><h1>' + h(t.name) + '</h1><div class="sub"><span class="tag ' + t.titleId + '">' + h(ti.short) + "</span> " +
         (t.kind === "amateur" ? '<span class="am-badge">チャレンジャー</span> 大会の記録から作ったページです' + (t.recent ? "" : " ・ 今シーズンは試合なし" + (t.last ? "（最後の試合 " + h(t.last.replace(/-/g, "/")) + "）" : "")) : h(lg ? lg.name : "") + " ・ " + h(seasonLabel(t.titleId))) + "</div>" +
-        (mine.some(function (m) { return m.br; }) ? brRecent(results, id) : '<div class="sub">直近' + results.length + "試合：" + rec[0] + "勝 " + rec[1] + "敗</div>") + "</div>" +
+        (mine.some(function (m) { return m.br; }) ? brRecent(results, id) : '<div class="sub">直近' + results.length + "試合：" + rec[0] + "勝 " + rec[1] + "敗</div>") + extLinks(t.links || []) + "</div>" +
         '<div class="oshi-btns">' + oshiBtn("teams", id) + orgBtn(t) + "</div></section>" +
       "<h2>所属選手</h2>" +
       (roster.length ? '<div class="grid">' + roster.map(playerCard).join("") + "</div>" :
@@ -619,6 +619,17 @@
     var u = "https://search.rakuten.co.jp/search/mall/" + encodeURIComponent(String(q).replace(/[（(][^）)]*[）)]/g, " ").replace(/\s+/g, " ").trim()) + "/";
     // 楽天アフィリエイトの管理画面が作るリンクと同じ形（/ichiba/ID/?pc=行き先&link_type=hybrid_url）
     return "https://hb.afl.rakuten.co.jp/ichiba/" + encodeURIComponent(CFG.rakutenAffiliateId) + "/?pc=" + encodeURIComponent(u) + "&link_type=hybrid_url";
+  }
+  // 外部リンク（公式サイト・YouTube・X・Twitch）を小さなボタンで並べる
+  function ytUrl(v) { return /^https?:/.test(v) ? v : "https://www.youtube.com/" + (/^(@|channel\/|c\/|user\/)/.test(v) ? v : "@" + v); }
+  function extLinks(list) {
+    return list.length ? '<div class="ext-links">' + list.map(function (x) { return '<a class="ext ' + h(x.label === "公式サイト" ? "web" : x.label.toLowerCase()) + '" href="' + h(x.url) + '" target="_blank" rel="noopener">' + h(x.label) + " ↗</a>"; }).join("") + "</div>" : "";
+  }
+  function playerLinks(p) {
+    var L = [];
+    if (p.twitch) L.push({ label: "Twitch", url: "https://www.twitch.tv/" + p.twitch });
+    if (p.youtube) L.push({ label: "YouTube", url: ytUrl(String(p.youtube).split(/[|\s]/)[0]) });
+    return L;
   }
   function deviceTable(p, titleId) {
     var types = (CFG.deviceTypes || {})[titleId] || [];
@@ -700,7 +711,7 @@
         oshiBtn("players", id) + "</section>" +
 
       "<h2>基本情報</h2>" +
-      '<dl class="facts"><dt>所属</dt><dd>' + teamLink + "</dd><dt>国籍</dt><dd>" + h(nation(p)) + "</dd><dt>タイトル</dt><dd>" + h(ti ? ti.name : "不明") + "</dd></dl>" +
+      '<dl class="facts"><dt>所属</dt><dd>' + teamLink + "</dd><dt>国籍</dt><dd>" + h(nation(p)) + "</dd><dt>タイトル</dt><dd>" + h(ti ? ti.name : "不明") + "</dd>" + (playerLinks(p).length ? "<dt>配信</dt><dd>" + extLinks(playerLinks(p)) + "</dd>" : "") + "</dl>" +
 
       (p.historyFull && hist.length ? "<h2>所属遍歴</h2>" + '<ol class="timeline">' + hist.map(function (x) { return '<li><span class="when">' + h(x.period) + "</span>" + h(x.team) + "</li>"; }).join("") + "</ol>" : "") +
 
