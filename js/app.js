@@ -352,7 +352,7 @@
       if (nxt) {
         var same = withLinks.filter(function (m) { return dayKey(m.start) === dayKey(nxt.start); }).slice(0, 6);
         // 今日の配信がない日は、いちばん近い配信の日の試合をそのまま並べる（日付はカードに出る）
-        body = '<div class="onair-sub">今日の配信はありません ・ 次の配信</div>' + same.map(function (m) { return matchCard(m, { showDate: true }); }).join("");
+        body = '<div class="onair-empty">今日の大会の配信はありません</div><div class="onair-sub">直近の配信予定の試合</div>' + same.map(function (m) { return matchCard(m, { showDate: true }); }).join("");
       } else {
         body = '<div class="onair-empty">配信の予定はまだ出ていません。組み合わせが決まりしだい、ここに出ます。</div>';
       }
