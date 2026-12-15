@@ -624,8 +624,11 @@
     var types = (CFG.deviceTypes || {})[titleId] || [];
     var hasAff = false;
     (p.devices || []).forEach(function (x) { if (types.indexOf(x.type) < 0) types = types.concat([x.type]); });
-    var rows = types.filter(function (type) { return (p.devices || []).some(function (x) { return x.type === type; }); }).map(function (type) {
-      var d = (p.devices || []).filter(function (x) { return x.type === type; })[0];
+    // 同じ種別が複数（マウスを2つ使い分けなど）のときは全部の行を出す
+    var list = [];
+    types.forEach(function (type) { (p.devices || []).forEach(function (x) { if (x.type === type) list.push(x); }); });
+    var rows = list.map(function (d) {
+      var type = d.type;
       var aff = "";
       // 楽天アフィリエイト：設定（data/config.js の rakutenAffiliateId）があれば、製品名で楽天市場を検索するリンクを付ける
       // Amazon アソシエイト：設定（amazonTag）があれば、製品名で Amazon を検索するリンクも付ける

@@ -5282,6 +5282,496 @@
       ],
       "settings": [],
       "verifiedAt": "2026-12-15"
+    },
+    "valorant-kippei": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Razer Viper V4 Pro"
+        },
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO X3 SUPERSTRIKE"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "X-raypad Aqua Control Plus Mint Pink"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "ARTISAN NINJA FX Zero"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE(+)"
+        },
+        {
+          "type": "モニター",
+          "product": "ASUS ROG Swift Pro PG248QP"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "2800"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.06"
+        },
+        {
+          "field": "eDPI",
+          "value": "168"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "0.7"
+        },
+        {
+          "field": "ADS感度",
+          "value": "0.601"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
+    },
+    "valorant-jremy": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Razer Viper V3 Pro"
+        },
+        {
+          "type": "マウス",
+          "product": "Pulsar X2 V2 鬼舞辻無惨"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "ARTISAN NINJA FX Hien"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 80HE"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE(+)"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2566K"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "HyperX Cloud III"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "1600"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.115"
+        },
+        {
+          "field": "eDPI",
+          "value": "184"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "0.8"
+        },
+        {
+          "field": "ADS感度",
+          "value": "1"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
+    },
+    "valorant-magnyi": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Razer Viper V3 Pro"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "Pulsar Meiy Glass Mousepad 2nd Edition"
+        },
+        {
+          "type": "キーボード",
+          "product": "SteelSeries Apex Pro TKL"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.216"
+        },
+        {
+          "field": "eDPI",
+          "value": "172.8"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "0.9"
+        },
+        {
+          "field": "ADS感度",
+          "value": "0.9"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
+    },
+    "valorant-gray": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Razer Viper V4 Pro"
+        },
+        {
+          "type": "マウス",
+          "product": "Razer Viper V3 Pro"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE(+)"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "1600"
+        },
+        {
+          "field": "eDPI",
+          "value": "160"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
+    },
+    "valorant-yamadatarono1": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO X2 SUPERSTRIKE"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "Pulsar Meiy Glass Mousepad 2nd Edition"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE(+)"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.13"
+        },
+        {
+          "field": "eDPI",
+          "value": "104"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "0.88"
+        },
+        {
+          "field": "ADS感度",
+          "value": "1"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "2000Hz"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
+    },
+    "valorant-sacrifice": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO X2 SUPERSTRIKE"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "Pulsar eS Saturn Pro"
+        },
+        {
+          "type": "キーボード",
+          "product": "Wooting 60HE(+)"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2546"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "800"
+        },
+        {
+          "field": "eDPI",
+          "value": "184"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "4000Hz"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
+    },
+    "apex-chappy": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "コントローラー",
+          "product": "Void Gaming GENESIS"
+        }
+      ],
+      "settings": [
+        {
+          "field": "視点感度（パッド）",
+          "value": "5"
+        },
+        {
+          "field": "ADS感度（パッド）",
+          "value": "1"
+        },
+        {
+          "field": "レスポンスカーブ",
+          "value": "リニア"
+        },
+        {
+          "field": "視点デッドゾーン",
+          "value": "なし"
+        },
+        {
+          "field": "移動デッドゾーン",
+          "value": "小"
+        },
+        {
+          "field": "デッドゾーン（詳細）",
+          "value": "0"
+        },
+        {
+          "field": "入力範囲の限界",
+          "value": "1"
+        },
+        {
+          "field": "反応曲線（詳細）",
+          "value": "0"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
+    },
+    "apex-damadao": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "コントローラー",
+          "product": "SONY DualSense Edge"
+        }
+      ],
+      "settings": [
+        {
+          "field": "視点感度（パッド）",
+          "value": "3"
+        },
+        {
+          "field": "ADS感度（パッド）",
+          "value": "3"
+        },
+        {
+          "field": "レスポンスカーブ",
+          "value": "リニア"
+        },
+        {
+          "field": "視点デッドゾーン",
+          "value": "なし"
+        },
+        {
+          "field": "移動デッドゾーン",
+          "value": "小"
+        },
+        {
+          "field": "デッドゾーン（詳細）",
+          "value": "0"
+        },
+        {
+          "field": "入力範囲の限界",
+          "value": "1"
+        },
+        {
+          "field": "反応曲線（詳細）",
+          "value": "0"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
+    },
+    "apex-moyashii-9": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "コントローラー",
+          "product": "Void Gaming FireBird Shock PS4"
+        }
+      ],
+      "settings": [
+        {
+          "field": "視点感度（パッド）",
+          "value": "4"
+        },
+        {
+          "field": "ADS感度（パッド）",
+          "value": "2"
+        },
+        {
+          "field": "レスポンスカーブ",
+          "value": "リニア"
+        },
+        {
+          "field": "視点デッドゾーン",
+          "value": "なし"
+        },
+        {
+          "field": "移動デッドゾーン",
+          "value": "小"
+        },
+        {
+          "field": "デッドゾーン（詳細）",
+          "value": "0"
+        },
+        {
+          "field": "入力範囲の限界",
+          "value": "7"
+        },
+        {
+          "field": "反応曲線（詳細）",
+          "value": "2"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
+    },
+    "apex-acca": {
+      "source": {
+        "url": "https://b-gamers.net/",
+        "label": "B-GAMERS",
+        "checkedAt": null
+      },
+      "devices": [
+        {
+          "type": "コントローラー",
+          "product": "Void Gaming GENESIS"
+        }
+      ],
+      "settings": [
+        {
+          "field": "視点感度（パッド）",
+          "value": "4"
+        },
+        {
+          "field": "ADS感度（パッド）",
+          "value": "2"
+        },
+        {
+          "field": "レスポンスカーブ",
+          "value": "リニア"
+        },
+        {
+          "field": "視点デッドゾーン",
+          "value": "なし"
+        },
+        {
+          "field": "移動デッドゾーン",
+          "value": "小"
+        },
+        {
+          "field": "デッドゾーン（詳細）",
+          "value": "0"
+        },
+        {
+          "field": "入力範囲の限界",
+          "value": "1"
+        },
+        {
+          "field": "反応曲線（詳細）",
+          "value": "0"
+        }
+      ],
+      "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
+      "verifiedAt": "2026-12-16"
     }
   }
 }
