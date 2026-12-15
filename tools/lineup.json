@@ -90,6 +90,13 @@
       "page": "New_Meta",
       "short": "NM",
       "color": "#e67e22"
+    },
+    "ape-crazy-thieves": {
+      "title": "apex",
+      "page": "Crazy_Thieves",
+      "short": "CRT",
+      "color": "#e5397a",
+      "note": "Crazy Raccoon × 100 Thieves（北米リーグ）"
     }
   },
   "seasons": {
@@ -135,13 +142,32 @@
             "Apex Legends Global Series/2026/Split 2/Pro League/APAC North"
           ],
           "teams": []
+        },
+        {
+          "id": "algs-pl-am",
+          "title": "apex",
+          "name": "ALGS Pro League（Americas）",
+          "sources": [
+            "Apex Legends Global Series/2026/Split 2/Pro League/Americas"
+          ],
+          "teams": [
+            "ape-crazy-thieves"
+          ],
+          "noAuto": true
         }
       ],
       "japanEventSearch": {
-        "apex": {
-          "prefix": "Apex Legends Global Series/2026/",
-          "match": "/APAC North$"
-        }
+        "apex": [
+          {
+            "prefix": "Apex Legends Global Series/2026/",
+            "match": "/APAC North$"
+          },
+          {
+            "prefix": "Apex Legends Global Series/2026/",
+            "match": "/Pro League/Americas$",
+            "watch": true
+          }
+        ]
       },
       "watchEvents": {
         "apex": [

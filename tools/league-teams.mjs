@@ -64,7 +64,7 @@ export async function resolveLeagues(LINEUP, log = console.error, maxAge) {
 
   for (const [sid, season] of Object.entries(LINEUP.seasons)) {
     for (const lg of season.leagues) {
-      if (!lg.sources || !lg.sources.length) continue;
+      if (!lg.sources || !lg.sources.length || lg.noAuto) continue; // noAuto：自動登録しない（海外リーグに手で足したチームだけ追う）
       const wiki = wikiOf[lg.title];
       const pages = await wikitextMany(wiki, lg.sources, maxAge);
       const names = new Map();

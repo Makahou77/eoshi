@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T08:22:13.976Z",
+ "fetchedAt": "2026-12-15T08:33:18.648Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -96,17 +96,38 @@ window.EOSHI.live = {
       "ape-reiga",
       "ape-red-rams"
      ]
+    },
+    {
+     "id": "algs-pl-am",
+     "title": "apex",
+     "name": "ALGS Pro League（Americas）",
+     "sources": [
+      "Apex Legends Global Series/2026/Split 2/Pro League/Americas"
+     ],
+     "teams": [
+      "ape-crazy-thieves"
+     ],
+     "noAuto": true
     }
    ],
    "japanEventSearch": {
-    "apex": {
-     "prefix": "Apex Legends Global Series/2026/",
-     "match": "/APAC North$"
-    }
+    "apex": [
+     {
+      "prefix": "Apex Legends Global Series/2026/",
+      "match": "/APAC North$"
+     },
+     {
+      "prefix": "Apex Legends Global Series/2026/",
+      "match": "/Pro League/Americas$",
+      "watch": true
+     }
+    ]
    },
    "watchEvents": {
     "apex": [
-     "Apex Legends Global Series/2027/Championship"
+     "Apex Legends Global Series/2027/Championship",
+     "Apex Legends Global Series/2026/Split 1/Pro League/Americas",
+     "Apex Legends Global Series/2026/Split 2/Pro League/Americas"
     ]
    },
    "japanEvents": {
@@ -311,6 +332,14 @@ window.EOSHI.live = {
    "short": "NM",
    "color": "#e67e22",
    "lpPage": "New_Meta"
+  },
+  "ape-crazy-thieves": {
+   "id": "ape-crazy-thieves",
+   "titleId": "apex",
+   "name": "Crazy Thieves",
+   "short": "CRT",
+   "color": "#e5397a",
+   "lpPage": "Crazy_Thieves"
   },
   "ape-reignite": {
    "id": "ape-reignite",
@@ -1385,6 +1414,89 @@ window.EOSHI.live = {
      "team": "L Guide Gaming"
     }
    ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-phony",
+   "teamId": "ape-crazy-thieves",
+   "handle": "Phony",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Phony",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "phonyhead",
+   "youtube": "channel/UCg4RRJVz0P1dson_mR4zV3w"
+  },
+  {
+   "id": "apex-genburten",
+   "teamId": "ape-crazy-thieves",
+   "handle": "Genburten",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Genburten",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "genburten",
+   "youtube": "channel/UCvbsmO-lljcY5IEBFcpv6lA"
+  },
+  {
+   "id": "apex-koyful",
+   "teamId": "ape-crazy-thieves",
+   "handle": "Koyful",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Koyful",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "koyful",
+   "youtube": "@koyful"
+  },
+  {
+   "id": "apex-stuhni",
+   "teamId": "ape-crazy-thieves",
+   "handle": "Stuhni",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Stuhni",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "stuhnii",
+   "youtube": "user/Marccisi302"
+  },
+  {
+   "id": "apex-liuq",
+   "teamId": "ape-crazy-thieves",
+   "handle": "Liuq",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Liuq",
+   "history": [],
    "devices": [],
    "settings": [],
    "changes": []
@@ -5195,6 +5307,46 @@ window.EOSHI.live = {
    "sdate": "2027-01-28",
    "edate": "2027-01-31",
    "tier": "1",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/Americas",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_1/Pro_League/Americas",
+   "name": "ALGS: 2026 Split 1 Pro League - Americas",
+   "sdate": "2026-04-05",
+   "edate": "2026-06-07",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/Americas",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_2/Pro_League/Americas",
+   "name": "ALGS: 2026 Split 2 Pro League - Americas",
+   "sdate": "2026-08-21",
+   "edate": "2026-09-13",
+   "tier": "2",
    "streams": [
     {
      "label": "Twitch",
@@ -10788,6 +10940,114 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1775426400,
+   "end": 1775437200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/Americas",
+   "stage": "Round 1: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Sentinels",
+     "p": null
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": null
+    },
+    {
+     "s": "Team Nemesis",
+     "p": null
+    },
+    {
+     "s": "Team Liquid",
+     "p": 6
+    },
+    {
+     "s": "Team Vision",
+     "p": null
+    },
+    {
+     "s": "Source Gaming",
+     "p": null
+    },
+    {
+     "s": "THUGGETS",
+     "p": null
+    },
+    {
+     "s": "Free Thinkers",
+     "p": null
+    },
+    {
+     "s": "Elite Esports",
+     "p": null
+    },
+    {
+     "s": "Full XI",
+     "p": null
+    },
+    {
+     "s": "Geekay Esports",
+     "p": 7
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": null
+    },
+    {
+     "s": "GodLike Esports",
+     "p": 4
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": null
+    },
+    {
+     "s": "ROC Esports",
+     "p": 8
+    },
+    {
+     "s": "JD Gaming",
+     "p": 5
+    },
+    {
+     "s": "Buckle Boys",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": null
+    },
+    {
+     "s": "Revival",
+     "p": null
+    },
+    {
+     "s": "Gamblers",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
    "ts": 1775458800,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -12014,6 +12274,114 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1776031200,
+   "end": 1776042000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/Americas",
+   "stage": "Round 1: B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Team Falcons",
+     "p": null
+    },
+    {
+     "s": "HUSS",
+     "p": 8
+    },
+    {
+     "s": "all gamers global",
+     "p": 5
+    },
+    {
+     "s": "Purple Slushee",
+     "p": null
+    },
+    {
+     "s": "Men Of Culture",
+     "p": null
+    },
+    {
+     "s": "Nice Guys",
+     "p": 15
+    },
+    {
+     "s": "unreal nightmare",
+     "p": null
+    },
+    {
+     "s": "FLAT",
+     "p": null
+    },
+    {
+     "s": "Zest Fest",
+     "p": null
+    },
+    {
+     "s": "HbM",
+     "p": 9
+    },
+    {
+     "s": "Geekay Esports",
+     "p": null
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": null
+    },
+    {
+     "s": "GodLike Esports",
+     "p": 4
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": 16
+    },
+    {
+     "s": "ROC Esports",
+     "p": 2
+    },
+    {
+     "s": "JD Gaming",
+     "p": 6
+    },
+    {
+     "s": "Buckle Boys",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": 1
+    },
+    {
+     "s": "Revival",
+     "p": null
+    },
+    {
+     "s": "Gamblers",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
   },
   {
    "ts": 1776070800,
@@ -13437,6 +13805,114 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1777240800,
+   "end": 1777251600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/Americas",
+   "stage": "Round 2: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Sentinels",
+     "p": null
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": 8
+    },
+    {
+     "s": "Team Nemesis",
+     "p": null
+    },
+    {
+     "s": "Team Liquid",
+     "p": null
+    },
+    {
+     "s": "Team Vision",
+     "p": null
+    },
+    {
+     "s": "Source Gaming",
+     "p": null
+    },
+    {
+     "s": "THUGGETS",
+     "p": null
+    },
+    {
+     "s": "Free Thinkers",
+     "p": null
+    },
+    {
+     "s": "Elite Esports",
+     "p": null
+    },
+    {
+     "s": "Full XI",
+     "p": null
+    },
+    {
+     "s": "Geekay Esports",
+     "p": null
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": null
+    },
+    {
+     "s": "GodLike Esports",
+     "p": null
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": null
+    },
+    {
+     "s": "ROC Esports",
+     "p": 10
+    },
+    {
+     "s": "JD Gaming",
+     "p": null
+    },
+    {
+     "s": "Buckle Boys",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": null
+    },
+    {
+     "s": "Revival",
+     "p": null
+    },
+    {
+     "s": "Gamblers",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
    "ts": 1777280400,
    "end": 1777291200,
    "titleId": "apex",
@@ -13800,6 +14276,114 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1777845600,
+   "end": 1777856400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/Americas",
+   "stage": "Round 2: B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Team Falcons",
+     "p": null
+    },
+    {
+     "s": "HUSS",
+     "p": null
+    },
+    {
+     "s": "all gamers global",
+     "p": null
+    },
+    {
+     "s": "Purple Slushee",
+     "p": 4
+    },
+    {
+     "s": "Men Of Culture",
+     "p": null
+    },
+    {
+     "s": "Nice Guys",
+     "p": null
+    },
+    {
+     "s": "unreal nightmare",
+     "p": null
+    },
+    {
+     "s": "FLAT",
+     "p": null
+    },
+    {
+     "s": "Zest Fest",
+     "p": 11
+    },
+    {
+     "s": "HbM",
+     "p": 20
+    },
+    {
+     "s": "Geekay Esports",
+     "p": null
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": null
+    },
+    {
+     "s": "GodLike Esports",
+     "p": null
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": null
+    },
+    {
+     "s": "ROC Esports",
+     "p": null
+    },
+    {
+     "s": "JD Gaming",
+     "p": null
+    },
+    {
+     "s": "Buckle Boys",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": null
+    },
+    {
+     "s": "Revival",
+     "p": 18
+    },
+    {
+     "s": "Gamblers",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
   },
   {
    "ts": 1777881600,
@@ -15440,6 +16024,114 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1779660000,
+   "end": 1779670800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/Americas",
+   "stage": "Round 3: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Sentinels",
+     "p": null
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": null
+    },
+    {
+     "s": "Team Nemesis",
+     "p": 6
+    },
+    {
+     "s": "Team Liquid",
+     "p": 2
+    },
+    {
+     "s": "Team Vision",
+     "p": null
+    },
+    {
+     "s": "Source Gaming",
+     "p": 18
+    },
+    {
+     "s": "THUGGETS",
+     "p": null
+    },
+    {
+     "s": "Free Thinkers",
+     "p": null
+    },
+    {
+     "s": "Elite Esports",
+     "p": null
+    },
+    {
+     "s": "Full XI",
+     "p": 16
+    },
+    {
+     "s": "Geekay Esports",
+     "p": null
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": 12
+    },
+    {
+     "s": "GodLike Esports",
+     "p": null
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": null
+    },
+    {
+     "s": "ROC Esports",
+     "p": null
+    },
+    {
+     "s": "JD Gaming",
+     "p": null
+    },
+    {
+     "s": "Buckle Boys",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": null
+    },
+    {
+     "s": "Revival",
+     "p": null
+    },
+    {
+     "s": "Gamblers",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
    "ts": 1779692400,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2",
@@ -15803,6 +16495,114 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1780264800,
+   "end": 1780275600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/Americas",
+   "stage": "Round 3: B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Team Falcons",
+     "p": null
+    },
+    {
+     "s": "HUSS",
+     "p": null
+    },
+    {
+     "s": "all gamers global",
+     "p": null
+    },
+    {
+     "s": "Purple Slushee",
+     "p": null
+    },
+    {
+     "s": "Men Of Culture",
+     "p": null
+    },
+    {
+     "s": "Nice Guys",
+     "p": null
+    },
+    {
+     "s": "unreal nightmare",
+     "p": null
+    },
+    {
+     "s": "FLAT",
+     "p": null
+    },
+    {
+     "s": "Zest Fest",
+     "p": null
+    },
+    {
+     "s": "HbM",
+     "p": null
+    },
+    {
+     "s": "Geekay Esports",
+     "p": null
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": null
+    },
+    {
+     "s": "GodLike Esports",
+     "p": null
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": null
+    },
+    {
+     "s": "ROC Esports",
+     "p": null
+    },
+    {
+     "s": "JD GAMING",
+     "p": 6
+    },
+    {
+     "s": "Buckle Boys",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": null
+    },
+    {
+     "s": "REVIVAL",
+     "p": null
+    },
+    {
+     "s": "GAMBLERS",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
   },
   {
    "ts": 1780473600,
@@ -16657,6 +17457,114 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1780869600,
+   "end": 1780884900,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/Americas",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 8,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": 1
+    },
+    {
+     "s": "Sentinels",
+     "p": null
+    },
+    {
+     "s": "JD Gaming",
+     "p": null
+    },
+    {
+     "s": "Team Liquid",
+     "p": null
+    },
+    {
+     "s": "Team Vision",
+     "p": null
+    },
+    {
+     "s": "DINOS",
+     "p": null
+    },
+    {
+     "s": "Team Nemesis",
+     "p": null
+    },
+    {
+     "s": "Team Falcons",
+     "p": null
+    },
+    {
+     "s": "Flat",
+     "p": null
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": null
+    },
+    {
+     "s": "Geekay Esports",
+     "p": null
+    },
+    {
+     "s": "all gamers",
+     "p": null
+    },
+    {
+     "s": "huss",
+     "p": null
+    },
+    {
+     "s": "godlike esports",
+     "p": null
+    },
+    {
+     "s": "roc esports",
+     "p": null
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": null
+    },
+    {
+     "s": "revival",
+     "p": null
+    },
+    {
+     "s": "bb",
+     "p": null
+    },
+    {
+     "s": "nice guys",
+     "p": null
+    },
+    {
+     "s": "full xi",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
   },
   {
    "ts": 1780902000,
@@ -18102,6 +19010,114 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1787356800,
+   "end": 1787367600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/Americas",
+   "stage": "Round 1: A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Forged Wolves Gaming",
+     "p": 4
+    },
+    {
+     "s": "All Gamers Global",
+     "p": 9
+    },
+    {
+     "s": "BRAINROTTING",
+     "p": 1
+    },
+    {
+     "s": "Buckle Boys",
+     "p": 19
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": 2
+    },
+    {
+     "s": "DINOS",
+     "p": 17
+    },
+    {
+     "s": "Free Thinkers",
+     "p": 18
+    },
+    {
+     "s": "Full XI",
+     "p": 5
+    },
+    {
+     "s": "Geekay Esports",
+     "p": 11
+    },
+    {
+     "s": "Headglytch",
+     "p": 20
+    },
+    {
+     "s": "HUSS",
+     "p": 7
+    },
+    {
+     "s": "Sentinels",
+     "p": 12
+    },
+    {
+     "s": "Sesame oil",
+     "p": 8
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": 10
+    },
+    {
+     "s": "Storm",
+     "p": 14
+    },
+    {
+     "s": "Team Darkspire",
+     "p": 13
+    },
+    {
+     "s": "Team Liquid",
+     "p": 6
+    },
+    {
+     "s": "Team Vision",
+     "p": 3
+    },
+    {
+     "s": "Unreal Nightmare",
+     "p": 15
+    },
+    {
+     "s": "W Press",
+     "p": 16
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
    "ts": 1787389200,
    "end": 1787400000,
    "titleId": "apex",
@@ -18221,6 +19237,114 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1787436000,
+   "end": 1787446800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/Americas",
+   "stage": "Round 1: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "All Gamers Global",
+     "p": 1
+    },
+    {
+     "s": "Buckle Boys",
+     "p": 19
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": 8
+    },
+    {
+     "s": "Free Thinkers",
+     "p": 20
+    },
+    {
+     "s": "Full XI",
+     "p": 3
+    },
+    {
+     "s": "JD GAMING",
+     "p": 9
+    },
+    {
+     "s": "Nice Guys",
+     "p": 2
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": 4
+    },
+    {
+     "s": "World Wide",
+     "p": 6
+    },
+    {
+     "s": "Sesame oil",
+     "p": 10
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": 16
+    },
+    {
+     "s": "Seventh Letter Gaming",
+     "p": 11
+    },
+    {
+     "s": "SSS",
+     "p": 14
+    },
+    {
+     "s": "Stallions",
+     "p": 7
+    },
+    {
+     "s": "STRONGFISH",
+     "p": 17
+    },
+    {
+     "s": "Team Falcons",
+     "p": 18
+    },
+    {
+     "s": "Team Liquid",
+     "p": 12
+    },
+    {
+     "s": "Team Vision",
+     "p": 5
+    },
+    {
+     "s": "VexX Gaming",
+     "p": 15
+    },
+    {
+     "s": "W Press",
+     "p": 13
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
   },
   {
    "ts": 1787454000,
@@ -19204,6 +20328,114 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1787961600,
+   "end": 1787972400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/Americas",
+   "stage": "Round 2: A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "All Gamers Global",
+     "p": 10
+    },
+    {
+     "s": "BRAINROTTING",
+     "p": 5
+    },
+    {
+     "s": "Buckle Boys",
+     "p": 11
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": 12
+    },
+    {
+     "s": "DINOS",
+     "p": 3
+    },
+    {
+     "s": "Forged Wolves Gaming",
+     "p": 4
+    },
+    {
+     "s": "Free Thinkers",
+     "p": 19
+    },
+    {
+     "s": "Full XI",
+     "p": 17
+    },
+    {
+     "s": "Geekay Esports",
+     "p": 15
+    },
+    {
+     "s": "Headglytch",
+     "p": 7
+    },
+    {
+     "s": "HUSS",
+     "p": 2
+    },
+    {
+     "s": "Sentinels",
+     "p": 8
+    },
+    {
+     "s": "Sesame oil",
+     "p": 20
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": 14
+    },
+    {
+     "s": "Storm",
+     "p": 18
+    },
+    {
+     "s": "Team Darkspire",
+     "p": 16
+    },
+    {
+     "s": "Team Liquid",
+     "p": 9
+    },
+    {
+     "s": "Team Vision",
+     "p": 1
+    },
+    {
+     "s": "Unreal Nightmare",
+     "p": 6
+    },
+    {
+     "s": "W Press",
+     "p": 13
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
    "ts": 1787994000,
    "end": 1788004800,
    "titleId": "apex",
@@ -19306,6 +20538,114 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1788040800,
+   "end": 1788051600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/Americas",
+   "stage": "Round 2: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "All Gamers Global",
+     "p": 7
+    },
+    {
+     "s": "Buckle Boys",
+     "p": 10
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": 14
+    },
+    {
+     "s": "Free Thinkers",
+     "p": 20
+    },
+    {
+     "s": "Full XI",
+     "p": 6
+    },
+    {
+     "s": "JD GAMING",
+     "p": 4
+    },
+    {
+     "s": "Nice Guys",
+     "p": 2
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": 1
+    },
+    {
+     "s": "Sesame oil",
+     "p": 19
+    },
+    {
+     "s": "Seventh Letter Gaming",
+     "p": 12
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": 9
+    },
+    {
+     "s": "SSS",
+     "p": 5
+    },
+    {
+     "s": "Stallions",
+     "p": 16
+    },
+    {
+     "s": "STRONGFISH",
+     "p": 17
+    },
+    {
+     "s": "Team Falcons",
+     "p": 11
+    },
+    {
+     "s": "Team Liquid",
+     "p": 13
+    },
+    {
+     "s": "Team Vision",
+     "p": 3
+    },
+    {
+     "s": "VexX Gaming",
+     "p": 18
+    },
+    {
+     "s": "W Press",
+     "p": 8
+    },
+    {
+     "s": "World Wide",
+     "p": 15
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
   },
   {
    "ts": 1788080400,
@@ -19516,6 +20856,114 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1788566400,
+   "end": 1788577200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/Americas",
+   "stage": "Round 3: A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "All Gamers Global",
+     "p": 9
+    },
+    {
+     "s": "BRAINROTTING",
+     "p": 4
+    },
+    {
+     "s": "Buckle Boys",
+     "p": 13
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": 3
+    },
+    {
+     "s": "DINOS",
+     "p": 15
+    },
+    {
+     "s": "Forged Wolves Gaming",
+     "p": 2
+    },
+    {
+     "s": "Free Thinkers",
+     "p": 16
+    },
+    {
+     "s": "Full XI",
+     "p": 12
+    },
+    {
+     "s": "Geekay Esports",
+     "p": 14
+    },
+    {
+     "s": "Headglytch",
+     "p": 20
+    },
+    {
+     "s": "HUSS",
+     "p": 11
+    },
+    {
+     "s": "Sentinels",
+     "p": 19
+    },
+    {
+     "s": "Sesame oil",
+     "p": 10
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": 5
+    },
+    {
+     "s": "Storm",
+     "p": 17
+    },
+    {
+     "s": "Team Darkspire",
+     "p": 7
+    },
+    {
+     "s": "Team Liquid",
+     "p": 1
+    },
+    {
+     "s": "Team Vision",
+     "p": 6
+    },
+    {
+     "s": "Unreal Nightmare",
+     "p": 18
+    },
+    {
+     "s": "W Press",
+     "p": 8
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
+  },
+  {
    "ts": 1788588000,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
@@ -19635,6 +21083,114 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1788645600,
+   "end": 1788656400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/Americas",
+   "stage": "Round 3: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "All Gamers Global",
+     "p": 20
+    },
+    {
+     "s": "Buckle Boys",
+     "p": 6
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": 2
+    },
+    {
+     "s": "Free Thinkers",
+     "p": 18
+    },
+    {
+     "s": "Full XI",
+     "p": 15
+    },
+    {
+     "s": "JD GAMING",
+     "p": 16
+    },
+    {
+     "s": "Nice Guys",
+     "p": 17
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": 11
+    },
+    {
+     "s": "Sesame oil",
+     "p": 14
+    },
+    {
+     "s": "Seventh Letter Gaming",
+     "p": 9
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": 10
+    },
+    {
+     "s": "SSS",
+     "p": 1
+    },
+    {
+     "s": "Stallions",
+     "p": 19
+    },
+    {
+     "s": "STRONGFISH",
+     "p": 7
+    },
+    {
+     "s": "Team Falcons",
+     "p": 3
+    },
+    {
+     "s": "Team Liquid",
+     "p": 4
+    },
+    {
+     "s": "Team Vision",
+     "p": 8
+    },
+    {
+     "s": "VexX Gaming",
+     "p": 5
+    },
+    {
+     "s": "W Press",
+     "p": 13
+    },
+    {
+     "s": "World Wide",
+     "p": 12
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
   },
   {
    "ts": 1788663600,
@@ -20616,6 +22172,114 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1789336800,
+   "end": 1789354800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/Americas",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 10,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "All Gamers Global",
+     "p": 5
+    },
+    {
+     "s": "BRAINROTTING",
+     "p": 15
+    },
+    {
+     "s": "ape-crazy-thieves",
+     "p": 1
+    },
+    {
+     "s": "DINOS",
+     "p": 10
+    },
+    {
+     "s": "Forged Wolves Gaming",
+     "p": 16
+    },
+    {
+     "s": "Full XI",
+     "p": 19
+    },
+    {
+     "s": "Geekay Esports",
+     "p": 11
+    },
+    {
+     "s": "HUSS",
+     "p": 18
+    },
+    {
+     "s": "JD GAMING",
+     "p": 17
+    },
+    {
+     "s": "Nice Guys",
+     "p": 12
+    },
+    {
+     "s": "Ninjas in Pyjamas",
+     "p": 9
+    },
+    {
+     "s": "Sentinels",
+     "p": 14
+    },
+    {
+     "s": "Shopify Rebellion",
+     "p": 7
+    },
+    {
+     "s": "SSS",
+     "p": 8
+    },
+    {
+     "s": "Team Darkspire",
+     "p": 13
+    },
+    {
+     "s": "Team Falcons",
+     "p": 2
+    },
+    {
+     "s": "Team Liquid",
+     "p": 4
+    },
+    {
+     "s": "Team Vision",
+     "p": 6
+    },
+    {
+     "s": "W Press",
+     "p": 20
+    },
+    {
+     "s": "World Wide",
+     "p": 3
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ALGS/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": false
   },
   {
    "ts": 1789973400,
@@ -26748,7 +28412,7 @@ window.EOSHI.live = {
      "p": null
     },
     {
-     "s": "Crazy Thieves",
+     "s": "ape-crazy-thieves",
      "p": null
     },
     {
@@ -27072,7 +28736,7 @@ window.EOSHI.live = {
      "p": null
     },
     {
-     "s": "Crazy Thieves",
+     "s": "ape-crazy-thieves",
      "p": null
     },
     {
@@ -27288,7 +28952,7 @@ window.EOSHI.live = {
      "p": null
     },
     {
-     "s": "Crazy Thieves",
+     "s": "ape-crazy-thieves",
      "p": null
     },
     {

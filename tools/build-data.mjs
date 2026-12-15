@@ -241,10 +241,12 @@ const pageWikitext = {};  // 大会ページ → wikitext（参加者・配信�
 const brRaw = [];
 // "japanEventSearch": { "apex": { "prefix": "…/2026/", "match": "/APAC North$" } } … 前方一致で大会を探して japanEvents に足す
 for (const s of Object.values(LINEUP.seasons)) {
-  for (const [titleId, q] of Object.entries(s.japanEventSearch || {})) {
+  for (const [titleId, qs] of Object.entries(s.japanEventSearch || {})) for (const q of [].concat(qs)) {
     const found = (await prefix(TITLE[titleId].wiki, q.prefix, 500, AGE.leagues)).filter((p) => new RegExp(q.match).test(p));
-    s.japanEvents = s.japanEvents || {};
-    s.japanEvents[titleId] = [...new Set([...(s.japanEvents[titleId] || []), ...found])];
+    // watch: true … 日本の大会ではないが、追っているチームが出る大会（日本チームのいる試合だけ使う）
+    const bucket = q.watch ? "watchEvents" : "japanEvents";
+    s[bucket] = s[bucket] || {};
+    s[bucket][titleId] = [...new Set([...(s[bucket][titleId] || []), ...found])];
     log(`   ${titleId} の日本向け大会: ${found.length}件`);
   }
 }
