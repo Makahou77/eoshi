@@ -481,7 +481,7 @@
         '<div class="muted" style="font-size:13px">日本チームが出る大会と試合だけを表示しています</div></section>' +
       "<h2>大会</h2>" +
       (active.length ? '<div class="grid wide">' + active.map(eventCard).join("") + "</div>" : '<div class="empty">開催中・開催予定の大会はありません。</div>') +
-      (past.length ? '<h2>終了した大会</h2><div class="grid wide">' + past.map(eventCard).join("") + "</div>" : "") +
+      (past.length ? '<details class="fold"><summary><h2>終了した大会 <span class="muted">' + past.length + "件</span></h2></summary><div class=\"grid wide\">" + past.map(eventCard).join("") + "</div></details>" : "") + // 終わった大会は折りたたむ
       "<h2>今後の日程</h2>" + matchList(upcoming, { showDate: true }, "予定されている試合はありません。") +
       "<h2>チーム</h2>" + teamsByLeague(titleId) +
       (OVERSEAS.some(function (p) { return p.titleId === titleId; }) ? overseasSection(titleId) : "");
