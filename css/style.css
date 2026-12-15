@@ -353,3 +353,9 @@ table.rec td.unk { color: var(--dim); }
   .streamers { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
   .streamer { scroll-snap-align: start; }
 }
+.match .time .tbd { font-size: 12px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+/* タイトルが増えたので、狭い画面ではメニューを横スクロールにして折り返さない */
+.main-nav { overflow-x: auto; scrollbar-width: none; min-width: 0; }
+.main-nav::-webkit-scrollbar { display: none; }
+.main-nav a { white-space: nowrap; flex: none; }
+@media (max-width: 640px) { .main-nav a { padding: 0 9px; font-size: 13px; } }

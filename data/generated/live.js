@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T09:35:19.537Z",
+ "fetchedAt": "2026-12-15T09:49:16.721Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -32,6 +32,13 @@ window.EOSHI.live = {
    "short": "OW",
    "lpWiki": "overwatch",
    "color": "#f99e1a"
+  },
+  {
+   "id": "sf6",
+   "name": "Street Fighter 6",
+   "short": "SF6",
+   "lpWiki": "fighters",
+   "color": "#ffc21a"
   }
  ],
  "seasons": {
@@ -145,6 +152,27 @@ window.EOSHI.live = {
       "ove-zeta-division",
       "ove-crazy-raccoon"
      ]
+    },
+    {
+     "id": "sfl-jp",
+     "title": "sf6",
+     "name": "SFL Pro-JP",
+     "sources": [
+      "Street Fighter League/Japan/2026"
+     ],
+     "teams": [
+      "sf6-varrel",
+      "sf6-good-8-squad",
+      "sf6-crazy-raccoon",
+      "sf6-saishunkan-sol-kumamoto",
+      "sf6-riddle",
+      "sf6-zeta-division",
+      "sf6-detonation-focusme",
+      "sf6-nagoya-oja",
+      "sf6-ibushigin",
+      "sf6-fav-gaming",
+      "sf6-reject"
+     ]
     }
    ],
    "japanEventSearch": {
@@ -186,6 +214,9 @@ window.EOSHI.live = {
     ]
    },
    "japanEvents": {
+    "sf6": [
+     "Street Fighter League/Japan/2026"
+    ],
     "apex": [
      "Apex Legends Global Series/2026/Chamipionship/Last Chance Qualifier/APAC North",
      "Apex Legends Global Series/2026/Championship/Last Chance Qualifier/APAC North",
@@ -274,7 +305,8 @@ window.EOSHI.live = {
      "LJL/2027/Split 2",
      "LJL/2027/Split 3"
     ],
-    "overwatch": []
+    "overwatch": [],
+    "sf6": []
    },
    "watchEvents": {
     "valorant": [
@@ -301,7 +333,11 @@ window.EOSHI.live = {
       "match": "(Asia/Stage \\d|Champions Clash|Midseason Championship|World Finals)$",
       "watch": true
      }
-    ]
+    ],
+    "sf6": {
+     "prefix": "Street Fighter League/Japan/2027",
+     "match": "^Street Fighter League/Japan/2027$"
+    }
    }
   }
  },
@@ -310,13 +346,15 @@ window.EOSHI.live = {
    "valorant": "2026-01-22",
    "lol": "2026-01-16",
    "apex": "2026-02-28",
-   "overwatch": "2026-02-13"
+   "overwatch": "2026-02-13",
+   "sf6": "2026-08-25"
   },
   "2027": {
    "valorant": "2026-11-22",
    "lol": "2026-11-10",
    "apex": "2027-01-28",
-   "overwatch": null
+   "overwatch": null,
+   "sf6": null
   }
  },
  "teams": {
@@ -679,6 +717,94 @@ window.EOSHI.live = {
    "short": "ZETA",
    "color": "#2ee6a6",
    "lpPage": "ZETA_DIVISION"
+  },
+  "sf6-varrel": {
+   "id": "sf6-varrel",
+   "titleId": "sf6",
+   "name": "VARREL",
+   "short": "VL",
+   "color": "#22d3ff",
+   "lpPage": "VARREL"
+  },
+  "sf6-good-8-squad": {
+   "id": "sf6-good-8-squad",
+   "titleId": "sf6",
+   "name": "Good 8 Squad",
+   "short": "G8S",
+   "color": "#e05cff",
+   "lpPage": "Good_8_Squad"
+  },
+  "sf6-crazy-raccoon": {
+   "id": "sf6-crazy-raccoon",
+   "titleId": "sf6",
+   "name": "Crazy Raccoon",
+   "short": "CR",
+   "color": "#ffb020",
+   "lpPage": "Crazy_Raccoon"
+  },
+  "sf6-saishunkan-sol-kumamoto": {
+   "id": "sf6-saishunkan-sol-kumamoto",
+   "titleId": "sf6",
+   "name": "Saishunkan Sol Kumamoto",
+   "short": "SSK",
+   "color": "#22d3ff",
+   "lpPage": "Saishunkan_Sol_Kumamoto"
+  },
+  "sf6-riddle": {
+   "id": "sf6-riddle",
+   "titleId": "sf6",
+   "name": "RIDDLE",
+   "short": "RID",
+   "color": "#4f8cff",
+   "lpPage": "RIDDLE"
+  },
+  "sf6-zeta-division": {
+   "id": "sf6-zeta-division",
+   "titleId": "sf6",
+   "name": "ZETA DIVISION",
+   "short": "ZETA",
+   "color": "#2ee6a6",
+   "lpPage": "ZETA_DIVISION"
+  },
+  "sf6-detonation-focusme": {
+   "id": "sf6-detonation-focusme",
+   "titleId": "sf6",
+   "name": "DetonatioN FocusMe",
+   "short": "DFM",
+   "color": "#2ee6a6",
+   "lpPage": "DetonatioN_FocusMe"
+  },
+  "sf6-nagoya-oja": {
+   "id": "sf6-nagoya-oja",
+   "titleId": "sf6",
+   "name": "Nagoya OJA",
+   "short": "OJA",
+   "color": "#22d3ff",
+   "lpPage": "Nagoya_OJA"
+  },
+  "sf6-ibushigin": {
+   "id": "sf6-ibushigin",
+   "titleId": "sf6",
+   "name": "IBUSHIGIN",
+   "short": "IBSG",
+   "color": "#7c5cff",
+   "lpPage": "IBUSHIGIN"
+  },
+  "sf6-fav-gaming": {
+   "id": "sf6-fav-gaming",
+   "titleId": "sf6",
+   "name": "FAV gaming",
+   "short": "FAV",
+   "color": "#ffb020",
+   "lpPage": "FAV_gaming"
+  },
+  "sf6-reject": {
+   "id": "sf6-reject",
+   "titleId": "sf6",
+   "name": "REJECT",
+   "short": "RC",
+   "color": "#ff6b3d",
+   "lpPage": "REJECT"
   },
   "val-qt-dig": {
    "id": "val-qt-dig",
@@ -3600,6 +3726,750 @@ window.EOSHI.live = {
    "youtube": "@viol2t417"
   },
   {
+   "id": "sf6-mago",
+   "teamId": "sf6-varrel",
+   "handle": "Mago",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Mago",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "mago2dgod",
+   "youtube": "@magolong3"
+  },
+  {
+   "id": "sf6-tokido",
+   "teamId": "sf6-varrel",
+   "handle": "Tokido",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Tokido",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "tokidoki77",
+   "youtube": "@Tokido"
+  },
+  {
+   "id": "sf6-mizuha",
+   "teamId": "sf6-varrel",
+   "handle": "Mizuha",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Mizuha",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "youtube": "@mizuha3015"
+  },
+  {
+   "id": "sf6-wabiichi",
+   "teamId": "sf6-varrel",
+   "handle": "Wabiichi",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Wabiichi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "wabiichi_fgc"
+  },
+  {
+   "id": "sf6-gachikun",
+   "teamId": "sf6-good-8-squad",
+   "handle": "gachikun",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "gachikun",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "gachikun0423",
+   "youtube": "@gachikun6540"
+  },
+  {
+   "id": "sf6-kawano",
+   "teamId": "sf6-good-8-squad",
+   "handle": "Kawano",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Kawano",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "kawanochannn",
+   "youtube": "channel/UCzRzPAT-AjlPyec5yXG974g"
+  },
+  {
+   "id": "sf6-pugera",
+   "teamId": "sf6-good-8-squad",
+   "handle": "pugera",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "pugera",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "sf6-sahara",
+   "teamId": "sf6-good-8-squad",
+   "handle": "Sahara",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Sahara",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "saharatvt",
+   "youtube": "@さはら-p6p"
+  },
+  {
+   "id": "sf6-dogura",
+   "teamId": "sf6-crazy-raccoon",
+   "handle": "Dogura",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Dogura",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "cyclops_dogura",
+   "youtube": "@ikoma_dogura"
+  },
+  {
+   "id": "sf6-bonchan",
+   "teamId": "sf6-crazy-raccoon",
+   "handle": "Bonchan",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Bonchan",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "bonchan0311",
+   "youtube": "channel/UCJn2kguDu7hLn8rQGCUMgXQ"
+  },
+  {
+   "id": "sf6-kazunoko",
+   "teamId": "sf6-crazy-raccoon",
+   "handle": "Kazunoko",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Kazunoko",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "kazunokon",
+   "youtube": "KazunokoChannel"
+  },
+  {
+   "id": "sf6-shuto",
+   "teamId": "sf6-crazy-raccoon",
+   "handle": "Shuto",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Shuto",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "shuto_fgc"
+  },
+  {
+   "id": "sf6-cosa",
+   "teamId": "sf6-saishunkan-sol-kumamoto",
+   "handle": "cosa",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "cosa",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "mementomorimori64",
+   "youtube": "@mementomorimori64"
+  },
+  {
+   "id": "sf6-machabo",
+   "teamId": "sf6-saishunkan-sol-kumamoto",
+   "handle": "Machabo",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Machabo",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "mcb0726"
+  },
+  {
+   "id": "sf6-kobayan",
+   "teamId": "sf6-saishunkan-sol-kumamoto",
+   "handle": "Kobayan",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Kobayan",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "kobayan0222",
+   "youtube": "@user-mz5so2iw7m"
+  },
+  {
+   "id": "sf6-kincho",
+   "teamId": "sf6-saishunkan-sol-kumamoto",
+   "handle": "Kincho",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Kincho",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "kincho0211",
+   "youtube": "@kincho0211"
+  },
+  {
+   "id": "sf6-takagi",
+   "teamId": "sf6-riddle",
+   "handle": "Takagi",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Takagi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "takagitv"
+  },
+  {
+   "id": "sf6-adelie",
+   "teamId": "sf6-riddle",
+   "handle": "Adelie",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Adelie",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "adelie54"
+  },
+  {
+   "id": "sf6-jr",
+   "teamId": "sf6-riddle",
+   "handle": "Jr.",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Jr.",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "juniorzangief"
+  },
+  {
+   "id": "sf6-hikaru",
+   "teamId": "sf6-riddle",
+   "handle": "Hikaru",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Hikaru",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "hikaru_shiftne"
+  },
+  {
+   "id": "sf6-momochi",
+   "teamId": "sf6-zeta-division",
+   "handle": "Momochi",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Momochi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "momochoco",
+   "youtube": "@momochi"
+  },
+  {
+   "id": "sf6-higuchi",
+   "teamId": "sf6-zeta-division",
+   "handle": "Higuchi",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Higuchi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "higuchi2001",
+   "youtube": "@higuchi2001"
+  },
+  {
+   "id": "sf6-yamaguchi",
+   "teamId": "sf6-zeta-division",
+   "handle": "Yamaguchi",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Yamaguchi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "sf6-menard",
+   "teamId": "sf6-zeta-division",
+   "handle": "MenaRD",
+   "name": null,
+   "role": null,
+   "flag": "do",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "MenaRD",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "menard_fgc",
+   "youtube": "@saulmenard"
+  },
+  {
+   "id": "sf6-itabashi-zangief",
+   "teamId": "sf6-detonation-focusme",
+   "handle": "Itabashi Zangief",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Itabashi Zangief",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "itazan0429"
+  },
+  {
+   "id": "sf6-kei-b",
+   "teamId": "sf6-detonation-focusme",
+   "handle": "KEI.B",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "KEI.B",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "bnbbn_0215"
+  },
+  {
+   "id": "sf6-nauman",
+   "teamId": "sf6-detonation-focusme",
+   "handle": "Nauman",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Nauman",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "naumanzoh"
+  },
+  {
+   "id": "sf6-john-takeuchi",
+   "teamId": "sf6-detonation-focusme",
+   "handle": "John Takeuchi",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "John Takeuchi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "john_takeuchi"
+  },
+  {
+   "id": "sf6-seiya",
+   "teamId": "sf6-nagoya-oja",
+   "handle": "Seiya",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Seiya",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "sf6-raoyamu",
+   "teamId": "sf6-nagoya-oja",
+   "handle": "Raoyamu",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Raoyamu",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "sf6-otani",
+   "teamId": "sf6-nagoya-oja",
+   "handle": "Otani",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Otani",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "otani_bc"
+  },
+  {
+   "id": "sf6-mocchii",
+   "teamId": "sf6-nagoya-oja",
+   "handle": "Mocchii",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Mocchii",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "youtube": "channel/UC_75taxqky1744t4lgdVLGA"
+  },
+  {
+   "id": "sf6-popolinlin",
+   "teamId": "sf6-nagoya-oja",
+   "handle": "popolinlin",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "popolinlin",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "sf6-yanai",
+   "teamId": "sf6-ibushigin",
+   "handle": "Yanai",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Yanai",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "yanai_0213",
+   "youtube": "@yanai2763"
+  },
+  {
+   "id": "sf6-johnny",
+   "teamId": "sf6-ibushigin",
+   "handle": "Johnny",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Johnny",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "sf6-torimeshi",
+   "teamId": "sf6-ibushigin",
+   "handle": "Torimeshi",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Torimeshi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "cg_torimeshi"
+  },
+  {
+   "id": "sf6-2bassa",
+   "teamId": "sf6-ibushigin",
+   "handle": "2BASSA",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "2BASSA",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "2bassa"
+  },
+  {
+   "id": "sf6-ryukichi",
+   "teamId": "sf6-fav-gaming",
+   "handle": "Ryukichi",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Ryukichi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "ryukichi_"
+  },
+  {
+   "id": "sf6-sako",
+   "teamId": "sf6-fav-gaming",
+   "handle": "sako",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "sako",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "sakonoko_game"
+  },
+  {
+   "id": "sf6-fujimura",
+   "teamId": "sf6-fav-gaming",
+   "handle": "Fujimura",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Fujimura",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "sf6-moke",
+   "teamId": "sf6-fav-gaming",
+   "handle": "moke",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "moke",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "lllmokelll",
+   "youtube": "@mokeasobi"
+  },
+  {
+   "id": "sf6-",
+   "teamId": "sf6-fav-gaming",
+   "handle": "とよまん",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "とよまん",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "sf6-daigo",
+   "teamId": "sf6-reject",
+   "handle": "Daigo",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Daigo",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "daigothebeastv"
+  },
+  {
+   "id": "sf6-fuudo",
+   "teamId": "sf6-reject",
+   "handle": "Fuudo",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Fuudo",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "sf6-yas",
+   "teamId": "sf6-reject",
+   "handle": "YAS",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "YAS",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "yas_jittyoku",
+   "youtube": "@yas-jittyoku"
+  },
+  {
+   "id": "sf6-hinao",
+   "teamId": "sf6-reject",
+   "handle": "Hinao",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Hinao",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "hinatoo02"
+  },
+  {
    "id": "valorant-misaya",
    "teamId": "val-qt-dig",
    "handle": "misaya",
@@ -4135,6 +5005,36 @@ window.EOSHI.live = {
   }
  ],
  "amateurs": [
+  {
+   "id": "am-sf6-team-ixa",
+   "titleId": "sf6",
+   "name": "Team iXA",
+   "short": "IXA",
+   "lpPage": null,
+   "active": true,
+   "members": [
+    {
+     "handle": "ACQUA",
+     "flag": "jp"
+    },
+    {
+     "handle": "Hibiki",
+     "flag": "jp"
+    },
+    {
+     "handle": "Akira",
+     "flag": "jp"
+    },
+    {
+     "handle": "takepi",
+     "flag": "jp"
+    }
+   ],
+   "events": [
+    "Street Fighter League/Japan/2026"
+   ],
+   "last": "2026-12-08"
+  },
   {
    "id": "am-ove-99divine",
    "titleId": "overwatch",
@@ -6504,6 +7404,26 @@ window.EOSHI.live = {
     {
      "label": "YouTube",
      "url": "https://www.youtube.com/@ow_esports_jp"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "fighters:Street_Fighter_League/Japan/2026",
+   "titleId": "sf6",
+   "lpPage": "Street_Fighter_League/Japan/2026",
+   "name": "Street Fighter League Pro-JP 2026",
+   "sdate": "2026-08-25",
+   "edate": "2027-02-23",
+   "tier": "1",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP"
     }
    ],
    "upcoming": []
@@ -25617,6 +26537,186 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1787583600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-ibushigin",
+   "b": "sf6-fav-gaming",
+   "score": [
+    20,
+    30
+   ],
+   "result": "loss",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1787583600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-saishunkan-sol-kumamoto",
+   "b": "am-sf6-team-ixa",
+   "score": [
+    30,
+    10
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1787583600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-zeta-division",
+   "b": "sf6-crazy-raccoon",
+   "score": [
+    40,
+    0
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1787842800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-riddle",
+   "b": "sf6-detonation-focusme",
+   "score": [
+    30,
+    10
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1787842800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-nagoya-oja",
+   "b": "sf6-good-8-squad",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1787842800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-varrel",
+   "b": "sf6-reject",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
    "ts": 1787875200,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan/Open_Qualifier",
@@ -26734,6 +27834,186 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1788188400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-saishunkan-sol-kumamoto",
+   "b": "sf6-fav-gaming",
+   "score": [
+    30,
+    10
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1788188400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-sf6-team-ixa",
+   "b": "sf6-zeta-division",
+   "score": [
+    0,
+    40
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1788188400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-crazy-raccoon",
+   "b": "sf6-ibushigin",
+   "score": [
+    30,
+    20
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1788447600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-nagoya-oja",
+   "b": "sf6-detonation-focusme",
+   "score": [
+    10,
+    30
+   ],
+   "result": "loss",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1788447600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-good-8-squad",
+   "b": "sf6-varrel",
+   "score": [
+    30,
+    20
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1788447600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-reject",
+   "b": "sf6-riddle",
+   "score": [
+    10,
+    30
+   ],
+   "result": "loss",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
   },
   {
    "ts": 1788508800,
@@ -28052,6 +29332,96 @@ window.EOSHI.live = {
    ],
    "vods": [],
    "jpEvent": true
+  },
+  {
+   "ts": 1788793200,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-crazy-raccoon",
+   "b": "sf6-saishunkan-sol-kumamoto",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1788793200,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-ibushigin",
+   "b": "sf6-zeta-division",
+   "score": [
+    40,
+    0
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1788793200,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-fav-gaming",
+   "b": "am-sf6-team-ixa",
+   "score": [
+    40,
+    0
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
   },
   {
    "ts": 1789286400,
@@ -29430,6 +30800,96 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
+   "ts": 1791212400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-detonation-focusme",
+   "b": "sf6-varrel",
+   "score": [
+    30,
+    20
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1791212400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-nagoya-oja",
+   "b": "sf6-riddle",
+   "score": [
+    0,
+    40
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1791212400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-good-8-squad",
+   "b": "sf6-reject",
+   "score": [
+    30,
+    10
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
    "ts": 1791277800,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
@@ -30475,6 +31935,96 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
+   "ts": 1792076400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-sf6-team-ixa",
+   "b": "sf6-ibushigin",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1792076400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-crazy-raccoon",
+   "b": "sf6-fav-gaming",
+   "score": [
+    30,
+    20
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1792076400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-zeta-division",
+   "b": "sf6-saishunkan-sol-kumamoto",
+   "score": [
+    40,
+    0
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
    "ts": 1792149300,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
@@ -30605,6 +32155,96 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1792422000,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-good-8-squad",
+   "b": "sf6-riddle",
+   "score": [
+    0,
+    40
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1792422000,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-reject",
+   "b": "sf6-detonation-focusme",
+   "score": [
+    20,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1792422000,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-varrel",
+   "b": "sf6-nagoya-oja",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
    "ts": 1792487700,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Japan",
@@ -30667,6 +32307,96 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1792681200,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-fav-gaming",
+   "b": "sf6-zeta-division",
+   "score": [
+    40,
+    0
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1792681200,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-saishunkan-sol-kumamoto",
+   "b": "sf6-ibushigin",
+   "score": [
+    30,
+    20
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1792681200,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-sf6-team-ixa",
+   "b": "sf6-crazy-raccoon",
+   "score": [
+    30,
+    10
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
    "ts": 1792752600,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_3/Korea",
@@ -30716,6 +32446,186 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 5
+  },
+  {
+   "ts": 1793026800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-reject",
+   "b": "sf6-nagoya-oja",
+   "score": [
+    40,
+    0
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793026800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-riddle",
+   "b": "sf6-varrel",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793026800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-detonation-focusme",
+   "b": "sf6-good-8-squad",
+   "score": [
+    20,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793286000,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-crazy-raccoon",
+   "b": "sf6-zeta-division",
+   "score": [
+    20,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793286000,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-sf6-team-ixa",
+   "b": "sf6-saishunkan-sol-kumamoto",
+   "score": [
+    20,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793286000,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-fav-gaming",
+   "b": "sf6-ibushigin",
+   "score": [
+    30,
+    10
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
   },
   {
    "ts": 1793352900,
@@ -30801,6 +32711,186 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 5
+  },
+  {
+   "ts": 1793631600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-reject",
+   "b": "sf6-varrel",
+   "score": [
+    30,
+    20
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793631600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-good-8-squad",
+   "b": "sf6-nagoya-oja",
+   "score": [
+    30,
+    10
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793631600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-detonation-focusme",
+   "b": "sf6-riddle",
+   "score": [
+    10,
+    30
+   ],
+   "result": "loss",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793890800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-fav-gaming",
+   "b": "sf6-saishunkan-sol-kumamoto",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793890800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-ibushigin",
+   "b": "sf6-crazy-raccoon",
+   "score": [
+    10,
+    30
+   ],
+   "result": "loss",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1793890800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-zeta-division",
+   "b": "am-sf6-team-ixa",
+   "score": [
+    40,
+    0
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
   },
   {
    "ts": 1794032100,
@@ -30917,6 +33007,96 @@ window.EOSHI.live = {
    "vods": [],
    "bo": 7,
    "jpEvent": false
+  },
+  {
+   "ts": 1794236400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-detonation-focusme",
+   "b": "sf6-nagoya-oja",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1794236400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-riddle",
+   "b": "sf6-reject",
+   "score": [
+    0,
+    40
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1794236400,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-varrel",
+   "b": "sf6-good-8-squad",
+   "score": [
+    0,
+    40
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
   },
   {
    "ts": 1794286800,
@@ -31036,6 +33216,96 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 5
+  },
+  {
+   "ts": 1794495600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-zeta-division",
+   "b": "sf6-ibushigin",
+   "score": [
+    20,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1794495600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "am-sf6-team-ixa",
+   "b": "sf6-fav-gaming",
+   "score": [
+    30,
+    20
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1794495600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-saishunkan-sol-kumamoto",
+   "b": "sf6-crazy-raccoon",
+   "score": [
+    30,
+    20
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
   },
   {
    "ts": 1794549600,
@@ -34586,6 +36856,96 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1795705200,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-reject",
+   "b": "sf6-good-8-squad",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1795705200,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-varrel",
+   "b": "sf6-detonation-focusme",
+   "score": [
+    30,
+    10
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1795705200,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-riddle",
+   "b": "sf6-nagoya-oja",
+   "score": [
+    30,
+    10
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
    "ts": 1795842000,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2027/Pacific/Kickoff/Japan/Open_Qualifier",
@@ -35186,6 +37546,96 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1796050800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-saishunkan-sol-kumamoto",
+   "b": "sf6-zeta-division",
+   "score": [
+    20,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1796050800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-ibushigin",
+   "b": "am-sf6-team-ixa",
+   "score": [
+    10,
+    30
+   ],
+   "result": "loss",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1796050800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-fav-gaming",
+   "b": "sf6-crazy-raccoon",
+   "score": [
+    30,
+    10
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
    "ts": 1796191200,
    "titleId": "overwatch",
    "eventId": "overwatch:Overwatch_Champions_Series/2026/World_Finals",
@@ -35431,6 +37881,96 @@ window.EOSHI.live = {
    ],
    "bo": 3,
    "jpEvent": true
+  },
+  {
+   "ts": 1796310000,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-nagoya-oja",
+   "b": "sf6-varrel",
+   "score": [
+    10,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1796310000,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-riddle",
+   "b": "sf6-good-8-squad",
+   "score": [
+    0,
+    40
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1796310000,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-detonation-focusme",
+   "b": "sf6-reject",
+   "score": [
+    10,
+    30
+   ],
+   "result": "loss",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
   },
   {
    "ts": 1796367600,
@@ -35862,6 +38402,186 @@ window.EOSHI.live = {
    "vods": [],
    "bo": 7,
    "jpEvent": false
+  },
+  {
+   "ts": 1796655600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-crazy-raccoon",
+   "b": "am-sf6-team-ixa",
+   "score": [
+    30,
+    10
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1796655600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-zeta-division",
+   "b": "sf6-fav-gaming",
+   "score": [
+    30,
+    10
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1796655600,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-ibushigin",
+   "b": "sf6-saishunkan-sol-kumamoto",
+   "score": [
+    30,
+    10
+   ],
+   "result": "win",
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1796914800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-varrel",
+   "b": "sf6-riddle",
+   "score": [
+    30,
+    20
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1796914800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-good-8-squad",
+   "b": "sf6-detonation-focusme",
+   "score": [
+    20,
+    30
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
+  },
+  {
+   "ts": 1796914800,
+   "titleId": "sf6",
+   "eventId": "fighters:Street_Fighter_League/Japan/2026",
+   "stage": null,
+   "tourText": null,
+   "tier": null,
+   "type": null,
+   "a": "sf6-nagoya-oja",
+   "b": "sf6-reject",
+   "score": [
+    0,
+    40
+   ],
+   "result": null,
+   "bo": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/capcomfighters_jp"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/c/CapcomFightersJP/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true,
+   "dateOnly": true
   },
   {
    "ts": 1796936400,

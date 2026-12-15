@@ -108,6 +108,7 @@
       return "finished";
     }
     if (m.result || m.score) return NOW < m.start ? "upcoming" : "finished";
+    if (m.dateOnly) return NOW < addDays(m.start, 1) ? "upcoming" : "finished"; // 時刻が分からないので LIVE にはしない
     var dur = (m.bo || 3) * 50 * 60 * 1000;
     if (NOW < m.start) return "upcoming";
     if (NOW - m.start < dur) return "live";
@@ -164,7 +165,7 @@
     return (
       '<article class="match' + (isOshiMatch(m) ? " is-oshi" : "") + '">' +
         '<div class="time">' + (opts.showDate ? '<span class="muted" style="font-size:12px;font-weight:600;white-space:nowrap">' + md(m.start) + "</span><br>" : "") +
-          hm(m.start) + '<span class="status ' + st + '">' + stLabel + "</span></div>" +
+          (m.dateOnly ? (st === "finished" ? "" : '<span class="tbd">時刻未定</span>') : hm(m.start)) + '<span class="status ' + st + '">' + stLabel + "</span></div>" +
         "<div>" +
           '<div class="meta"><span class="tag ' + h(m.titleId) + '">' + h(t.short) + "</span>" +
             (opts.hideEvent ? "" : evName) + (m.stage ? (opts.hideEvent ? "" : " ・ ") + h(m.stage) : "") + (m.type ? " ・ " + h(m.type === "Offline" ? "オフライン" : m.type === "Online" ? "オンライン" : m.type) : "") +
@@ -348,7 +349,7 @@
       var nxt = withLinks.filter(function (m) { return m.start > NOW; })[0];
       if (nxt) {
         var same = withLinks.filter(function (m) { return dayKey(m.start) === dayKey(nxt.start); }).slice(0, 6);
-        body = '<div class="onair-empty">今日の配信はありません。次の配信は <b>' + md(nxt.start) + " " + hm(nxt.start) + "〜</b></div>" + same.map(function (m) { return matchCard(m, { showDate: true }); }).join("");
+        body = '<div class="onair-empty">今日の配信はありません。次の配信は <b>' + md(nxt.start) + (nxt.dateOnly ? "（時刻未定）" : " " + hm(nxt.start) + "〜") + "</b></div>" + same.map(function (m) { return matchCard(m, { showDate: true }); }).join("");
       } else {
         body = '<div class="onair-empty">配信の予定はまだ出ていません。組み合わせが決まりしだい、ここに出ます。</div>';
       }

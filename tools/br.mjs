@@ -81,3 +81,34 @@ export function parseBrMatches(text) {
   }
   return out;
 }
+
+// チーム戦の Matchlist / Bracket を wikitext から読む（描画済みの HTML に時刻が入らない大会用。SFL など）
+// 時刻がなく日付だけのときは dateOnly: true（ts は日本時間のその日の 0:00）
+export function parseTeamMatchesWT(text) {
+  const out = [];
+  const re = /\|\s*((?:R\d+)?M\d+)\s*=\s*\{\{Match\b/g;
+  let m;
+  while ((m = re.exec(text))) {
+    const start = text.indexOf("{{Match", m.index);
+    const tpl = template(text, start);
+    re.lastIndex = start + tpl.length;
+    const p = params(tpl);
+    const side = (k) => {
+      const op = p[k] ? params(p[k]) : { _pos: [] };
+      const name = (op._pos[1] || "").replace(/\s+/g, " ").trim() || null;
+      const sc = op.score === undefined || op.score === "" ? null : +op.score;
+      return { name, short: null, score: Number.isFinite(sc) ? sc : null, win: false, page: null };
+    };
+    const a = side("opponent1"), b = side("opponent2");
+    const d = (p.date || "").trim();
+    let ts = null, dateOnly = false;
+    if (/\d{4}-\d{2}-\d{2}[ T-]+\d{1,2}:\d{2}/.test(d)) ts = toTs(d.replace(/(\d{4}-\d{2}-\d{2})[ T-]+/, "$1 "));
+    else if (/^\d{4}-\d{2}-\d{2}$/.test(d)) { ts = Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10), -9) / 1000; dateOnly = true; }
+    const w = (p.winner || "").trim();
+    if (w === "1") a.win = true; else if (w === "2") b.win = true;
+    const links = [];
+    if (p.vod) links.push(p.vod);
+    out.push({ ts, dateOnly, a, b, finished: !!w || (a.score != null && b.score != null && (a.score || b.score) > 0), bo: null, links, twitch: (p.twitch || "").trim(), youtube: (p.youtube || "").trim() });
+  }
+  return out;
+}

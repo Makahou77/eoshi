@@ -29,6 +29,14 @@
       "short": "OW",
       "wiki": "overwatch",
       "color": "#f99e1a"
+    },
+    {
+      "id": "sf6",
+      "name": "Street Fighter 6",
+      "short": "SF6",
+      "wiki": "fighters",
+      "color": "#ffc21a",
+      "leagueOnly": true
     }
   ],
   "teams": {
@@ -193,6 +201,15 @@
             "Overwatch Champions Series/2026/Asia/Stage 2/Korea"
           ],
           "teams": []
+        },
+        {
+          "id": "sfl-jp",
+          "title": "sf6",
+          "name": "SFL Pro-JP",
+          "sources": [
+            "Street Fighter League/Japan/2026"
+          ],
+          "teams": []
         }
       ],
       "japanEventSearch": {
@@ -222,6 +239,11 @@
       "watchEvents": {
         "apex": [
           "Apex Legends Global Series/2027/Championship"
+        ]
+      },
+      "japanEvents": {
+        "sf6": [
+          "Street Fighter League/Japan/2026"
         ]
       }
     },
@@ -288,7 +310,11 @@
             "match": "(Asia/Stage \\d|Champions Clash|Midseason Championship|World Finals)$",
             "watch": true
           }
-        ]
+        ],
+        "sf6": {
+          "prefix": "Street Fighter League/Japan/2027",
+          "match": "^Street Fighter League/Japan/2027$"
+        }
       }
     }
   },
