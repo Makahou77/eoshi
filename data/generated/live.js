@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-15T05:36:21.421Z",
+ "fetchedAt": "2026-12-15T05:52:05.079Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -18,6 +18,13 @@ window.EOSHI.live = {
    "short": "LoL",
    "lpWiki": "leagueoflegends",
    "color": "#c8aa6e"
+  },
+  {
+   "id": "apex",
+   "name": "Apex Legends",
+   "short": "Apex",
+   "lpWiki": "apexlegends",
+   "color": "#f0642a"
   }
  ],
  "seasons": {
@@ -54,8 +61,74 @@ window.EOSHI.live = {
       "lgg",
       "newmeta"
      ]
+    },
+    {
+     "id": "algs-pl",
+     "title": "apex",
+     "name": "ALGS Pro League（APAC North）",
+     "sources": [
+      "Apex Legends Global Series/2026/Split 2/Pro League/APAC North"
+     ],
+     "teams": [
+      "ape-reignite",
+      "ape-o2-esports",
+      "ape-fennel",
+      "ape-meteor",
+      "ape-unlimit",
+      "ape-kinotrope-club",
+      "ape-riddle-one",
+      "ape-syrale",
+      "ape-team-function-kyoto",
+      "ape-xect",
+      "ape-zeta-division",
+      "ape-white-grim-reaper",
+      "ape-kinotrope-gaming",
+      "ape-noez-foxx",
+      "ape-black-sheeps",
+      "ape-rrx",
+      "ape-riddle-zero",
+      "ape-reject",
+      "ape-enter-force-36",
+      "ape-tie",
+      "ape-alternative-gaming",
+      "ape-lawsonticketxone",
+      "ape-realize",
+      "ape-reiga",
+      "ape-red-rams"
+     ]
     }
-   ]
+   ],
+   "japanEventSearch": {
+    "apex": {
+     "prefix": "Apex Legends Global Series/2026/",
+     "match": "/APAC North$"
+    }
+   },
+   "japanEvents": {
+    "apex": [
+     "Apex Legends Global Series/2026/Chamipionship/Last Chance Qualifier/APAC North",
+     "Apex Legends Global Series/2026/Championship/Last Chance Qualifier/APAC North",
+     "Apex Legends Global Series/2026/Online Open/APAC North",
+     "Apex Legends Global Series/2026/Online Open 1/APAC North",
+     "Apex Legends Global Series/2026/Online Open 2/APAC North",
+     "Apex Legends Global Series/2026/Online Open 3/APAC North",
+     "Apex Legends Global Series/2026/Online Open 4/APAC North",
+     "Apex Legends Global Series/2026/Pro League Qualifier/APAC North",
+     "Apex Legends Global Series/2026/Split 1/Challenger Circuit 1/APAC North",
+     "Apex Legends Global Series/2026/Split 1/Challenger Circuit 2/APAC North",
+     "Apex Legends Global Series/2026/Split 1/Challenger Circuit 3/APAC North",
+     "Apex Legends Global Series/2026/Split 1/Challenger Circuit 4/APAC North",
+     "Apex Legends Global Series/2026/Split 1/Challenger Circuits/APAC North",
+     "Apex Legends Global Series/2026/Split 1/Pro League/APAC North",
+     "Apex Legends Global Series/2026/Split 2/Challenger Circuit 1/APAC North",
+     "Apex Legends Global Series/2026/Split 2/Challenger Circuit 2/APAC North",
+     "Apex Legends Global Series/2026/Split 2/Challenger Circuit 3/APAC North",
+     "Apex Legends Global Series/2026/Split 2/Challenger Circuit 4/APAC North",
+     "Apex Legends Global Series/2026/Split 2/Challenger Circuits/APAC North",
+     "Apex Legends Global Series/2026/Split 2/Pro League/APAC North",
+     "Apex Legends Global Series/2026/Split 2/Pro League/Qualifiers/APAC North"
+    ]
+   }
   },
   "2027": {
    "label": "2027シーズン",
@@ -93,7 +166,7 @@ window.EOSHI.live = {
     {
      "id": "ljl",
      "title": "lol",
-     "name": "LJL",
+     "name": "LJL（ELITE・RISING）",
      "sources": [
       "LJL/2027/Split 1"
      ],
@@ -108,23 +181,41 @@ window.EOSHI.live = {
     "valorant": [
      "VCT/2027/Pacific/Kickoff/Japan",
      "VCT/2027/Pacific/Cup 1/Japan"
+    ],
+    "apex": [],
+    "lol": [
+     "LJL/2027/Split 1",
+     "LJL/2027/Split 2",
+     "LJL/2027/Split 3"
     ]
    },
    "watchEvents": {
     "valorant": [
      "VCT/2027/Pacific/Kickoff"
     ]
+   },
+   "japanEventSearch": {
+    "apex": {
+     "prefix": "Apex Legends Global Series/2027/",
+     "match": "/APAC North$"
+    },
+    "lol": {
+     "prefix": "LJL/2027/",
+     "match": "^LJL/2027/Split \\d+$"
+    }
    }
   }
  },
  "seasonStarts": {
   "2026": {
    "valorant": "2026-01-22",
-   "lol": "2026-01-16"
+   "lol": "2026-01-16",
+   "apex": "2026-02-28"
   },
   "2027": {
    "valorant": "2026-11-22",
-   "lol": "2026-11-10"
+   "lol": "2026-11-10",
+   "apex": null
   }
  },
  "teams": {
@@ -215,6 +306,206 @@ window.EOSHI.live = {
    "short": "NM",
    "color": "#e67e22",
    "lpPage": "New_Meta"
+  },
+  "ape-reignite": {
+   "id": "ape-reignite",
+   "titleId": "apex",
+   "name": "REIGNITE",
+   "short": "REIGNITE",
+   "color": "#ff4f6d",
+   "lpPage": "REIGNITE"
+  },
+  "ape-o2-esports": {
+   "id": "ape-o2-esports",
+   "titleId": "apex",
+   "name": "O2 esports",
+   "short": "O2",
+   "color": "#2ee6a6",
+   "lpPage": "O2_esports"
+  },
+  "ape-fennel": {
+   "id": "ape-fennel",
+   "titleId": "apex",
+   "name": "FENNEL",
+   "short": "FENNEL",
+   "color": "#22d3ff",
+   "lpPage": "FENNEL"
+  },
+  "ape-meteor": {
+   "id": "ape-meteor",
+   "titleId": "apex",
+   "name": "Meteor",
+   "short": "METEOR",
+   "color": "#22d3ff",
+   "lpPage": "Meteor"
+  },
+  "ape-unlimit": {
+   "id": "ape-unlimit",
+   "titleId": "apex",
+   "name": "UNLIMIT",
+   "short": "UNLIMIT",
+   "color": "#9be22e",
+   "lpPage": "UNLIMIT"
+  },
+  "ape-kinotrope-club": {
+   "id": "ape-kinotrope-club",
+   "titleId": "apex",
+   "name": "KINOTROPE Club",
+   "short": "KC",
+   "color": "#7c5cff",
+   "lpPage": "KINOTROPE_Club"
+  },
+  "ape-riddle-one": {
+   "id": "ape-riddle-one",
+   "titleId": "apex",
+   "name": "RIDDLE ONE",
+   "short": "RIDDLE",
+   "color": "#ffb020",
+   "lpPage": "RIDDLE_ONE"
+  },
+  "ape-syrale": {
+   "id": "ape-syrale",
+   "titleId": "apex",
+   "name": "SYRALE",
+   "short": "SYRALE",
+   "color": "#2ee6a6",
+   "lpPage": "SYRALE"
+  },
+  "ape-team-function-kyoto": {
+   "id": "ape-team-function-kyoto",
+   "titleId": "apex",
+   "name": "Team Function Kyoto",
+   "short": "FUNCTION",
+   "color": "#ffb020",
+   "lpPage": "Team_Function_Kyoto"
+  },
+  "ape-xect": {
+   "id": "ape-xect",
+   "titleId": "apex",
+   "name": "XECT",
+   "short": "XECT",
+   "color": "#9be22e",
+   "lpPage": "XECT"
+  },
+  "ape-zeta-division": {
+   "id": "ape-zeta-division",
+   "titleId": "apex",
+   "name": "ZETA DIVISION",
+   "short": "ZETA",
+   "color": "#2ee6a6",
+   "lpPage": "ZETA_DIVISION"
+  },
+  "ape-white-grim-reaper": {
+   "id": "ape-white-grim-reaper",
+   "titleId": "apex",
+   "name": "White Grim Reaper",
+   "short": "WHITE",
+   "color": "#ffb020",
+   "lpPage": "White_Grim_Reaper"
+  },
+  "ape-kinotrope-gaming": {
+   "id": "ape-kinotrope-gaming",
+   "titleId": "apex",
+   "name": "KINOTROPE gaming",
+   "short": "KG",
+   "color": "#ffb020",
+   "lpPage": "KINOTROPE_gaming"
+  },
+  "ape-noez-foxx": {
+   "id": "ape-noez-foxx",
+   "titleId": "apex",
+   "name": "NOEZ FOXX",
+   "short": "NOEZ",
+   "color": "#4f8cff",
+   "lpPage": "NOEZ_FOXX"
+  },
+  "ape-black-sheeps": {
+   "id": "ape-black-sheeps",
+   "titleId": "apex",
+   "name": "BLACK Sheeps",
+   "short": "BLACK",
+   "color": "#4f8cff",
+   "lpPage": "BLACK_Sheeps"
+  },
+  "ape-rrx": {
+   "id": "ape-rrx",
+   "titleId": "apex",
+   "name": "RRX",
+   "short": "RRX",
+   "color": "#7c5cff",
+   "lpPage": "RRX"
+  },
+  "ape-riddle-zero": {
+   "id": "ape-riddle-zero",
+   "titleId": "apex",
+   "name": "RIDDLE ZERO",
+   "short": "RZ",
+   "color": "#ff2e88",
+   "lpPage": "RIDDLE_ZERO"
+  },
+  "ape-reject": {
+   "id": "ape-reject",
+   "titleId": "apex",
+   "name": "REJECT",
+   "short": "REJECT",
+   "color": "#ff6b3d",
+   "lpPage": "REJECT"
+  },
+  "ape-enter-force-36": {
+   "id": "ape-enter-force-36",
+   "titleId": "apex",
+   "name": "ENTER FORCE.36",
+   "short": "ENTER",
+   "color": "#ff2e88",
+   "lpPage": "ENTER_FORCE.36"
+  },
+  "ape-tie": {
+   "id": "ape-tie",
+   "titleId": "apex",
+   "name": "TIE",
+   "short": "TIE",
+   "color": "#4f8cff",
+   "lpPage": "TIE"
+  },
+  "ape-alternative-gaming": {
+   "id": "ape-alternative-gaming",
+   "titleId": "apex",
+   "name": "Alternative Gaming",
+   "short": "AG",
+   "color": "#ffb020",
+   "lpPage": "Alternative_Gaming"
+  },
+  "ape-lawsonticketxone": {
+   "id": "ape-lawsonticketxone",
+   "titleId": "apex",
+   "name": "LawsonTicketXone",
+   "short": "LAWSON",
+   "color": "#2ee6a6",
+   "lpPage": "LawsonTicketXone"
+  },
+  "ape-realize": {
+   "id": "ape-realize",
+   "titleId": "apex",
+   "name": "REALIZE",
+   "short": "REALIZE",
+   "color": "#7c5cff",
+   "lpPage": "REALIZE"
+  },
+  "ape-reiga": {
+   "id": "ape-reiga",
+   "titleId": "apex",
+   "name": "REIGA",
+   "short": "REIGA",
+   "color": "#22d3ff",
+   "lpPage": "REIGA"
+  },
+  "ape-red-rams": {
+   "id": "ape-red-rams",
+   "titleId": "apex",
+   "name": "RED Rams",
+   "short": "RED",
+   "color": "#e05cff",
+   "lpPage": "RED_Rams"
   },
   "val-qt-dig": {
    "id": "val-qt-dig",
@@ -1054,6 +1345,1146 @@ window.EOSHI.live = {
      "team": "L Guide Gaming"
     }
    ],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-reyzy",
+   "teamId": "ape-reignite",
+   "handle": "Reyzy",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Reyzy",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-taida",
+   "teamId": "ape-reignite",
+   "handle": "Taida",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Taida",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-lully",
+   "teamId": "ape-reignite",
+   "handle": "Lully",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Lully",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-aochason",
+   "teamId": "ape-o2-esports",
+   "handle": "AochasoN",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "AochasoN",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-wasaking",
+   "teamId": "ape-o2-esports",
+   "handle": "wasaKING",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "wasaKING",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-amejiman",
+   "teamId": "ape-o2-esports",
+   "handle": "amejiman",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "amejiman",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-sumiyoshii",
+   "teamId": "ape-fennel",
+   "handle": "Sumiyoshii",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Sumiyoshii",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-izzxxv",
+   "teamId": "ape-fennel",
+   "handle": "izzxxv",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "izzxxv",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-nefudoll",
+   "teamId": "ape-fennel",
+   "handle": "NefuDoll",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "NefuDoll",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-983kuma",
+   "teamId": "ape-meteor",
+   "handle": "983kuma",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "983kuma",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-kuroton",
+   "teamId": "ape-meteor",
+   "handle": "kuroton",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "kuroton",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-maron",
+   "teamId": "ape-meteor",
+   "handle": "Maron",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Maron",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-yulariman",
+   "teamId": "ape-unlimit",
+   "handle": "Yulariman",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Yulariman",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-xtsuvi",
+   "teamId": "ape-unlimit",
+   "handle": "xtsuvi",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "xtsuvi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-peace",
+   "teamId": "ape-unlimit",
+   "handle": "Peace",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Peace",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-chappy",
+   "teamId": "ape-kinotrope-club",
+   "handle": "chappy",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "chappy",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-damadao",
+   "teamId": "ape-kinotrope-club",
+   "handle": "DAMADAO",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "DAMADAO",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-moyashii-9",
+   "teamId": "ape-kinotrope-club",
+   "handle": "Moyashii_9",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Moyashii_9",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-astrofrogyy",
+   "teamId": "ape-kinotrope-club",
+   "handle": "Astrofrogyy",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Astrofrogyy",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-hiromune",
+   "teamId": "ape-riddle-one",
+   "handle": "Hiromune",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Hiromune",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-sho",
+   "teamId": "ape-riddle-one",
+   "handle": "sho",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "sho",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-katsuking",
+   "teamId": "ape-riddle-one",
+   "handle": "KatsuKing",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "KatsuKing",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-ienaga",
+   "teamId": "ape-syrale",
+   "handle": "IeNaGa",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "IeNaGa",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-ail3is",
+   "teamId": "ape-syrale",
+   "handle": "Ail3iS",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Ail3iS",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-leah",
+   "teamId": "ape-syrale",
+   "handle": "LEAH",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "LEAH",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-koron",
+   "teamId": "ape-xect",
+   "handle": "Koron",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Koron",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-onnelu",
+   "teamId": "ape-xect",
+   "handle": "Onnelu",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Onnelu",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-co2",
+   "teamId": "ape-xect",
+   "handle": "Co2",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Co2",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-yukaf",
+   "teamId": "ape-zeta-division",
+   "handle": "YukaF",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "YukaF",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-mike",
+   "teamId": "ape-zeta-division",
+   "handle": "Mike",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Mike",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-satuki",
+   "teamId": "ape-zeta-division",
+   "handle": "Satuki",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Satuki",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-aqbajapan",
+   "teamId": "ape-white-grim-reaper",
+   "handle": "AQBAJAPAN",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "AQBAJAPAN",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-juxo",
+   "teamId": "ape-white-grim-reaper",
+   "handle": "juxo",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "juxo",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-lykq",
+   "teamId": "ape-white-grim-reaper",
+   "handle": "Lykq",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Lykq",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-kanon",
+   "teamId": "ape-kinotrope-gaming",
+   "handle": "Kanon",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Kanon",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-yukaperodator",
+   "teamId": "ape-kinotrope-gaming",
+   "handle": "yukaPEROdator",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "yukaPEROdator",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-saku",
+   "teamId": "ape-kinotrope-gaming",
+   "handle": "saku",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "saku",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-miak",
+   "teamId": "ape-noez-foxx",
+   "handle": "MiaK",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "MiaK",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-kakigoori7",
+   "teamId": "ape-noez-foxx",
+   "handle": "kakigoori7",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "kakigoori7",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-gavomk",
+   "teamId": "ape-noez-foxx",
+   "handle": "gavomk",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "gavomk",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-788",
+   "teamId": "ape-black-sheeps",
+   "handle": "788",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "788",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-konpotq",
+   "teamId": "ape-black-sheeps",
+   "handle": "Konpotq",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Konpotq",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-taniko",
+   "teamId": "ape-black-sheeps",
+   "handle": "taniko",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "taniko",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-tano",
+   "teamId": "ape-black-sheeps",
+   "handle": "TANO",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "TANO",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-imnaoki",
+   "teamId": "ape-rrx",
+   "handle": "ImNaoki",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "ImNaoki",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-s0chan",
+   "teamId": "ape-rrx",
+   "handle": "S0chan",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "S0chan",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-rost",
+   "teamId": "ape-rrx",
+   "handle": "Rost",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Rost",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-meltstera",
+   "teamId": "ape-riddle-zero",
+   "handle": "Meltstera",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Meltstera",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-acca",
+   "teamId": "ape-riddle-zero",
+   "handle": "Acca",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Acca",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-egoist",
+   "teamId": "ape-riddle-zero",
+   "handle": "egoist",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "egoist",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-euriece",
+   "teamId": "ape-reject",
+   "handle": "Euriece",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Euriece",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-4rufa",
+   "teamId": "ape-reject",
+   "handle": "4rufa",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "4rufa",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-axis",
+   "teamId": "ape-reject",
+   "handle": "Axis",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Axis",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-cinap",
+   "teamId": "ape-enter-force-36",
+   "handle": "Cinap",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Cinap",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-jusna",
+   "teamId": "ape-enter-force-36",
+   "handle": "Jusna",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Jusna",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-obly",
+   "teamId": "ape-enter-force-36",
+   "handle": "Obly",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Obly",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-aimbot",
+   "teamId": "ape-enter-force-36",
+   "handle": "Aimbot",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Aimbot",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-ftyan",
+   "teamId": "ape-tie",
+   "handle": "Ftyan",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Ftyan",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-umichanloveti",
+   "teamId": "ape-tie",
+   "handle": "UmichanLoveti",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "UmichanLoveti",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-pinotr",
+   "teamId": "ape-tie",
+   "handle": "Pinotr",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Pinotr",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-wayachang",
+   "teamId": "ape-alternative-gaming",
+   "handle": "wayachang",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "wayachang",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-lible-ace",
+   "teamId": "ape-alternative-gaming",
+   "handle": "Lible_Ace",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Lible_Ace",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-mo-mon",
+   "teamId": "ape-alternative-gaming",
+   "handle": "Mo-mon",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Mo-mon",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-5cg",
+   "teamId": "ape-lawsonticketxone",
+   "handle": "5CG",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "5CG",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-wqtagashi",
+   "teamId": "ape-lawsonticketxone",
+   "handle": "wqtagashi",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "wqtagashi",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-right",
+   "teamId": "ape-lawsonticketxone",
+   "handle": "Right",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Right",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-sizu",
+   "teamId": "ape-realize",
+   "handle": "SIZU",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "SIZU",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-simubo",
+   "teamId": "ape-realize",
+   "handle": "Simubo",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Simubo",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-n1ght",
+   "teamId": "ape-realize",
+   "handle": "N1ght",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "N1ght",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-inkya",
+   "teamId": "ape-realize",
+   "handle": "inkya",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "inkya",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-vicky",
+   "teamId": "ape-reiga",
+   "handle": "vicky",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "vicky",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-re1qz",
+   "teamId": "ape-reiga",
+   "handle": "Re1qz",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Re1qz",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-kumaryu",
+   "teamId": "ape-reiga",
+   "handle": "kumaryu",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "kumaryu",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-fia",
+   "teamId": "ape-red-rams",
+   "handle": "Fia",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Fia",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-rye",
+   "teamId": "ape-red-rams",
+   "handle": "Rye",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Rye",
+   "history": [],
+   "devices": [],
+   "settings": [],
+   "changes": []
+  },
+  {
+   "id": "apex-datch",
+   "teamId": "ape-red-rams",
+   "handle": "Datch",
+   "name": null,
+   "role": null,
+   "flag": null,
+   "captain": false,
+   "joinDate": null,
+   "lpPage": "Datch",
+   "history": [],
    "devices": [],
    "settings": [],
    "changes": []
@@ -3236,6 +4667,326 @@ window.EOSHI.live = {
     "cr",
     "val-qt-dig"
    ]
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Championship/Last_Chance_Qualifier/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Championship/Last_Chance_Qualifier/APAC_North",
+   "name": "ALGS: 2026 Last Chance Qualifier - APAC North",
+   "sdate": "2026-11-20",
+   "edate": "2026-11-22",
+   "tier": "3|liquipediatiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
+   "name": "ALGS: 2026 Online Open #1 - APAC North",
+   "sdate": "2026-02-28",
+   "edate": "2026-03-02",
+   "tier": "3|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_2/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Online_Open_2/APAC_North",
+   "name": "ALGS: 2026 Online Open #2 - APAC North",
+   "sdate": "2026-03-07",
+   "edate": "2026-03-09",
+   "tier": "3|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_3/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Online_Open_3/APAC_North",
+   "name": "ALGS: 2026 Online Open #3 - APAC North",
+   "sdate": "2026-03-14",
+   "edate": "2026-03-16",
+   "tier": "3|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_4/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Online_Open_4/APAC_North",
+   "name": "ALGS: 2026 Online Open #4 - APAC North",
+   "sdate": "2026-03-21",
+   "edate": "2026-03-23",
+   "tier": "3|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Pro_League_Qualifier/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Pro_League_Qualifier/APAC_North",
+   "name": "ALGS: 2026 Split 2 Pro League Qualifiers - APAC North",
+   "sdate": "2026-07-24",
+   "edate": "2026-07-26",
+   "tier": "3|liquipediatiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_1/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_1/APAC_North",
+   "name": "ALGS: 2026 Split 1 Challenger Circuit #1 - APAC North",
+   "sdate": "2026-04-11",
+   "edate": "2026-04-13",
+   "tier": "4|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_2/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_2/APAC_North",
+   "name": "ALGS: 2026 Split 1 Challenger Circuit #2 - APAC North",
+   "sdate": "2026-04-25",
+   "edate": "2026-04-27",
+   "tier": "4|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
+   "name": "ALGS: 2026 Split 1 Challenger Circuit #3 - APAC North",
+   "sdate": "2026-05-23",
+   "edate": "2026-05-25",
+   "tier": "4|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_4/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_4/APAC_North",
+   "name": "ALGS: 2026 Split 1 Challenger Circuit #4 - APAC North",
+   "sdate": "2026-06-06",
+   "edate": "2026-06-08",
+   "tier": "4|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "name": "ALGS: 2026 Split 1 Pro League - APAC North",
+   "sdate": "2026-04-05",
+   "edate": "2026-06-07",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_1/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_1/APAC_North",
+   "name": "ALGS: 2026 Split 2 Challenger Circuit #1 - APAC North",
+   "sdate": "2026-08-22",
+   "edate": "2026-08-24",
+   "tier": "4|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_2/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_2/APAC_North",
+   "name": "ALGS: 2026 Split 2 Challenger Circuit #2 - APAC North",
+   "sdate": "2026-09-05",
+   "edate": "2026-09-07",
+   "tier": "4|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_3/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_3/APAC_North",
+   "name": "ALGS: 2026 Split 2 Challenger Circuit #3 - APAC North",
+   "sdate": "2026-09-26",
+   "edate": "2026-09-28",
+   "tier": "4|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_4/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_4/APAC_North",
+   "name": "ALGS: 2026 Split 2 Challenger Circuit #4 - APAC North",
+   "sdate": "2026-10-10",
+   "edate": "2026-10-12",
+   "tier": "4|tiertype=Qualifier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
+  },
+  {
+   "id": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "titleId": "apex",
+   "lpPage": "Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "name": "ALGS: 2026 Split 2 Pro League - APAC North",
+   "sdate": "2026-08-21",
+   "edate": "2026-09-13",
+   "tier": "2",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA"
+    }
+   ],
+   "upcoming": []
   }
  ],
  "matches": [
@@ -4940,6 +6691,654 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
+   "ts": 1772334000,
+   "end": 1772344800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "CHERRY BOYS",
+     "p": null
+    },
+    {
+     "s": "RMN",
+     "p": null
+    },
+    {
+     "s": "JourneyerJump",
+     "p": null
+    },
+    {
+     "s": "bite the bullet",
+     "p": null
+    },
+    {
+     "s": "APPROVALGAMING",
+     "p": null
+    },
+    {
+     "s": "KEDAMONO",
+     "p": null
+    },
+    {
+     "s": "kimau saikyo",
+     "p": null
+    },
+    {
+     "s": "fumoffyfactory",
+     "p": null
+    },
+    {
+     "s": "GangRabbiT",
+     "p": null
+    },
+    {
+     "s": "MILKCHOCOLATE",
+     "p": null
+    },
+    {
+     "s": "GZR",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "HoshinoLoveti",
+     "p": null
+    },
+    {
+     "s": "sorryrori",
+     "p": null
+    },
+    {
+     "s": "WelcomeToPortal",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772334000,
+   "end": 1772344800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    },
+    {
+     "s": "MIJINKOBONBON",
+     "p": null
+    },
+    {
+     "s": "Big Ass Movement",
+     "p": null
+    },
+    {
+     "s": "MEOWMEOW LEGENDS",
+     "p": null
+    },
+    {
+     "s": "LILAS",
+     "p": null
+    },
+    {
+     "s": "RUA",
+     "p": null
+    },
+    {
+     "s": "TRIDENT",
+     "p": null
+    },
+    {
+     "s": "AspectOfTheEnd",
+     "p": null
+    },
+    {
+     "s": "Kyoaku",
+     "p": null
+    },
+    {
+     "s": "ASNA",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "No Brand Gamers",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "misuttaro-K",
+     "p": null
+    },
+    {
+     "s": "RoHei",
+     "p": null
+    },
+    {
+     "s": "AC",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "Motsu Esports",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772334000,
+   "end": 1772344800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "No Way",
+     "p": null
+    },
+    {
+     "s": "SNK",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    },
+    {
+     "s": "ARAV",
+     "p": null
+    },
+    {
+     "s": "Not My Job",
+     "p": null
+    },
+    {
+     "s": "SWAT Gaming",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "hukushima",
+     "p": null
+    },
+    {
+     "s": "TO MEET MASAKI",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "DreadNoughtus",
+     "p": null
+    },
+    {
+     "s": "SukiSukiScream",
+     "p": null
+    },
+    {
+     "s": "penguins",
+     "p": null
+    },
+    {
+     "s": "Nerunen tyty",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "ISERLOHN",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772334000,
+   "end": 1772344800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "Sokuseki",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "CAC Ludens",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "HAO",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "AIUEO",
+     "p": null
+    },
+    {
+     "s": "AVALON-Gshop",
+     "p": null
+    },
+    {
+     "s": "sus4Gaming",
+     "p": null
+    },
+    {
+     "s": "Harmful bros",
+     "p": null
+    },
+    {
+     "s": "Lien",
+     "p": null
+    },
+    {
+     "s": "astral",
+     "p": null
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": null
+    },
+    {
+     "s": "Scarlet Esports",
+     "p": null
+    },
+    {
+     "s": "cats eye",
+     "p": null
+    },
+    {
+     "s": "TEQWING sushi",
+     "p": null
+    },
+    {
+     "s": "THE HAREMON",
+     "p": null
+    },
+    {
+     "s": "otms2",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772344800,
+   "end": 1772355600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "GangRabbiT",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "HoshinoLoveti",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "GZR",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "kimau saikyo",
+     "p": null
+    },
+    {
+     "s": "JourneyerJump",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": null
+    },
+    {
+     "s": "MIJINKOBONBON",
+     "p": null
+    },
+    {
+     "s": "LILAS",
+     "p": null
+    },
+    {
+     "s": "AspectOfTheEnd",
+     "p": null
+    },
+    {
+     "s": "RUA",
+     "p": null
+    },
+    {
+     "s": "No Brand Gamers",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772344800,
+   "end": 1772355600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "Sleepy",
+     "p": null
+    },
+    {
+     "s": "SukiSukiScream",
+     "p": null
+    },
+    {
+     "s": "No Way",
+     "p": null
+    },
+    {
+     "s": "Dreadnoughtus",
+     "p": null
+    },
+    {
+     "s": "SNK",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "TO MEET MASAKI",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "HAO",
+     "p": null
+    },
+    {
+     "s": "Lien",
+     "p": null
+    },
+    {
+     "s": "No one Knows",
+     "p": null
+    },
+    {
+     "s": "TEQWING SUSHI",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": null
+    },
+    {
+     "s": "Sokuseki",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1772442000,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Winter_Series",
@@ -4955,6 +7354,114 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 1
+  },
+  {
+   "ts": 1772442000,
+   "end": 1772452800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_1/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "LILAS",
+     "p": null
+    },
+    {
+     "s": "GangRabbiT",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "Rua",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "AspectOfTheEnd",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "HAO",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "SukiSukiScream",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "Lien",
+     "p": null
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": null
+    },
+    {
+     "s": "Dreadnoughtus",
+     "p": null
+    },
+    {
+     "s": "Sleepy",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/assiikun"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1772445600,
@@ -5093,6 +7600,654 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1772938800,
+   "end": 1772949600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_2/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "Scarlet",
+     "p": null
+    },
+    {
+     "s": "Nemophila",
+     "p": null
+    },
+    {
+     "s": "TEQWING sushi",
+     "p": null
+    },
+    {
+     "s": "XCD",
+     "p": 5
+    },
+    {
+     "s": "Gaku",
+     "p": 16
+    },
+    {
+     "s": "RMN",
+     "p": null
+    },
+    {
+     "s": "EGJP Gaming",
+     "p": null
+    },
+    {
+     "s": "manishi legends",
+     "p": 13
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "kanseinoikebana",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "snow ball",
+     "p": null
+    },
+    {
+     "s": "JourneyerJump",
+     "p": null
+    },
+    {
+     "s": "teamDEPA",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "USAGI",
+     "p": 14
+    },
+    {
+     "s": "ALLIN",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772938800,
+   "end": 1772949600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_2/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Big Ass Movement",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "No Brand Gamers",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": 10
+    },
+    {
+     "s": "Shibako Esports",
+     "p": null
+    },
+    {
+     "s": "sorryrori",
+     "p": 16
+    },
+    {
+     "s": "KITII-W",
+     "p": null
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "kimetukaiwai",
+     "p": null
+    },
+    {
+     "s": "fumoffyfactory",
+     "p": null
+    },
+    {
+     "s": "CHERRY BOYS",
+     "p": null
+    },
+    {
+     "s": "esamaki",
+     "p": null
+    },
+    {
+     "s": "CAC EAST",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "Mega Sinka",
+     "p": null
+    },
+    {
+     "s": "RevengeTail",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772938800,
+   "end": 1772949600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_2/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "SukiScream",
+     "p": null
+    },
+    {
+     "s": "One Trick Pony",
+     "p": null
+    },
+    {
+     "s": "No game no lime",
+     "p": null
+    },
+    {
+     "s": "kimau saikyo",
+     "p": null
+    },
+    {
+     "s": "from switch apex",
+     "p": null
+    },
+    {
+     "s": "AC",
+     "p": null
+    },
+    {
+     "s": "Scarlet Esports",
+     "p": null
+    },
+    {
+     "s": "SNK",
+     "p": null
+    },
+    {
+     "s": "THE HAREMON",
+     "p": null
+    },
+    {
+     "s": "my best friend",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "DeNeTars",
+     "p": null
+    },
+    {
+     "s": "Lien",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    },
+    {
+     "s": "Darkness Comet",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": 5
+    },
+    {
+     "s": "PAD GAMING",
+     "p": null
+    },
+    {
+     "s": "Millennium",
+     "p": 17
+    },
+    {
+     "s": "Motsu Esports",
+     "p": null
+    },
+    {
+     "s": "astral",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772938800,
+   "end": 1772949600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_2/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "DreadNoughtus",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "APPROVALGAMING",
+     "p": null
+    },
+    {
+     "s": "MIJINKOBONBON",
+     "p": null
+    },
+    {
+     "s": "NDS46",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "ARAV",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "FREAK2",
+     "p": 15
+    },
+    {
+     "s": "RUA",
+     "p": null
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": null
+    },
+    {
+     "s": "Deltan Gaming",
+     "p": null
+    },
+    {
+     "s": "HAO",
+     "p": null
+    },
+    {
+     "s": "No Way",
+     "p": null
+    },
+    {
+     "s": "A.A.A..",
+     "p": null
+    },
+    {
+     "s": "Ensemble",
+     "p": null
+    },
+    {
+     "s": "NOZEL",
+     "p": null
+    },
+    {
+     "s": "MILKCHOCOLATE",
+     "p": null
+    },
+    {
+     "s": "RoHei",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772949600,
+   "end": 1772960400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_2/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "RMN",
+     "p": null
+    },
+    {
+     "s": "XCD",
+     "p": null
+    },
+    {
+     "s": "Scarlet",
+     "p": null
+    },
+    {
+     "s": "TEQWING sushi",
+     "p": null
+    },
+    {
+     "s": "teamDEPA",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "kanseinoikebana",
+     "p": 16
+    },
+    {
+     "s": "Liverpool",
+     "p": 9
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "No Brand Gamers",
+     "p": null
+    },
+    {
+     "s": "fumoffyfactory",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "Big Ass Movement",
+     "p": null
+    },
+    {
+     "s": "CHERRY BOYS",
+     "p": null
+    },
+    {
+     "s": "KITII-W",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": 6
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1772949600,
+   "end": 1772960400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_2/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Lien",
+     "p": 5
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "SukiScream",
+     "p": null
+    },
+    {
+     "s": "One Trick Pony",
+     "p": 9
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "DeNeTars",
+     "p": null
+    },
+    {
+     "s": "kimau saikyo",
+     "p": null
+    },
+    {
+     "s": "Motsu Esports",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": 10
+    },
+    {
+     "s": "No game no lime",
+     "p": 11
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "DreadNoughtus",
+     "p": null
+    },
+    {
+     "s": "No Way",
+     "p": 17
+    },
+    {
+     "s": "APPROVALGAMING",
+     "p": null
+    },
+    {
+     "s": "RUA",
+     "p": null
+    },
+    {
+     "s": "ARAV",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "Deltan Gaming",
+     "p": null
+    },
+    {
+     "s": "RoHei",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1772956800,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Winter_Series",
@@ -5125,6 +8280,114 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1773046800,
+   "end": 1773057600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_2/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "Scarlet",
+     "p": null
+    },
+    {
+     "s": "TEQWING sushi",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "XCD",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "DeNeTars",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "RoHei",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "Lien",
+     "p": null
+    },
+    {
+     "s": "RUA",
+     "p": null
+    },
+    {
+     "s": "SukiSukiScream",
+     "p": null
+    },
+    {
+     "s": "DreadNoughtus",
+     "p": null
+    },
+    {
+     "s": "One Trick Pony",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1773388800,
@@ -5161,6 +8424,654 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1773543600,
+   "end": 1773554400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_3/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "DreadNoughtus",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "GONTAMATAWARUSA",
+     "p": null
+    },
+    {
+     "s": "TEQWING sushi",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "Smile Destroyers",
+     "p": 9
+    },
+    {
+     "s": "CHERRY BOYS",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "ARAV",
+     "p": null
+    },
+    {
+     "s": "GZR",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": 7
+    },
+    {
+     "s": "MILKCHOCOLATE",
+     "p": null
+    },
+    {
+     "s": "Not My Job",
+     "p": null
+    },
+    {
+     "s": "WelcomeToPortal",
+     "p": null
+    },
+    {
+     "s": "CAC EAST",
+     "p": null
+    },
+    {
+     "s": "Ensemble",
+     "p": 12
+    },
+    {
+     "s": "gomiy",
+     "p": null
+    },
+    {
+     "s": "Third Party Only",
+     "p": null
+    },
+    {
+     "s": "AVALON e-sports",
+     "p": null
+    },
+    {
+     "s": "RaMuZ9",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1773543600,
+   "end": 1773554400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_3/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    },
+    {
+     "s": "WR-V",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    },
+    {
+     "s": "AspectOfTheEnd",
+     "p": null
+    },
+    {
+     "s": "hukushima",
+     "p": null
+    },
+    {
+     "s": "FREAK2",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "Earth",
+     "p": null
+    },
+    {
+     "s": "LFT_KIBUNYA",
+     "p": null
+    },
+    {
+     "s": "No Brand Gamers",
+     "p": null
+    },
+    {
+     "s": "winnie the poohs",
+     "p": null
+    },
+    {
+     "s": "NOSTYLIST",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "Millennium",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "RMN",
+     "p": 19
+    },
+    {
+     "s": "Function Kyoto",
+     "p": null
+    },
+    {
+     "s": "SukiSukiScream",
+     "p": null
+    },
+    {
+     "s": "ETiAS",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1773543600,
+   "end": 1773554400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_3/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "HANGYODONOTP",
+     "p": null
+    },
+    {
+     "s": "MIJINKOBONBON",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "NOZEL",
+     "p": null
+    },
+    {
+     "s": "misuttaro-K",
+     "p": null
+    },
+    {
+     "s": "HYSTERICBROTHERS",
+     "p": 19
+    },
+    {
+     "s": "K2-CLAN",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": 8
+    },
+    {
+     "s": "DeNeTars",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "esamaki",
+     "p": null
+    },
+    {
+     "s": "Lien",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "penguins",
+     "p": null
+    },
+    {
+     "s": "lilas",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": 10
+    },
+    {
+     "s": "Yagitati",
+     "p": 15
+    },
+    {
+     "s": "Mist Blossum",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1773543600,
+   "end": 1773554400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_3/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "Tensei Esports",
+     "p": null
+    },
+    {
+     "s": "VolkRem",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": 9
+    },
+    {
+     "s": "REVATI",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "Big Ass Movement",
+     "p": 13
+    },
+    {
+     "s": "rerereta",
+     "p": 3
+    },
+    {
+     "s": "RUA",
+     "p": null
+    },
+    {
+     "s": "manishi legends",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "datyoukurabuttv",
+     "p": null
+    },
+    {
+     "s": "MEOWMEOW LEGENDS",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "naohikogaming",
+     "p": null
+    },
+    {
+     "s": "Project S",
+     "p": null
+    },
+    {
+     "s": "my best friend",
+     "p": null
+    },
+    {
+     "s": "EGJP Gaming",
+     "p": null
+    },
+    {
+     "s": "Pinattu Gaming",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1773554400,
+   "end": 1773565200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_3/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "DreadNoughtus",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    },
+    {
+     "s": "SukiSukiScream",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "GONTAMATAWARUSA",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    },
+    {
+     "s": "No Brand Gamers",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "Smile Destroyers",
+     "p": null
+    },
+    {
+     "s": "CHERRY BOYS",
+     "p": 20
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "GZR",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": 11
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "Not My Job",
+     "p": null
+    },
+    {
+     "s": "CAC EAST",
+     "p": null
+    },
+    {
+     "s": "hukushima",
+     "p": null
+    },
+    {
+     "s": "NOSTYLIST",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1773554400,
+   "end": 1773565200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_3/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "RUA",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "Tensei Esports",
+     "p": 12
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": 4
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "DeNeTars",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": 6
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "lilas",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "esamaki",
+     "p": null
+    },
+    {
+     "s": "manishi legends",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "datyoukurabuttv",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1773561600,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Winter_Series",
@@ -5193,6 +9104,114 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1773651600,
+   "end": 1773662400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_3/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "DreadNoughtus",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    },
+    {
+     "s": "SukiSukiScream",
+     "p": 1
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "GONTAMATAWARUSA",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": 11
+    },
+    {
+     "s": "No Brand Gamers",
+     "p": null
+    },
+    {
+     "s": "DeNeTars",
+     "p": null
+    },
+    {
+     "s": "Smile Destroyers",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "lilas",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "esamaki",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/assiikun"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1773914400,
@@ -5263,6 +9282,654 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1774148400,
+   "end": 1774159200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_4/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    },
+    {
+     "s": "HelloLILASworld",
+     "p": null
+    },
+    {
+     "s": "Yvng naora",
+     "p": null
+    },
+    {
+     "s": "Big Ass Movement",
+     "p": null
+    },
+    {
+     "s": "RMN",
+     "p": 15
+    },
+    {
+     "s": "Not My Job",
+     "p": null
+    },
+    {
+     "s": "WelcomeToPortal",
+     "p": null
+    },
+    {
+     "s": "manishi legends",
+     "p": null
+    },
+    {
+     "s": "sorryrori",
+     "p": null
+    },
+    {
+     "s": "Deltan Gaming",
+     "p": null
+    },
+    {
+     "s": "Kyoaku",
+     "p": null
+    },
+    {
+     "s": "Mega Sinka",
+     "p": 10
+    },
+    {
+     "s": "DKR DaiKyoRan",
+     "p": null
+    },
+    {
+     "s": "STRIDERZ AC",
+     "p": null
+    },
+    {
+     "s": "traffic light",
+     "p": null
+    },
+    {
+     "s": "LFT Panders",
+     "p": 18
+    },
+    {
+     "s": "TENSAI Brothers",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1774148400,
+   "end": 1774159200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_4/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "RUA",
+     "p": 7
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    },
+    {
+     "s": "Tensei Esports",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "GZR",
+     "p": null
+    },
+    {
+     "s": "MILKCHOCOLATE",
+     "p": null
+    },
+    {
+     "s": "JourneyerJump",
+     "p": null
+    },
+    {
+     "s": "AVALON e-sports",
+     "p": null
+    },
+    {
+     "s": "Unknown Unbound",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "Neon",
+     "p": null
+    },
+    {
+     "s": "K2-CLAN",
+     "p": null
+    },
+    {
+     "s": "RevengeTail",
+     "p": null
+    },
+    {
+     "s": "Timesniper",
+     "p": null
+    },
+    {
+     "s": "star",
+     "p": null
+    },
+    {
+     "s": "KRH",
+     "p": null
+    },
+    {
+     "s": "NO KP NO LIFE",
+     "p": null
+    },
+    {
+     "s": "Annoying Orange",
+     "p": null
+    },
+    {
+     "s": "BOMBAMBERS",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1774148400,
+   "end": 1774159200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_4/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "DreadNoughtus",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "DeNeTars",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "TEQWING sushi",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": 8
+    },
+    {
+     "s": "esamaki",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "sleep get up",
+     "p": null
+    },
+    {
+     "s": "Scarlet Esports",
+     "p": 17
+    },
+    {
+     "s": "FREAK2",
+     "p": 12
+    },
+    {
+     "s": "Shinako Esports",
+     "p": null
+    },
+    {
+     "s": "Dorazi",
+     "p": null
+    },
+    {
+     "s": "snow ball",
+     "p": null
+    },
+    {
+     "s": "SWAT Gaming",
+     "p": null
+    },
+    {
+     "s": "NSM",
+     "p": null
+    },
+    {
+     "s": "HRPK",
+     "p": null
+    },
+    {
+     "s": "RoHei",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1774148400,
+   "end": 1774159200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_4/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "Smile Destroyers",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "ARAV",
+     "p": 11
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "my best friend",
+     "p": null
+    },
+    {
+     "s": "sus4Gaming",
+     "p": null
+    },
+    {
+     "s": "AVALON-Gshop",
+     "p": null
+    },
+    {
+     "s": "RaMuZ9",
+     "p": null
+    },
+    {
+     "s": "REVATI",
+     "p": null
+    },
+    {
+     "s": "Gaku",
+     "p": null
+    },
+    {
+     "s": "MERO",
+     "p": null
+    },
+    {
+     "s": "Rizz",
+     "p": null
+    },
+    {
+     "s": "000aNa",
+     "p": null
+    },
+    {
+     "s": "Rookies",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1774159200,
+   "end": 1774170000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_4/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": 10
+    },
+    {
+     "s": "HelloLILASworld",
+     "p": 12
+    },
+    {
+     "s": "DKR DaiKyoRan",
+     "p": null
+    },
+    {
+     "s": "Kyoaku",
+     "p": null
+    },
+    {
+     "s": "WelcomeToPortal",
+     "p": null
+    },
+    {
+     "s": "Yvng naora",
+     "p": null
+    },
+    {
+     "s": "Mega Sinka",
+     "p": 18
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "BOMBAMBERS",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "Tensei Esports",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    },
+    {
+     "s": "RUA",
+     "p": null
+    },
+    {
+     "s": "MILKCHOCOLATE",
+     "p": null
+    },
+    {
+     "s": "Neon",
+     "p": null
+    },
+    {
+     "s": "Timesniper",
+     "p": 15
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1774159200,
+   "end": 1774170000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_4/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "DeNeTars",
+     "p": null
+    },
+    {
+     "s": "DreadNoughtus",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "Dorazi",
+     "p": 20
+    },
+    {
+     "s": "esamaki",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "TEQWING sushi",
+     "p": 14
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "my best friend",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "Smile Destroyers",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "Rookies",
+     "p": 10
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1774173600,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_1",
@@ -5278,6 +9945,114 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1774256400,
+   "end": 1774267200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Online_Open_4/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "Tensei Esports",
+     "p": null
+    },
+    {
+     "s": "Yvng naora",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "RUA",
+     "p": null
+    },
+    {
+     "s": "Liverpool",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "DeNeTars",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "GONZOUNANOYO",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "Rookies",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1774508400,
@@ -5535,6 +10310,110 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1775293200,
+   "end": 1775304000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Round 1: A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "ape-reignite",
+     "p": null
+    },
+    {
+     "s": "Dory",
+     "p": null
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": 6
+    },
+    {
+     "s": "Soleil Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-fennel",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "ape-syrale",
+     "p": null
+    },
+    {
+     "s": "ape-rrx",
+     "p": null
+    },
+    {
+     "s": "TriniTY",
+     "p": null
+    },
+    {
+     "s": "ape-realize",
+     "p": null
+    },
+    {
+     "s": "BIG BOYS",
+     "p": null
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": null
+    },
+    {
+     "s": "Kernel",
+     "p": null
+    },
+    {
+     "s": "SETOUCHI SPARKS",
+     "p": 17
+    },
+    {
+     "s": "RIDDLE",
+     "p": null
+    },
+    {
+     "s": "Function Kyoto",
+     "p": null
+    },
+    {
+     "s": "FNATIC",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1775301000,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_1",
@@ -5567,6 +10446,110 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1775379600,
+   "end": 1775390400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Round 1: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "ape-syrale",
+     "p": null
+    },
+    {
+     "s": "RIDDLE",
+     "p": null
+    },
+    {
+     "s": "ape-fennel",
+     "p": null
+    },
+    {
+     "s": "TriniTY",
+     "p": null
+    },
+    {
+     "s": "BIG BOYS",
+     "p": null
+    },
+    {
+     "s": "Dory",
+     "p": null
+    },
+    {
+     "s": "Soleil Gaming",
+     "p": null
+    },
+    {
+     "s": "Kernel Directive",
+     "p": null
+    },
+    {
+     "s": "SETOUCHI SPARKS",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": null
+    },
+    {
+     "s": "ape-meteor",
+     "p": 10
+    },
+    {
+     "s": "ape-tie",
+     "p": null
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": 19
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": 3
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1775384400,
@@ -5892,6 +10875,438 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1775962800,
+   "end": 1775973600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_1/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "Rush A",
+     "p": null
+    },
+    {
+     "s": "Not My Job",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "3ando baggus",
+     "p": null
+    },
+    {
+     "s": "SFIDA",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming Core",
+     "p": null
+    },
+    {
+     "s": "PhyscalBrothers",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "TheWorld",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "RechargeMyShield",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "AVALON-Gshop",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "DC inside",
+     "p": null
+    },
+    {
+     "s": "FREAK2",
+     "p": null
+    },
+    {
+     "s": "DEPA",
+     "p": null
+    },
+    {
+     "s": "Unknown Unbound",
+     "p": null
+    },
+    {
+     "s": "NORICHEES",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1775962800,
+   "end": 1775973600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_1/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "CAC EAST",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "Crimson Vortex",
+     "p": null
+    },
+    {
+     "s": "Lapse",
+     "p": null
+    },
+    {
+     "s": "Prototype",
+     "p": null
+    },
+    {
+     "s": "momotaro-",
+     "p": null
+    },
+    {
+     "s": "EGJP Gaming",
+     "p": null
+    },
+    {
+     "s": "NEKO PAN2",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": null
+    },
+    {
+     "s": "DankeTankez",
+     "p": null
+    },
+    {
+     "s": "Ozisanganbaru",
+     "p": null
+    },
+    {
+     "s": "Mega Sinka",
+     "p": null
+    },
+    {
+     "s": "AChaA",
+     "p": null
+    },
+    {
+     "s": "veteran",
+     "p": null
+    },
+    {
+     "s": "Timesniper",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1775962800,
+   "end": 1775973600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_1/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Flower Tower",
+     "p": null
+    },
+    {
+     "s": "Resolve",
+     "p": null
+    },
+    {
+     "s": "Nemophila",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "Kyoaku",
+     "p": null
+    },
+    {
+     "s": "Deltan Gaming",
+     "p": null
+    },
+    {
+     "s": "OOSAKIHARUCHAN11",
+     "p": null
+    },
+    {
+     "s": "HIT ITADAKI",
+     "p": null
+    },
+    {
+     "s": "CHERRY BOYS",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "Cryptid e-Sports",
+     "p": null
+    },
+    {
+     "s": "MYTH",
+     "p": null
+    },
+    {
+     "s": "RUDE RABBITS",
+     "p": null
+    },
+    {
+     "s": "Yvng naora",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "ATK",
+     "p": null
+    },
+    {
+     "s": "KUROSHIMA UNITED",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1775962800,
+   "end": 1775973600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_1/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "ASNA Peropero",
+     "p": null
+    },
+    {
+     "s": "LFT_KIBUNYA",
+     "p": null
+    },
+    {
+     "s": "DOWA--WW",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "LFT_REBELLION",
+     "p": null
+    },
+    {
+     "s": "tonzura hikaru",
+     "p": null
+    },
+    {
+     "s": "Project S",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "momon:GA",
+     "p": null
+    },
+    {
+     "s": "Resurge",
+     "p": null
+    },
+    {
+     "s": "Expedictor",
+     "p": null
+    },
+    {
+     "s": "Three Orphans",
+     "p": null
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    },
+    {
+     "s": "NEXT BASE",
+     "p": null
+    },
+    {
+     "s": "from switch apex",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "naohikogaming",
+     "p": null
+    },
+    {
+     "s": "sorryrori",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1775970000,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
@@ -5977,6 +11392,222 @@ window.EOSHI.live = {
    "bo": 1
   },
   {
+   "ts": 1775973600,
+   "end": 1775984400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_1/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "Not My Job",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "NEKO PAN2",
+     "p": null
+    },
+    {
+     "s": "Crimson Vortex",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    },
+    {
+     "s": "Rush A",
+     "p": null
+    },
+    {
+     "s": "AVALON-Gshop",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "momotaro-",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming Core",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "DankeTankez",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1775973600,
+   "end": 1775984400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_1/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "Resolve",
+     "p": null
+    },
+    {
+     "s": "OOSAKIHARUCHAN11",
+     "p": null
+    },
+    {
+     "s": "ATK (Japanese team)",
+     "p": null
+    },
+    {
+     "s": "Flower Tower",
+     "p": null
+    },
+    {
+     "s": "HIT ITADAKI",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "Deltan Gaming",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "ASNA Peropero",
+     "p": null
+    },
+    {
+     "s": "from switch apex",
+     "p": null
+    },
+    {
+     "s": "sorryrori",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "CHERRY BOYS",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": 10
+    },
+    {
+     "s": "WLD-boy",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "Resurge",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1775977200,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Spring_Series/Open_Qualifier",
@@ -6060,6 +11691,218 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1775984400,
+   "end": 1775995200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Round 1: B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Fnatic",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": null
+    },
+    {
+     "s": "ape-reignite",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": null
+    },
+    {
+     "s": "ape-realize",
+     "p": null
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 3
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": 16
+    },
+    {
+     "s": "ape-rrx",
+     "p": 10
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "Function Kyoto",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": null
+    },
+    {
+     "s": "ape-meteor",
+     "p": null
+    },
+    {
+     "s": "ape-tie",
+     "p": null
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1776070800,
+   "end": 1776081600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_1/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "momotaro-",
+     "p": null
+    },
+    {
+     "s": "KURASHIKI KENTA",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming Core",
+     "p": null
+    },
+    {
+     "s": "Resurge",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "CHERRY BOYS",
+     "p": null
+    },
+    {
+     "s": "Resolve",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "OOSAKIHARUCHAN11",
+     "p": null
+    },
+    {
+     "s": "ATK (Japanese team)",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1776247200,
@@ -6402,6 +12245,110 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1776589200,
+   "end": 1776600000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Round 2: A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "ape-syrale",
+     "p": null
+    },
+    {
+     "s": "RIDDLE",
+     "p": null
+    },
+    {
+     "s": "ape-fennel",
+     "p": null
+    },
+    {
+     "s": "TriniTY",
+     "p": null
+    },
+    {
+     "s": "BIG BOYS",
+     "p": null
+    },
+    {
+     "s": "Dory",
+     "p": null
+    },
+    {
+     "s": "Soleil Gaming",
+     "p": null
+    },
+    {
+     "s": "Kernel Directive",
+     "p": null
+    },
+    {
+     "s": "SETOUCHI SPARKS",
+     "p": 5
+    },
+    {
+     "s": "Fnatic",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": null
+    },
+    {
+     "s": "ape-reignite",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": null
+    },
+    {
+     "s": "ape-realize",
+     "p": null
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": null
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": null
+    },
+    {
+     "s": "ape-rrx",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "Function Kyoto",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1777107600,
    "titleId": "lol",
    "eventId": "leagueoflegends:LCP/2026/Split_2",
@@ -6436,6 +12383,654 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1777172400,
+   "end": 1777183200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_2/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "TAIYAKI",
+     "p": null
+    },
+    {
+     "s": "Crazy Mason",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "Flower Tower",
+     "p": null
+    },
+    {
+     "s": "astral",
+     "p": null
+    },
+    {
+     "s": "Prototype",
+     "p": null
+    },
+    {
+     "s": "AVALON-Gshop",
+     "p": null
+    },
+    {
+     "s": "AREND_SWAT",
+     "p": null
+    },
+    {
+     "s": "from switch apex",
+     "p": null
+    },
+    {
+     "s": "Yvng naora",
+     "p": null
+    },
+    {
+     "s": "02DEMONSLAYERS",
+     "p": null
+    },
+    {
+     "s": "Energy Ammo",
+     "p": null
+    },
+    {
+     "s": "HEAD is heart",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "Monomousi-Esport",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "LFT AHO's",
+     "p": null
+    },
+    {
+     "s": "58774485",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1777172400,
+   "end": 1777183200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_2/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "komerinngogyu--",
+     "p": null
+    },
+    {
+     "s": "unhealthy",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "Resurge",
+     "p": null
+    },
+    {
+     "s": "NOZEL DREAM",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "Penguin Kingdom",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    },
+    {
+     "s": "Resolve",
+     "p": null
+    },
+    {
+     "s": "strelizia",
+     "p": null
+    },
+    {
+     "s": "LFT_KIBUNYA",
+     "p": null
+    },
+    {
+     "s": "SFIDA",
+     "p": null
+    },
+    {
+     "s": "winnie the poohs",
+     "p": null
+    },
+    {
+     "s": "Rush A",
+     "p": null
+    },
+    {
+     "s": "TEAM oimo",
+     "p": null
+    },
+    {
+     "s": "Kyoaku",
+     "p": null
+    },
+    {
+     "s": "Not My Job",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1777172400,
+   "end": 1777183200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_2/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "TheWorld",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "sus4Gamming",
+     "p": null
+    },
+    {
+     "s": "KUROSHIMA UNITED",
+     "p": null
+    },
+    {
+     "s": "SHAKAIZIN",
+     "p": null
+    },
+    {
+     "s": "Cryptid e-Sports",
+     "p": null
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "PAL Neo",
+     "p": null
+    },
+    {
+     "s": "MOMON:GA",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "DeltanGaming",
+     "p": null
+    },
+    {
+     "s": "my best friend",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "Kopepan",
+     "p": null
+    },
+    {
+     "s": "Timesniper",
+     "p": null
+    },
+    {
+     "s": "MM",
+     "p": null
+    },
+    {
+     "s": "Ensemble",
+     "p": null
+    },
+    {
+     "s": "okome",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1777172400,
+   "end": 1777183200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_2/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Deo volente",
+     "p": null
+    },
+    {
+     "s": "sorryrori",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "salmon raccoon",
+     "p": null
+    },
+    {
+     "s": "KARAAGETEISYOKU",
+     "p": null
+    },
+    {
+     "s": "Crimson Vortex",
+     "p": null
+    },
+    {
+     "s": "Regal KURASHIKI",
+     "p": null
+    },
+    {
+     "s": "horibeshota",
+     "p": null
+    },
+    {
+     "s": "MWC",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "Nemophila",
+     "p": null
+    },
+    {
+     "s": "AChaA",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "hot blood",
+     "p": null
+    },
+    {
+     "s": "FREAK2",
+     "p": null
+    },
+    {
+     "s": "DankeTankez",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "CEO",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1777183200,
+   "end": 1777194000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_2/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "from switch apex",
+     "p": null
+    },
+    {
+     "s": "LFT AHO's",
+     "p": null
+    },
+    {
+     "s": "Resolve",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": 10
+    },
+    {
+     "s": "TAIYAKI",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "Flower Tower",
+     "p": null
+    },
+    {
+     "s": "Yvng naora",
+     "p": null
+    },
+    {
+     "s": "Monomousi-Esport",
+     "p": null
+    },
+    {
+     "s": "Penguin Kingdom",
+     "p": null
+    },
+    {
+     "s": "komerinngogyu--",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "RushKangaroos",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "Rush A",
+     "p": null
+    },
+    {
+     "s": "unhealthy",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1777183200,
+   "end": 1777194000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_2/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "sus4Gamming",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "Regal KURASHIKI",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "hot blood",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "TheWorld",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "Deo volente",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "Cryptid e-Sports",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": null
+    },
+    {
+     "s": "DankeTankez",
+     "p": 10
+    },
+    {
+     "s": "PAL Neo",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1777190400,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_1",
@@ -6468,6 +13063,110 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1777194000,
+   "end": 1777204800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Round 2: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "ape-syrale",
+     "p": null
+    },
+    {
+     "s": "RIDDLE",
+     "p": null
+    },
+    {
+     "s": "ape-fennel",
+     "p": null
+    },
+    {
+     "s": "TriniTY",
+     "p": null
+    },
+    {
+     "s": "BIG BOYS",
+     "p": null
+    },
+    {
+     "s": "Dory",
+     "p": null
+    },
+    {
+     "s": "Soleil Gaming",
+     "p": 16
+    },
+    {
+     "s": "Kernel Directive",
+     "p": 14
+    },
+    {
+     "s": "SETOUCHI SPARKS",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": 12
+    },
+    {
+     "s": "GROW Gaming",
+     "p": 10
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 4
+    },
+    {
+     "s": "ape-meteor",
+     "p": 8
+    },
+    {
+     "s": "ape-tie",
+     "p": null
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1777202400,
@@ -6517,6 +13216,114 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1777280400,
+   "end": 1777291200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_2/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "DankeTankez",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "sus4Gamming",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "Resolve",
+     "p": null
+    },
+    {
+     "s": "Yvng naora",
+     "p": null
+    },
+    {
+     "s": "from switch apex",
+     "p": null
+    },
+    {
+     "s": "PAL Neo",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1777449600,
@@ -6653,6 +13460,110 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1777798800,
+   "end": 1777809600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Round 2: B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Fnatic",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": null
+    },
+    {
+     "s": "ape-reignite",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": null
+    },
+    {
+     "s": "ape-realize",
+     "p": null
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": null
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": null
+    },
+    {
+     "s": "ape-rrx",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "Function Kyoto",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": null
+    },
+    {
+     "s": "ape-meteor",
+     "p": null
+    },
+    {
+     "s": "ape-tie",
+     "p": null
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1777801800,
@@ -7369,6 +14280,110 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1779526800,
+   "end": 1779537600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Round 3: A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "ape-syrale",
+     "p": null
+    },
+    {
+     "s": "RIDDLE",
+     "p": null
+    },
+    {
+     "s": "ape-fennel",
+     "p": null
+    },
+    {
+     "s": "TriniTY",
+     "p": null
+    },
+    {
+     "s": "BIG BOYS",
+     "p": null
+    },
+    {
+     "s": "Dory",
+     "p": 8
+    },
+    {
+     "s": "Soleil Gaming",
+     "p": null
+    },
+    {
+     "s": "Kernel Directive",
+     "p": null
+    },
+    {
+     "s": "SETOUCHI SPARKS",
+     "p": null
+    },
+    {
+     "s": "Fnatic",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 15
+    },
+    {
+     "s": "ape-reignite",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": null
+    },
+    {
+     "s": "ape-realize",
+     "p": null
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": null
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": null
+    },
+    {
+     "s": "ape-rrx",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": 6
+    },
+    {
+     "s": "Function Kyoto",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1779530400,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2",
@@ -7384,6 +14399,654 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1779591600,
+   "end": 1779602400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "Monomousi-Esport",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "Flower Tower",
+     "p": null
+    },
+    {
+     "s": "EGJP Gaming",
+     "p": null
+    },
+    {
+     "s": "YAMAMOTO KINGDOM",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "yoisyo",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "sakuya gundan",
+     "p": null
+    },
+    {
+     "s": "AspectOfTheEnd",
+     "p": null
+    },
+    {
+     "s": "KANAKANA club",
+     "p": null
+    },
+    {
+     "s": "DEPA",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "PAL Neo",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "winnie the poohs",
+     "p": null
+    },
+    {
+     "s": "Pinattu Gaming",
+     "p": null
+    },
+    {
+     "s": "57 number",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1779591600,
+   "end": 1779602400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "USAGI",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "DOWA--WW",
+     "p": null
+    },
+    {
+     "s": "Isono Artis's",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "Resolve",
+     "p": null
+    },
+    {
+     "s": "ExtasyStars",
+     "p": null
+    },
+    {
+     "s": "ASNA WEST",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "DKR DaiKyoRan",
+     "p": null
+    },
+    {
+     "s": "SIORIN",
+     "p": null
+    },
+    {
+     "s": "Nome of Discord",
+     "p": null
+    },
+    {
+     "s": "TEAM oimo",
+     "p": null
+    },
+    {
+     "s": "BAKEMON",
+     "p": null
+    },
+    {
+     "s": "Rush A",
+     "p": null
+    },
+    {
+     "s": "MOMON:GA",
+     "p": null
+    },
+    {
+     "s": "Gaku",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1779591600,
+   "end": 1779602400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "sidatydesu",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "KONOYUBI",
+     "p": null
+    },
+    {
+     "s": "DeltanGaming",
+     "p": null
+    },
+    {
+     "s": "Kopepan",
+     "p": null
+    },
+    {
+     "s": "DC inside",
+     "p": null
+    },
+    {
+     "s": "ANTIC Force",
+     "p": null
+    },
+    {
+     "s": "sus4Gamming",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "TERAHORNS with B",
+     "p": null
+    },
+    {
+     "s": "NBS",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "KARAAGETEISYOKU",
+     "p": null
+    },
+    {
+     "s": "FMZenith",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "strelizia",
+     "p": null
+    },
+    {
+     "s": "18kin Torio's",
+     "p": null
+    },
+    {
+     "s": "rerere",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1779591600,
+   "end": 1779602400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Timesniper",
+     "p": null
+    },
+    {
+     "s": "tnpktru",
+     "p": null
+    },
+    {
+     "s": "Beast Parade",
+     "p": null
+    },
+    {
+     "s": "WallabyKURASHIKI",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming Core",
+     "p": null
+    },
+    {
+     "s": "ORB GARDEN",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "NekoDorillBro",
+     "p": null
+    },
+    {
+     "s": "Elytra",
+     "p": null
+    },
+    {
+     "s": "un noob",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "AEIYA--",
+     "p": null
+    },
+    {
+     "s": "PAL World",
+     "p": null
+    },
+    {
+     "s": "Ascended",
+     "p": null
+    },
+    {
+     "s": "Dary3",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "Nemophila",
+     "p": null
+    },
+    {
+     "s": "WAWAWA",
+     "p": null
+    },
+    {
+     "s": "checkmate",
+     "p": null
+    },
+    {
+     "s": "sumikkogurasi",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1779602400,
+   "end": 1779613200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "ExtasyStars",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "sakuya gundan",
+     "p": null
+    },
+    {
+     "s": "Monomousi-Esport",
+     "p": null
+    },
+    {
+     "s": "O2esports",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "Flower Tower",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "57 number",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "DKR DaiKyoRan",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "Resolve",
+     "p": null
+    },
+    {
+     "s": "ASNA WEST",
+     "p": null
+    },
+    {
+     "s": "Isono Artis's",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1779602400,
+   "end": 1779613200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "sus4Gamming",
+     "p": null
+    },
+    {
+     "s": "ORB GARDEN",
+     "p": null
+    },
+    {
+     "s": "Timesniper",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "ANTIC Force",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "sidatydesu",
+     "p": null
+    },
+    {
+     "s": "Beast Parade",
+     "p": null
+    },
+    {
+     "s": "NekoDorillBro",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming Core",
+     "p": null
+    },
+    {
+     "s": "WallabyKURASHIKI",
+     "p": null
+    },
+    {
+     "s": "AEIYA--",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "FMZenith",
+     "p": null
+    },
+    {
+     "s": "KARAAGETEISYOKU",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1779606000,
@@ -7437,6 +15100,110 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
+   "ts": 1779613200,
+   "end": 1779624000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Round 3: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "ape-syrale",
+     "p": 11
+    },
+    {
+     "s": "RIDDLE",
+     "p": null
+    },
+    {
+     "s": "ape-fennel",
+     "p": null
+    },
+    {
+     "s": "TriniTY",
+     "p": null
+    },
+    {
+     "s": "BIG BOYS",
+     "p": null
+    },
+    {
+     "s": "Dory",
+     "p": 3
+    },
+    {
+     "s": "Soleil Gaming",
+     "p": null
+    },
+    {
+     "s": "Kernel Directive",
+     "p": null
+    },
+    {
+     "s": "SETOUCHI SPARKS",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 9
+    },
+    {
+     "s": "ape-meteor",
+     "p": null
+    },
+    {
+     "s": "ape-tie",
+     "p": null
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": 6
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": 19
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1779616800,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2",
@@ -7469,6 +15236,114 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1779699600,
+   "end": 1779710400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_3/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "ORB GARDEN",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "sus4Gamming",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming Core",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "Monomousi-Esport",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "sakuya gundan",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1779868800,
@@ -7590,6 +15465,110 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1780218000,
+   "end": 1780228800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Round 3: B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Fnatic",
+     "p": 10
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": null
+    },
+    {
+     "s": "ape-reignite",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": null
+    },
+    {
+     "s": "ape-realize",
+     "p": null
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": null
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": null
+    },
+    {
+     "s": "ape-rrx",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "Function Kyoto",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": null
+    },
+    {
+     "s": "ape-meteor",
+     "p": null
+    },
+    {
+     "s": "ape-tie",
+     "p": null
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1780222500,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Split_2",
@@ -7709,6 +15688,758 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1780801200,
+   "end": 1780812000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_4/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "teamSOKUSEKI",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "manishi",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "SFIDA",
+     "p": null
+    },
+    {
+     "s": "DeltanGaming",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "YOLO",
+     "p": null
+    },
+    {
+     "s": "HIT ITADAKI",
+     "p": null
+    },
+    {
+     "s": "Resurge",
+     "p": null
+    },
+    {
+     "s": "KING OF MANISHI",
+     "p": null
+    },
+    {
+     "s": "KARAAGETEISYOKU",
+     "p": null
+    },
+    {
+     "s": "Monomousi-Esport",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "sus4Bloom",
+     "p": null
+    },
+    {
+     "s": "Rookies",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1780801200,
+   "end": 1780812000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_4/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "WallabyKURASHIKI",
+     "p": null
+    },
+    {
+     "s": "strelizia",
+     "p": null
+    },
+    {
+     "s": "ASNA WEST",
+     "p": null
+    },
+    {
+     "s": "Crazy Mason",
+     "p": null
+    },
+    {
+     "s": "noVanity",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "Flower Tower",
+     "p": null
+    },
+    {
+     "s": "sus4Gaming",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "Nemophila",
+     "p": null
+    },
+    {
+     "s": "NEON",
+     "p": null
+    },
+    {
+     "s": "sample",
+     "p": null
+    },
+    {
+     "s": "HNNSDNSK",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "rerere",
+     "p": null
+    },
+    {
+     "s": "MM",
+     "p": null
+    },
+    {
+     "s": "ETiAS",
+     "p": null
+    },
+    {
+     "s": "KNOWGaming",
+     "p": null
+    },
+    {
+     "s": "EGJP Gaming",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1780801200,
+   "end": 1780812000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_4/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "from switch apex",
+     "p": null
+    },
+    {
+     "s": "Hard Gayming",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "Resolve",
+     "p": null
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": null
+    },
+    {
+     "s": "GROWGaming Core",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "APPROVALGAMING2",
+     "p": null
+    },
+    {
+     "s": "Team Noob",
+     "p": null
+    },
+    {
+     "s": "GENE FRIENDS",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "19DO",
+     "p": null
+    },
+    {
+     "s": "HIRAKOcafe",
+     "p": null
+    },
+    {
+     "s": "hutomarubrothers",
+     "p": null
+    },
+    {
+     "s": "Isono Artis's",
+     "p": null
+    },
+    {
+     "s": "LowPrice Kings",
+     "p": null
+    },
+    {
+     "s": "Unknown Unbound",
+     "p": null
+    },
+    {
+     "s": "KONOYUBI",
+     "p": null
+    },
+    {
+     "s": "unhealthy",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1780801200,
+   "end": 1780812000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_4/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "ottama company",
+     "p": null
+    },
+    {
+     "s": "NekoDorillBro",
+     "p": null
+    },
+    {
+     "s": "AEIYA--",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "ORB GARDEN",
+     "p": null
+    },
+    {
+     "s": "syokupan",
+     "p": null
+    },
+    {
+     "s": "MOMON:GA",
+     "p": null
+    },
+    {
+     "s": "Cryptid e-Sports",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "Timesniper",
+     "p": null
+    },
+    {
+     "s": "Not My Job",
+     "p": null
+    },
+    {
+     "s": "THE HAREMON",
+     "p": null
+    },
+    {
+     "s": "ORETATI",
+     "p": null
+    },
+    {
+     "s": "ASNA",
+     "p": null
+    },
+    {
+     "s": "GGWP",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "GOD IS ALIVE",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1780812000,
+   "end": 1780822800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_4/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "Rewrite",
+     "p": null
+    },
+    {
+     "s": "NO NAME",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "YOLO",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "Resurge",
+     "p": null
+    },
+    {
+     "s": "MM",
+     "p": null
+    },
+    {
+     "s": "ASNA WEST",
+     "p": null
+    },
+    {
+     "s": "WallabyKURASHIKI",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "Flower Tower",
+     "p": null
+    },
+    {
+     "s": "XECT GROW",
+     "p": null
+    },
+    {
+     "s": "sample",
+     "p": null
+    },
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "No One Knows",
+     "p": null
+    },
+    {
+     "s": "noVanity",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1780812000,
+   "end": 1780822800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_4/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "syokupan",
+     "p": null
+    },
+    {
+     "s": "NekoDorillBro",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "GROWGaming Core",
+     "p": null
+    },
+    {
+     "s": "APPROVALGAMING2",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "Hard Gayming",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "Timesniper",
+     "p": null
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "from switch apex",
+     "p": null
+    },
+    {
+     "s": "LowPrice Kings",
+     "p": null
+    },
+    {
+     "s": "Unknown Unbound",
+     "p": null
+    },
+    {
+     "s": "SLEEPY",
+     "p": null
+    },
+    {
+     "s": "ORB GARDEN",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1780823700,
+   "end": 1780844220,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 10,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-zeta-division",
+     "p": null
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": null
+    },
+    {
+     "s": "TriniTY",
+     "p": null
+    },
+    {
+     "s": "ape-reject",
+     "p": null
+    },
+    {
+     "s": "Dory",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": null
+    },
+    {
+     "s": "ape-unlimit",
+     "p": null
+    },
+    {
+     "s": "WGR NEO",
+     "p": null
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": null
+    },
+    {
+     "s": "ape-fennel",
+     "p": null
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": null
+    },
+    {
+     "s": "ape-reignite",
+     "p": null
+    },
+    {
+     "s": "ape-meteor",
+     "p": null
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": null
+    },
+    {
+     "s": "ape-syrale",
+     "p": null
+    },
+    {
+     "s": "grow gaming",
+     "p": null
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": null
+    },
+    {
+     "s": "ape-tie",
+     "p": 1
+    },
+    {
+     "s": "function kyoto",
+     "p": null
+    },
+    {
+     "s": "ape-rrx",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1780902000,
    "titleId": "lol",
    "eventId": "leagueoflegends:Asia_Masters/2026",
@@ -7724,6 +16455,114 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 1
+  },
+  {
+   "ts": 1780909200,
+   "end": 1780920000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_1/Challenger_Circuit_4/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "tapru2nd",
+     "p": null
+    },
+    {
+     "s": "ASNA WEST",
+     "p": null
+    },
+    {
+     "s": "Demon World",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "syokupan",
+     "p": null
+    },
+    {
+     "s": "G2T",
+     "p": null
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": null
+    },
+    {
+     "s": "Timesniper",
+     "p": null
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": null
+    },
+    {
+     "s": "Expedition19",
+     "p": null
+    },
+    {
+     "s": "GROWGaming Core",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "WallabyKURASHIKI",
+     "p": null
+    },
+    {
+     "s": "ape-red-rams",
+     "p": null
+    },
+    {
+     "s": "Tilamichu",
+     "p": null
+    },
+    {
+     "s": "ape-xect",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "Flower Tower",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/esclofficial"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/ESCL-Official/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1781078400,
@@ -8083,6 +16922,114 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
+   "ts": 1784880000,
+   "end": 1784890800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Pro_League_Qualifier/APAC_North",
+   "stage": "Upper Bracket Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Cuticle",
+     "p": 18
+    },
+    {
+     "s": "Flower Tower",
+     "p": 10
+    },
+    {
+     "s": "G2T",
+     "p": 14
+    },
+    {
+     "s": "GROW Gaming Core",
+     "p": 4
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": 6
+    },
+    {
+     "s": "miffys",
+     "p": 2
+    },
+    {
+     "s": "Monomousi-Esport",
+     "p": 15
+    },
+    {
+     "s": "No One Knows",
+     "p": 5
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": 8
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": 7
+    },
+    {
+     "s": "ORB GARDEN",
+     "p": 17
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 1
+    },
+    {
+     "s": "Resolve",
+     "p": 16
+    },
+    {
+     "s": "Rewrite",
+     "p": 20
+    },
+    {
+     "s": "SOTEN",
+     "p": 9
+    },
+    {
+     "s": "syokupan",
+     "p": 13
+    },
+    {
+     "s": "Tensei Esports",
+     "p": 11
+    },
+    {
+     "s": "THE GOONz",
+     "p": 19
+    },
+    {
+     "s": "WallabyKURASHIKI",
+     "p": 3
+    },
+    {
+     "s": "ape-xect",
+     "p": 12
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1784887200,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_2",
@@ -8117,6 +17064,114 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1784948400,
+   "end": 1784959200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Pro_League_Qualifier/APAC_North",
+   "stage": "Upper Bracket Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Demon World",
+     "p": 20
+    },
+    {
+     "s": "Flower Tower",
+     "p": 2
+    },
+    {
+     "s": "GROW Gaming Core",
+     "p": 7
+    },
+    {
+     "s": "HIMAWARI GUMI",
+     "p": 15
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": 4
+    },
+    {
+     "s": "Kernel",
+     "p": 16
+    },
+    {
+     "s": "miffys",
+     "p": 3
+    },
+    {
+     "s": "NO NAME",
+     "p": 9
+    },
+    {
+     "s": "No One Knows",
+     "p": 11
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": 18
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": 1
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 19
+    },
+    {
+     "s": "RIDDLE ORDER",
+     "p": 5
+    },
+    {
+     "s": "Gunso",
+     "p": 8
+    },
+    {
+     "s": "SOTEN",
+     "p": 10
+    },
+    {
+     "s": "tapru2nd",
+     "p": 14
+    },
+    {
+     "s": "Tilamichu",
+     "p": 17
+    },
+    {
+     "s": "TIR GAMING",
+     "p": 12
+    },
+    {
+     "s": "WallabyKURASHIKI",
+     "p": 6
+    },
+    {
+     "s": "Wisteria",
+     "p": 13
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1784964600,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Season_Finals",
@@ -8132,6 +17187,114 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1784966400,
+   "end": 1784977200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Pro_League_Qualifier/APAC_North",
+   "stage": "Lower Bracket Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Cuticle",
+     "p": 20
+    },
+    {
+     "s": "Demon World",
+     "p": 12
+    },
+    {
+     "s": "G2T",
+     "p": 5
+    },
+    {
+     "s": "HIMAWARI GUMI",
+     "p": 15
+    },
+    {
+     "s": "Kernel",
+     "p": 6
+    },
+    {
+     "s": "Monomousi-Esport",
+     "p": 8
+    },
+    {
+     "s": "No One Knows",
+     "p": 19
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": 9
+    },
+    {
+     "s": "ORB GARDEN",
+     "p": 3
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 4
+    },
+    {
+     "s": "Resolve",
+     "p": 14
+    },
+    {
+     "s": "Rewrite",
+     "p": 1
+    },
+    {
+     "s": "syokupan",
+     "p": 18
+    },
+    {
+     "s": "tapru2nd",
+     "p": 17
+    },
+    {
+     "s": "Tensei Esports",
+     "p": 16
+    },
+    {
+     "s": "THE GOONz",
+     "p": 11
+    },
+    {
+     "s": "Tilamichu",
+     "p": 13
+    },
+    {
+     "s": "TIR GAMING",
+     "p": 2
+    },
+    {
+     "s": "Wisteria",
+     "p": 10
+    },
+    {
+     "s": "ape-xect",
+     "p": 7
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1784979000,
@@ -8166,6 +17329,114 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 5
+  },
+  {
+   "ts": 1785052800,
+   "end": 1785070800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Pro_League_Qualifier/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 10,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Flower Tower",
+     "p": 4
+    },
+    {
+     "s": "G2T",
+     "p": 13
+    },
+    {
+     "s": "GROW Gaming Core",
+     "p": 15
+    },
+    {
+     "s": "kawaiipaimonster",
+     "p": 7
+    },
+    {
+     "s": "Kernel",
+     "p": 19
+    },
+    {
+     "s": "miffys",
+     "p": 20
+    },
+    {
+     "s": "Monomousi-Esport",
+     "p": 18
+    },
+    {
+     "s": "NO NAME",
+     "p": 10
+    },
+    {
+     "s": "NOZEL MINGO",
+     "p": 14
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": 8
+    },
+    {
+     "s": "ORB GARDEN",
+     "p": 3
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 6
+    },
+    {
+     "s": "Rewrite",
+     "p": 5
+    },
+    {
+     "s": "RIDDLE ORDER",
+     "p": 2
+    },
+    {
+     "s": "Gunso",
+     "p": 9
+    },
+    {
+     "s": "SOTEN",
+     "p": 11
+    },
+    {
+     "s": "TIR GAMING",
+     "p": 16
+    },
+    {
+     "s": "WallabyKURASHIKI",
+     "p": 17
+    },
+    {
+     "s": "Wisteria",
+     "p": 12
+    },
+    {
+     "s": "ape-xect",
+     "p": 1
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1785056400,
@@ -8508,6 +17779,214 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1787299200,
+   "end": 1787310000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Round 1: A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-black-sheeps",
+     "p": 20
+    },
+    {
+     "s": "FCN YAMABUN",
+     "p": 18
+    },
+    {
+     "s": "ape-fennel",
+     "p": 16
+    },
+    {
+     "s": "ETiAS",
+     "p": 15
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": 6
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 8
+    },
+    {
+     "s": "ape-meteor",
+     "p": 9
+    },
+    {
+     "s": "noEND",
+     "p": 14
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 19
+    },
+    {
+     "s": "O2esports",
+     "p": 2
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": 17
+    },
+    {
+     "s": "RIDDLEORDER ONE",
+     "p": 5
+    },
+    {
+     "s": "RIDDLEORDER ZERO",
+     "p": 3
+    },
+    {
+     "s": "ape-rrx",
+     "p": 12
+    },
+    {
+     "s": "SBI eSports",
+     "p": 13
+    },
+    {
+     "s": "ape-syrale",
+     "p": 4
+    },
+    {
+     "s": "ape-unlimit",
+     "p": 10
+    },
+    {
+     "s": "WhiteGrimReaper",
+     "p": 11
+    },
+    {
+     "s": "ape-xect",
+     "p": 7
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": 1
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787389200,
+   "end": 1787400000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Round 1: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-alternative-gaming",
+     "p": 15
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": 11
+    },
+    {
+     "s": "ape-fennel",
+     "p": 7
+    },
+    {
+     "s": "FNATIC",
+     "p": 16
+    },
+    {
+     "s": "Function Kyoto",
+     "p": 17
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": 9
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 12
+    },
+    {
+     "s": "ape-meteor",
+     "p": 14
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": 13
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": 8
+    },
+    {
+     "s": "ape-realize",
+     "p": 2
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 10
+    },
+    {
+     "s": "ape-reignite",
+     "p": 5
+    },
+    {
+     "s": "ape-reject",
+     "p": 3
+    },
+    {
+     "s": "ape-reiga",
+     "p": 18
+    },
+    {
+     "s": "ape-riddle-one",
+     "p": 4
+    },
+    {
+     "s": "ape-syrale",
+     "p": 20
+    },
+    {
+     "s": "ape-tie",
+     "p": 1
+    },
+    {
+     "s": "ape-unlimit",
+     "p": 6
+    },
+    {
+     "s": "ape-xect",
+     "p": 19
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1787393400,
    "titleId": "valorant",
    "eventId": "valorant:VCT/2026/Pacific_League/Stage_2",
@@ -8523,6 +18002,758 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 3
+  },
+  {
+   "ts": 1787454000,
+   "end": 1787463000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_1/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "iAMugiugiJYASHIN",
+     "p": null
+    },
+    {
+     "s": "AstraNova",
+     "p": null
+    },
+    {
+     "s": "ONAHARA",
+     "p": null
+    },
+    {
+     "s": "kankoku-reimen",
+     "p": null
+    },
+    {
+     "s": "RTC",
+     "p": null
+    },
+    {
+     "s": "FMZenith",
+     "p": null
+    },
+    {
+     "s": "TINSM",
+     "p": null
+    },
+    {
+     "s": "3ando baggus",
+     "p": null
+    },
+    {
+     "s": "Beast Parade",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "11Back E-sports",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "Nemophila",
+     "p": null
+    },
+    {
+     "s": "Sandevistan",
+     "p": null
+    },
+    {
+     "s": "kerokeroparadise",
+     "p": null
+    },
+    {
+     "s": "Not My Job",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "AVALON G-shop",
+     "p": null
+    },
+    {
+     "s": "LFT OINORI",
+     "p": null
+    },
+    {
+     "s": "SaveSpacePrecure",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787454000,
+   "end": 1787463000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_1/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "sasanqua",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "Expedictor",
+     "p": null
+    },
+    {
+     "s": "ANTIC Force",
+     "p": null
+    },
+    {
+     "s": "EXCITE",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "RiverSideEsports",
+     "p": null
+    },
+    {
+     "s": "sus4Gaming",
+     "p": null
+    },
+    {
+     "s": "AI_aimer",
+     "p": null
+    },
+    {
+     "s": "DeltanGaming",
+     "p": null
+    },
+    {
+     "s": "ROMANCE DAWN",
+     "p": null
+    },
+    {
+     "s": "MYTHRAY",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "TRIANGLE",
+     "p": null
+    },
+    {
+     "s": "Rookie Trio",
+     "p": null
+    },
+    {
+     "s": "4CAPformaggi",
+     "p": null
+    },
+    {
+     "s": "HeavensDohya---W",
+     "p": null
+    },
+    {
+     "s": "New Style",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787454000,
+   "end": 1787463000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_1/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "SukiSukiDream",
+     "p": null
+    },
+    {
+     "s": "NekoDorillBro",
+     "p": null
+    },
+    {
+     "s": "Unknowns",
+     "p": null
+    },
+    {
+     "s": "1030SUZUKIKENTA",
+     "p": null
+    },
+    {
+     "s": "Lunatic Moon",
+     "p": null
+    },
+    {
+     "s": "Poppy Playtime",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "DC INSIDE",
+     "p": null
+    },
+    {
+     "s": "!GODHAMSTER",
+     "p": null
+    },
+    {
+     "s": "1D100",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "The Punisher",
+     "p": null
+    },
+    {
+     "s": "Team Selas",
+     "p": null
+    },
+    {
+     "s": "SUPERTAMUTAMUMEN",
+     "p": null
+    },
+    {
+     "s": "Eggmuffin",
+     "p": null
+    },
+    {
+     "s": "JOGEKANKEI",
+     "p": null
+    },
+    {
+     "s": "AgoKangaroos",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "team UNK",
+     "p": null
+    },
+    {
+     "s": "ORETATI",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787454000,
+   "end": 1787463000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_1/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "ASURA JAPAN",
+     "p": null
+    },
+    {
+     "s": "OLD",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "PALWorld",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "VolkRem",
+     "p": null
+    },
+    {
+     "s": "Monomousi-Planet",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "ASNA",
+     "p": null
+    },
+    {
+     "s": "JNJ core",
+     "p": null
+    },
+    {
+     "s": "Penguin Kingdom",
+     "p": null
+    },
+    {
+     "s": "Busters",
+     "p": null
+    },
+    {
+     "s": "SuccubusMaidCafe",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "Isono Artis's",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787464800,
+   "end": 1787475600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_1/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "EXCITE",
+     "p": null
+    },
+    {
+     "s": "sasanqua",
+     "p": null
+    },
+    {
+     "s": "TINSM",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "kerokeroparadise",
+     "p": null
+    },
+    {
+     "s": "ROMANCE DAWN",
+     "p": null
+    },
+    {
+     "s": "4CAPformaggi",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "TRIANGLE",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "ANTIC Force",
+     "p": null
+    },
+    {
+     "s": "iAMugiugiJYASHIN",
+     "p": null
+    },
+    {
+     "s": "Sandevistan",
+     "p": null
+    },
+    {
+     "s": "FMZenith",
+     "p": null
+    },
+    {
+     "s": "RTC",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "Nemophila",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787464800,
+   "end": 1787475600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_1/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "SukiSukiDream",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "1D100",
+     "p": null
+    },
+    {
+     "s": "ASNA",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "SuccubusMaidCafe",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "Poppy Playtime",
+     "p": null
+    },
+    {
+     "s": "1030SUZUKIKENTA",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "Unknowns",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    },
+    {
+     "s": "!GODHAMSTER",
+     "p": null
+    },
+    {
+     "s": "Lunatic Moon",
+     "p": null
+    },
+    {
+     "s": "The Punisher",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787475600,
+   "end": 1787486400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Round 1: B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-alternative-gaming",
+     "p": 17
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": 14
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": 4
+    },
+    {
+     "s": "FNATIC",
+     "p": 10
+    },
+    {
+     "s": "ETiAS",
+     "p": 18
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 5
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 8
+    },
+    {
+     "s": "noEND",
+     "p": 19
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 3
+    },
+    {
+     "s": "ape-realize",
+     "p": 16
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 7
+    },
+    {
+     "s": "ape-reiga",
+     "p": 20
+    },
+    {
+     "s": "ape-reignite",
+     "p": 12
+    },
+    {
+     "s": "ape-reject",
+     "p": 9
+    },
+    {
+     "s": "ape-riddle-zero",
+     "p": 11
+    },
+    {
+     "s": "ape-rrx",
+     "p": 6
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": 15
+    },
+    {
+     "s": "ape-tie",
+     "p": 13
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": 2
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": 1
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1787482800,
@@ -8542,6 +18773,530 @@ window.EOSHI.live = {
    "bo": 3
   },
   {
+   "ts": 1787562000,
+   "end": 1787572800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_1/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "iAMugiugiJYASHIN",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "kerokeroparadise",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "EXCITE",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "ROMANCE DAWN",
+     "p": null
+    },
+    {
+     "s": "SukiSukiDream",
+     "p": null
+    },
+    {
+     "s": "TINSM",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "1D100",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "Sandevistan",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787904000,
+   "end": 1787914800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Round 2: A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-black-sheeps",
+     "p": 9
+    },
+    {
+     "s": "ape-fennel",
+     "p": 2
+    },
+    {
+     "s": "Function Kyoto",
+     "p": 12
+    },
+    {
+     "s": "ETiAS",
+     "p": 16
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": 13
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 1
+    },
+    {
+     "s": "ape-meteor",
+     "p": 18
+    },
+    {
+     "s": "noEND",
+     "p": 20
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 5
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": 3
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": 17
+    },
+    {
+     "s": "ape-riddle-one",
+     "p": 14
+    },
+    {
+     "s": "ape-riddle-zero",
+     "p": 6
+    },
+    {
+     "s": "ape-rrx",
+     "p": 10
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": 11
+    },
+    {
+     "s": "ape-syrale",
+     "p": 19
+    },
+    {
+     "s": "ape-unlimit",
+     "p": 4
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": 8
+    },
+    {
+     "s": "ape-xect",
+     "p": 7
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": 15
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1787994000,
+   "end": 1788004800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Round 2: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-alternative-gaming",
+     "p": 11
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": 1
+    },
+    {
+     "s": "ape-fennel",
+     "p": 10
+    },
+    {
+     "s": "FNATIC",
+     "p": 16
+    },
+    {
+     "s": "Function Kyoto",
+     "p": 18
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": 5
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 6
+    },
+    {
+     "s": "ape-meteor",
+     "p": 8
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": 7
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": 19
+    },
+    {
+     "s": "ape-realize",
+     "p": 17
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 13
+    },
+    {
+     "s": "ape-reiga",
+     "p": 20
+    },
+    {
+     "s": "ape-reignite",
+     "p": 9
+    },
+    {
+     "s": "ape-reject",
+     "p": 2
+    },
+    {
+     "s": "ape-riddle-one",
+     "p": 4
+    },
+    {
+     "s": "ape-syrale",
+     "p": 15
+    },
+    {
+     "s": "ape-tie",
+     "p": 12
+    },
+    {
+     "s": "ape-unlimit",
+     "p": 3
+    },
+    {
+     "s": "ape-xect",
+     "p": 14
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788080400,
+   "end": 1788091200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Round 2: B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-alternative-gaming",
+     "p": 18
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": 8
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": 1
+    },
+    {
+     "s": "FNATIC",
+     "p": 20
+    },
+    {
+     "s": "ETiAS",
+     "p": 7
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 11
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 2
+    },
+    {
+     "s": "noEND",
+     "p": 9
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 13
+    },
+    {
+     "s": "ape-realize",
+     "p": 16
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 5
+    },
+    {
+     "s": "ape-reiga",
+     "p": 19
+    },
+    {
+     "s": "ape-reignite",
+     "p": 10
+    },
+    {
+     "s": "ape-reject",
+     "p": 4
+    },
+    {
+     "s": "ape-riddle-zero",
+     "p": 15
+    },
+    {
+     "s": "ape-rrx",
+     "p": 6
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": 12
+    },
+    {
+     "s": "ape-tie",
+     "p": 17
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": 14
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": 3
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788508800,
+   "end": 1788519600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Round 3: A vs B",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "4QuattroFormaggi",
+     "p": 19
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": 4
+    },
+    {
+     "s": "ETiAS",
+     "p": 5
+    },
+    {
+     "s": "ape-fennel",
+     "p": 15
+    },
+    {
+     "s": "Function Kyoto",
+     "p": 13
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": 6
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 3
+    },
+    {
+     "s": "ape-meteor",
+     "p": 10
+    },
+    {
+     "s": "noEND",
+     "p": 18
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 12
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": 9
+    },
+    {
+     "s": "ape-riddle-one",
+     "p": 17
+    },
+    {
+     "s": "ape-riddle-zero",
+     "p": 1
+    },
+    {
+     "s": "ape-rrx",
+     "p": 20
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": 11
+    },
+    {
+     "s": "ape-syrale",
+     "p": 14
+    },
+    {
+     "s": "ape-unlimit",
+     "p": 16
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": 2
+    },
+    {
+     "s": "ape-xect",
+     "p": 7
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": 8
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1788588000,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
@@ -8559,6 +19314,542 @@ window.EOSHI.live = {
    "bo": 5
   },
   {
+   "ts": 1788598800,
+   "end": 1788609600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Round 3: A vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "4QuattroFormaggi",
+     "p": 18
+    },
+    {
+     "s": "ape-alternative-gaming",
+     "p": 19
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": 1
+    },
+    {
+     "s": "ape-fennel",
+     "p": 13
+    },
+    {
+     "s": "FNATIC",
+     "p": 7
+    },
+    {
+     "s": "Function Kyoto",
+     "p": 20
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": 3
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 8
+    },
+    {
+     "s": "ape-meteor",
+     "p": 17
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": 10
+    },
+    {
+     "s": "ape-realize",
+     "p": 16
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 9
+    },
+    {
+     "s": "ape-reiga",
+     "p": 2
+    },
+    {
+     "s": "ape-reignite",
+     "p": 5
+    },
+    {
+     "s": "ape-reject",
+     "p": 6
+    },
+    {
+     "s": "ape-riddle-one",
+     "p": 14
+    },
+    {
+     "s": "ape-syrale",
+     "p": 15
+    },
+    {
+     "s": "ape-tie",
+     "p": 11
+    },
+    {
+     "s": "ape-unlimit",
+     "p": 4
+    },
+    {
+     "s": "ape-xect",
+     "p": 12
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788663600,
+   "end": 1788672600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_2/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "choke blue boys",
+     "p": null
+    },
+    {
+     "s": "Eggmuffin",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "Poppy Playtime",
+     "p": null
+    },
+    {
+     "s": "ORCHID",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "!AUUUUUU!YUTA!",
+     "p": null
+    },
+    {
+     "s": "SuccubusMaidCafe",
+     "p": null
+    },
+    {
+     "s": "ChaMMeleon",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "MIIL GAMING",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "Penguin Kingdom",
+     "p": null
+    },
+    {
+     "s": "HAKAISINPEINATTU",
+     "p": null
+    },
+    {
+     "s": "bite the bullet",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "ASNA",
+     "p": null
+    },
+    {
+     "s": "NekoDorillBro",
+     "p": null
+    },
+    {
+     "s": "AI_aimer",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788663600,
+   "end": 1788672600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_2/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "TRIANGLE",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "RechargeMyShield",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "DAYS of DASH",
+     "p": null
+    },
+    {
+     "s": "FMZenith",
+     "p": null
+    },
+    {
+     "s": "sasanqua",
+     "p": null
+    },
+    {
+     "s": "No lie if",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "CaramelPofin",
+     "p": null
+    },
+    {
+     "s": "19DO",
+     "p": null
+    },
+    {
+     "s": "iAM",
+     "p": null
+    },
+    {
+     "s": "MWC",
+     "p": null
+    },
+    {
+     "s": "4rufyyyy",
+     "p": null
+    },
+    {
+     "s": "TAIYAKI",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "EGJP Gaming",
+     "p": null
+    },
+    {
+     "s": "sus4Gaming",
+     "p": null
+    },
+    {
+     "s": "souseousou",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788663600,
+   "end": 1788672600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_2/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "Busters",
+     "p": null
+    },
+    {
+     "s": "AstraNova",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "IGNITE",
+     "p": null
+    },
+    {
+     "s": "AMORIS",
+     "p": null
+    },
+    {
+     "s": "team UNK",
+     "p": null
+    },
+    {
+     "s": "kankoku-reimen",
+     "p": null
+    },
+    {
+     "s": "HeavensDohya---W",
+     "p": null
+    },
+    {
+     "s": "WANISUNDAI",
+     "p": null
+    },
+    {
+     "s": "Regal Rise",
+     "p": null
+    },
+    {
+     "s": "PAD GAMING",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "RefTComputer",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "OLD KOREA",
+     "p": null
+    },
+    {
+     "s": "Blue Fluffy",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788663600,
+   "end": 1788672600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_2/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "USAGI",
+     "p": null
+    },
+    {
+     "s": "NO BRAIN",
+     "p": null
+    },
+    {
+     "s": "GSG",
+     "p": null
+    },
+    {
+     "s": "PALWorld",
+     "p": null
+    },
+    {
+     "s": "zako63",
+     "p": null
+    },
+    {
+     "s": "Lunatic Moon",
+     "p": null
+    },
+    {
+     "s": "VolkRem",
+     "p": null
+    },
+    {
+     "s": "ASURA JAPAN",
+     "p": null
+    },
+    {
+     "s": "kerokeroparadise",
+     "p": null
+    },
+    {
+     "s": "Isono Artis's",
+     "p": null
+    },
+    {
+     "s": "Sandevistan",
+     "p": null
+    },
+    {
+     "s": "SukiSukiDream",
+     "p": null
+    },
+    {
+     "s": "YHE",
+     "p": null
+    },
+    {
+     "s": "LoveAllStayAlive",
+     "p": null
+    },
+    {
+     "s": "The Punisher",
+     "p": null
+    },
+    {
+     "s": "EXCITE",
+     "p": null
+    },
+    {
+     "s": "Expedictor",
+     "p": null
+    },
+    {
+     "s": "Unknown Unbound",
+     "p": null
+    },
+    {
+     "s": "ORETATI",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1788673200,
    "titleId": "lol",
    "eventId": "leagueoflegends:LJL/2026/Summer_Championship",
@@ -8574,6 +19865,538 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 5
+  },
+  {
+   "ts": 1788674400,
+   "end": 1788685200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_2/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "DAYS of DASH",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "TRIANGLE",
+     "p": null
+    },
+    {
+     "s": "choke blue boys",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "sus4Gaming",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "ChaMMeleon",
+     "p": null
+    },
+    {
+     "s": "No lie if",
+     "p": null
+    },
+    {
+     "s": "Eggmuffin",
+     "p": null
+    },
+    {
+     "s": "iAM",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "!AUUUUUU!YUTA!",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "souseousou",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788674400,
+   "end": 1788685200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_2/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "RefTComputer",
+     "p": null
+    },
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "Lunatic Moon",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "Expedictor",
+     "p": null
+    },
+    {
+     "s": "AstraNova",
+     "p": null
+    },
+    {
+     "s": "HeavensDohya---W",
+     "p": null
+    },
+    {
+     "s": "GSG",
+     "p": null
+    },
+    {
+     "s": "ASURA JAPAN",
+     "p": null
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "SukiSukiDream",
+     "p": null
+    },
+    {
+     "s": "USAGI",
+     "p": null
+    },
+    {
+     "s": "zako63",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "NO BRAIN",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "Regal Rise",
+     "p": null
+    },
+    {
+     "s": "Sandevistan",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788685200,
+   "end": 1788696000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Round 3: B vs C",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-alternative-gaming",
+     "p": 16
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": 5
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": 1
+    },
+    {
+     "s": "ETiAS",
+     "p": 6
+    },
+    {
+     "s": "FNATIC",
+     "p": 8
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 18
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 10
+    },
+    {
+     "s": "noEND",
+     "p": 20
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 2
+    },
+    {
+     "s": "ape-realize",
+     "p": 11
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 15
+    },
+    {
+     "s": "ape-reiga",
+     "p": 17
+    },
+    {
+     "s": "ape-reignite",
+     "p": 12
+    },
+    {
+     "s": "ape-reject",
+     "p": 9
+    },
+    {
+     "s": "ape-riddle-zero",
+     "p": 4
+    },
+    {
+     "s": "ape-rrx",
+     "p": 14
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": 7
+    },
+    {
+     "s": "ape-tie",
+     "p": 19
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": 13
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": 3
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1788771600,
+   "end": 1788782400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_2/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "GROW Gaming",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "choke blue boys",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "TRIANGLE",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "Expedictor",
+     "p": null
+    },
+    {
+     "s": "SukiSukiDream",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "RefTComputer",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "!AUUUUUU!YUTA!",
+     "p": null
+    },
+    {
+     "s": "iAM",
+     "p": null
+    },
+    {
+     "s": "Lunatic Moon",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1789286400,
+   "end": 1789300800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 8,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "ape-black-sheeps",
+     "p": 14
+    },
+    {
+     "s": "ape-enter-force-36",
+     "p": 3
+    },
+    {
+     "s": "ETiAS",
+     "p": 6
+    },
+    {
+     "s": "ape-fennel",
+     "p": 15
+    },
+    {
+     "s": "ape-kinotrope-club",
+     "p": 13
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 9
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 5
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 4
+    },
+    {
+     "s": "ape-o2-esports",
+     "p": 19
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 10
+    },
+    {
+     "s": "ape-reignite",
+     "p": 7
+    },
+    {
+     "s": "ape-reject",
+     "p": 1
+    },
+    {
+     "s": "ape-riddle-one",
+     "p": 18
+    },
+    {
+     "s": "ape-riddle-zero",
+     "p": 11
+    },
+    {
+     "s": "ape-rrx",
+     "p": 16
+    },
+    {
+     "s": "ape-tie",
+     "p": 17
+    },
+    {
+     "s": "ape-unlimit",
+     "p": 8
+    },
+    {
+     "s": "ape-white-grim-reaper",
+     "p": 12
+    },
+    {
+     "s": "ape-xect",
+     "p": 20
+    },
+    {
+     "s": "ape-zeta-division",
+     "p": 2
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/RAGE/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1789973400,
@@ -8678,6 +20501,1518 @@ window.EOSHI.live = {
    "bo": 1
   },
   {
+   "ts": 1790478000,
+   "end": 1790487000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_3/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "No Legacy",
+     "p": null
+    },
+    {
+     "s": "Ascended",
+     "p": null
+    },
+    {
+     "s": "Lunatic Moon",
+     "p": null
+    },
+    {
+     "s": "Gomiy custom",
+     "p": null
+    },
+    {
+     "s": "ASNA",
+     "p": null
+    },
+    {
+     "s": "team tomson",
+     "p": null
+    },
+    {
+     "s": "ANTIC Force",
+     "p": null
+    },
+    {
+     "s": "Expedictor",
+     "p": null
+    },
+    {
+     "s": "Isono Artis's",
+     "p": null
+    },
+    {
+     "s": "NRCJapan",
+     "p": null
+    },
+    {
+     "s": "Billimillion",
+     "p": null
+    },
+    {
+     "s": "FMZenith",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "19DO",
+     "p": null
+    },
+    {
+     "s": "Luckytrigger",
+     "p": null
+    },
+    {
+     "s": "MILKCHOCOLATE",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1790478000,
+   "end": 1790487000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_3/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "EGJP Gaming",
+     "p": null
+    },
+    {
+     "s": "IGNITE",
+     "p": null
+    },
+    {
+     "s": "KRG",
+     "p": null
+    },
+    {
+     "s": "AI_aimer",
+     "p": null
+    },
+    {
+     "s": "tnpktru",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "SUPERTAMUTAMUMEN",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "AstraNova",
+     "p": null
+    },
+    {
+     "s": "sasanqua",
+     "p": null
+    },
+    {
+     "s": "GROWGaming",
+     "p": null
+    },
+    {
+     "s": "KINETIC",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "DeltanGaming",
+     "p": null
+    },
+    {
+     "s": "No lie if",
+     "p": null
+    },
+    {
+     "s": "TERAHORNS with B",
+     "p": null
+    },
+    {
+     "s": "REFTCOMPUTER",
+     "p": null
+    },
+    {
+     "s": "Poppy Playtime",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1790478000,
+   "end": 1790487000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_3/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "team UNK",
+     "p": null
+    },
+    {
+     "s": "HananasiDansikai",
+     "p": null
+    },
+    {
+     "s": "iAM",
+     "p": null
+    },
+    {
+     "s": "!AUUUUUU!YUTA!",
+     "p": null
+    },
+    {
+     "s": "Sandevistan",
+     "p": null
+    },
+    {
+     "s": "team tomodachi",
+     "p": null
+    },
+    {
+     "s": "kankoku-reimen",
+     "p": null
+    },
+    {
+     "s": "YOKOYAMA",
+     "p": null
+    },
+    {
+     "s": "NOT USE AI",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "RechargeMyShield",
+     "p": null
+    },
+    {
+     "s": "buhibuhi company",
+     "p": null
+    },
+    {
+     "s": "TRIANGLE",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "AVALON G-shop",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "ChaMMeleon",
+     "p": null
+    },
+    {
+     "s": "NO PLAN",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1790478000,
+   "end": 1790487000,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_3/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "NO IGL NO BRAIN",
+     "p": null
+    },
+    {
+     "s": "K2-CLAN",
+     "p": null
+    },
+    {
+     "s": "Nova E-sports",
+     "p": null
+    },
+    {
+     "s": "Nemophila",
+     "p": null
+    },
+    {
+     "s": "sus4Gaming",
+     "p": null
+    },
+    {
+     "s": "The Punisher",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "JNJ core",
+     "p": null
+    },
+    {
+     "s": "kerokeroparadise",
+     "p": null
+    },
+    {
+     "s": "1D100",
+     "p": null
+    },
+    {
+     "s": "CaramelPofin",
+     "p": null
+    },
+    {
+     "s": "ORCHID",
+     "p": null
+    },
+    {
+     "s": "SALAD HOPE",
+     "p": null
+    },
+    {
+     "s": "Ho-Kago Tea Time",
+     "p": null
+    },
+    {
+     "s": "SukiSukiDream",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "zako63",
+     "p": null
+    },
+    {
+     "s": "MIIL GAMING",
+     "p": null
+    },
+    {
+     "s": "USAGI",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1790488800,
+   "end": 1790499600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_3/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "IGNITE",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "team tomson",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "Poppy Playtime",
+     "p": null
+    },
+    {
+     "s": "GROWGaming",
+     "p": null
+    },
+    {
+     "s": "Billimillion",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "MILKCHOCOLATE",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "sasanqua",
+     "p": null
+    },
+    {
+     "s": "NRCJapan",
+     "p": null
+    },
+    {
+     "s": "AstraNova",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "Lunatic Moon",
+     "p": null
+    },
+    {
+     "s": "tnpktru",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1790488800,
+   "end": 1790499600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_3/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "buhibuhi company",
+     "p": null
+    },
+    {
+     "s": "The Punisher",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "team tomodachi",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "1D100",
+     "p": null
+    },
+    {
+     "s": "team UNK",
+     "p": null
+    },
+    {
+     "s": "AVALON G-shop",
+     "p": null
+    },
+    {
+     "s": "BLUE BEES",
+     "p": null
+    },
+    {
+     "s": "Nova E-sports",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "SALAD HOPE",
+     "p": null
+    },
+    {
+     "s": "zako63",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "NO IGL NO BRAIN",
+     "p": null
+    },
+    {
+     "s": "MIIL GAMING",
+     "p": null
+    },
+    {
+     "s": "iAM",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1790586000,
+   "end": 1790596800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_3/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "iAM",
+     "p": null
+    },
+    {
+     "s": "buhibuhi company",
+     "p": null
+    },
+    {
+     "s": "team tomodachi",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "zako63",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "1D100",
+     "p": null
+    },
+    {
+     "s": "AstraNova",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "GROWGaming",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "The Punisher",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/1=up,2-20=down/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1791687600,
+   "end": 1791696600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_4/APAC_North",
+   "stage": "Quarterfinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "ASNA",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "Shin NEET CLUB",
+     "p": null
+    },
+    {
+     "s": "MIIL GAMING",
+     "p": null
+    },
+    {
+     "s": "sasanqua",
+     "p": null
+    },
+    {
+     "s": "kankoku-reimen",
+     "p": null
+    },
+    {
+     "s": "ArcoBaleNo",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "Lunetta",
+     "p": null
+    },
+    {
+     "s": "SukiSukiDream",
+     "p": null
+    },
+    {
+     "s": "NZ benisasoritai",
+     "p": null
+    },
+    {
+     "s": "ChaMMeleon",
+     "p": null
+    },
+    {
+     "s": "EGJP Gaming",
+     "p": null
+    },
+    {
+     "s": "ontmegg",
+     "p": null
+    },
+    {
+     "s": "GUNSO",
+     "p": null
+    },
+    {
+     "s": "AstraNova",
+     "p": null
+    },
+    {
+     "s": "souwa company",
+     "p": null
+    },
+    {
+     "s": "Billimillion",
+     "p": null
+    },
+    {
+     "s": "Cozy Little Walk",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1791687600,
+   "end": 1791696600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_4/APAC_North",
+   "stage": "Quarterfinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "mani45 japan",
+     "p": null
+    },
+    {
+     "s": "TERAHORNS Mix",
+     "p": null
+    },
+    {
+     "s": "No lie if",
+     "p": null
+    },
+    {
+     "s": "FMZenith",
+     "p": null
+    },
+    {
+     "s": "PLUSULTRA",
+     "p": null
+    },
+    {
+     "s": "NekoDorillBro",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "GROWGaming",
+     "p": null
+    },
+    {
+     "s": "LUMINOUS NEO",
+     "p": null
+    },
+    {
+     "s": "Vandalize",
+     "p": null
+    },
+    {
+     "s": "Luckytrigger",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "kerokeroparadise",
+     "p": null
+    },
+    {
+     "s": "Si6samety",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    },
+    {
+     "s": "DeltanGaming",
+     "p": null
+    },
+    {
+     "s": "HananasiDansikai",
+     "p": null
+    },
+    {
+     "s": "!AUUUUUU!YUTA!",
+     "p": null
+    },
+    {
+     "s": "iAM",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1791687600,
+   "end": 1791696600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_4/APAC_North",
+   "stage": "Quarterfinals（ロビー3）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "tnpktru",
+     "p": null
+    },
+    {
+     "s": "Crazy Mason",
+     "p": null
+    },
+    {
+     "s": "AMORIS",
+     "p": null
+    },
+    {
+     "s": "BENDEL",
+     "p": null
+    },
+    {
+     "s": "Trident IGL",
+     "p": null
+    },
+    {
+     "s": "REFTCOMPUTER",
+     "p": null
+    },
+    {
+     "s": "ORETATI",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "No Legacy",
+     "p": null
+    },
+    {
+     "s": "StarGazer",
+     "p": null
+    },
+    {
+     "s": "Death Children",
+     "p": null
+    },
+    {
+     "s": "buhibuhi company",
+     "p": null
+    },
+    {
+     "s": "mountain sheep",
+     "p": null
+    },
+    {
+     "s": "zako63",
+     "p": null
+    },
+    {
+     "s": "PALWorld",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "Ascended",
+     "p": null
+    },
+    {
+     "s": "miffys",
+     "p": null
+    },
+    {
+     "s": "team tomodachi",
+     "p": 10
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1791687600,
+   "end": 1791696600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_4/APAC_North",
+   "stage": "Quarterfinals（ロビー4）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "NRCJapan",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "AI_aimer",
+     "p": null
+    },
+    {
+     "s": "momon:GA!",
+     "p": null
+    },
+    {
+     "s": "THE GOONz",
+     "p": null
+    },
+    {
+     "s": "Poppy Playtime",
+     "p": null
+    },
+    {
+     "s": "TRIDENT neo",
+     "p": null
+    },
+    {
+     "s": "Nemophila",
+     "p": null
+    },
+    {
+     "s": "TAIYAKI",
+     "p": null
+    },
+    {
+     "s": "NG",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "Team Noob",
+     "p": null
+    },
+    {
+     "s": "team KAI UNK",
+     "p": null
+    },
+    {
+     "s": "HeavensDohya---W",
+     "p": null
+    },
+    {
+     "s": "Busters",
+     "p": null
+    },
+    {
+     "s": "MAMANIYOROSIKU",
+     "p": null
+    },
+    {
+     "s": "CAELI LUX",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1791698400,
+   "end": 1791709200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_4/APAC_North",
+   "stage": "Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "!AUUUUUU!YUTA!",
+     "p": null
+    },
+    {
+     "s": "mani45 japan",
+     "p": null
+    },
+    {
+     "s": "SukiSukiDream",
+     "p": null
+    },
+    {
+     "s": "TriHAM",
+     "p": null
+    },
+    {
+     "s": "EGJP Gaming",
+     "p": null
+    },
+    {
+     "s": "iAM",
+     "p": null
+    },
+    {
+     "s": "ontmegg",
+     "p": null
+    },
+    {
+     "s": "Billimillion",
+     "p": null
+    },
+    {
+     "s": "sasanqua",
+     "p": null
+    },
+    {
+     "s": "Always",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "GROWGaming",
+     "p": null
+    },
+    {
+     "s": "Shin NEET CLUB",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "AstraNova",
+     "p": null
+    },
+    {
+     "s": "HananasiDansikai",
+     "p": null
+    },
+    {
+     "s": "FMZenith",
+     "p": null
+    },
+    {
+     "s": "OZE",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1791698400,
+   "end": 1791709200,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_4/APAC_North",
+   "stage": "Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "NRCJapan",
+     "p": null
+    },
+    {
+     "s": "Busters",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "team tomodachi",
+     "p": null
+    },
+    {
+     "s": "AI_aimer",
+     "p": null
+    },
+    {
+     "s": "tnpktru",
+     "p": null
+    },
+    {
+     "s": "NOZEL KAKUMEIGUN",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "REFTCOMPUTER",
+     "p": null
+    },
+    {
+     "s": "NG",
+     "p": null
+    },
+    {
+     "s": "Laugh Tale",
+     "p": null
+    },
+    {
+     "s": "buhibuhi company",
+     "p": null
+    },
+    {
+     "s": "AMORIS",
+     "p": null
+    },
+    {
+     "s": "Death Children",
+     "p": null
+    },
+    {
+     "s": "StarGazer",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "TRIDENT neo",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1791795600,
+   "end": 1791806400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Split_2/Challenger_Circuit_4/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "team tomodachi",
+     "p": null
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": null
+    },
+    {
+     "s": "waked",
+     "p": null
+    },
+    {
+     "s": "0nionz",
+     "p": null
+    },
+    {
+     "s": "mani45 japan",
+     "p": null
+    },
+    {
+     "s": "GROWGaming",
+     "p": null
+    },
+    {
+     "s": "TIR GAMING",
+     "p": null
+    },
+    {
+     "s": "JYASHIN",
+     "p": null
+    },
+    {
+     "s": "AstraNova",
+     "p": null
+    },
+    {
+     "s": "ontmegg",
+     "p": null
+    },
+    {
+     "s": "Cuticle",
+     "p": null
+    },
+    {
+     "s": "SOTEN",
+     "p": null
+    },
+    {
+     "s": "!AUUUUUU!YUTA!",
+     "p": null
+    },
+    {
+     "s": "rerereta",
+     "p": null
+    },
+    {
+     "s": "02DemonSlayers",
+     "p": null
+    },
+    {
+     "s": "Death Children",
+     "p": null
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": null
+    },
+    {
+     "s": "NRCJapan",
+     "p": null
+    },
+    {
+     "s": "buhibuhi company",
+     "p": null
+    },
+    {
+     "s": "Shin NEET CLUB",
+     "p": null
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
    "ts": 1794286800,
    "titleId": "lol",
    "eventId": "leagueoflegends:LCP/2027/Promotion",
@@ -8710,6 +22045,546 @@ window.EOSHI.live = {
    ],
    "result": "loss",
    "bo": 5
+  },
+  {
+   "ts": 1795161600,
+   "end": 1795172400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Championship/Last_Chance_Qualifier/APAC_North",
+   "stage": "Upper Bracket Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "4QuattroFormaggi",
+     "p": 3
+    },
+    {
+     "s": "ape-alternative-gaming",
+     "p": 6
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": 2
+    },
+    {
+     "s": "CAC_EST",
+     "p": 9
+    },
+    {
+     "s": "Cuticle",
+     "p": 13
+    },
+    {
+     "s": "FNATIC",
+     "p": 11
+    },
+    {
+     "s": "orb garden jp",
+     "p": 8
+    },
+    {
+     "s": "noEND",
+     "p": 20
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 17
+    },
+    {
+     "s": "NovaCroatia",
+     "p": 19
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 16
+    },
+    {
+     "s": "REGAL RISE JYASHIN",
+     "p": 14
+    },
+    {
+     "s": "ape-reignite",
+     "p": 5
+    },
+    {
+     "s": "rerereta",
+     "p": 18
+    },
+    {
+     "s": "ape-riddle-one",
+     "p": 1
+    },
+    {
+     "s": "ape-riddle-zero",
+     "p": 4
+    },
+    {
+     "s": "SLEEPY",
+     "p": 10
+    },
+    {
+     "s": "SOTEN",
+     "p": 12
+    },
+    {
+     "s": "VAMOS",
+     "p": 15
+    },
+    {
+     "s": "ape-xect",
+     "p": 7
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795161600,
+   "end": 1795172400,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Championship/Last_Chance_Qualifier/APAC_North",
+   "stage": "Upper Bracket Semifinals（ロビー2）",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "0nionz",
+     "p": 5
+    },
+    {
+     "s": "ETiAS",
+     "p": 15
+    },
+    {
+     "s": "ape-fennel",
+     "p": 17
+    },
+    {
+     "s": "Function Kyoto",
+     "p": 8
+    },
+    {
+     "s": "GROWGaming",
+     "p": 12
+    },
+    {
+     "s": "iAM",
+     "p": 13
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 3
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 1
+    },
+    {
+     "s": "ape-meteor",
+     "p": 11
+    },
+    {
+     "s": "ape-realize",
+     "p": 10
+    },
+    {
+     "s": "ape-rrx",
+     "p": 2
+    },
+    {
+     "s": "Salmon and SANMA",
+     "p": 19
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": 16
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": 14
+    },
+    {
+     "s": "Soleil Gaming",
+     "p": 20
+    },
+    {
+     "s": "ape-syrale",
+     "p": 18
+    },
+    {
+     "s": "ape-tie",
+     "p": 9
+    },
+    {
+     "s": "TIR GAMING",
+     "p": 6
+    },
+    {
+     "s": "UNFAZED",
+     "p": 7
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": 4
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795230000,
+   "end": 1795240800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Championship/Last_Chance_Qualifier/APAC_North",
+   "stage": "Upper Bracket Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "0nionz",
+     "p": 18
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": 11
+    },
+    {
+     "s": "ape-alternative-gaming",
+     "p": 9
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": 14
+    },
+    {
+     "s": "CAC_EST",
+     "p": 13
+    },
+    {
+     "s": "Function Kyoto",
+     "p": 2
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 4
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 7
+    },
+    {
+     "s": "ORB GARDEN jp",
+     "p": 16
+    },
+    {
+     "s": "ape-realize",
+     "p": 12
+    },
+    {
+     "s": "ape-reignite",
+     "p": 17
+    },
+    {
+     "s": "ape-riddle-one",
+     "p": 6
+    },
+    {
+     "s": "ape-riddle-zero",
+     "p": 1
+    },
+    {
+     "s": "ape-rrx",
+     "p": 8
+    },
+    {
+     "s": "SLEEPY",
+     "p": 3
+    },
+    {
+     "s": "ape-tie",
+     "p": 15
+    },
+    {
+     "s": "TIR GAMING",
+     "p": 19
+    },
+    {
+     "s": "UNFAZED",
+     "p": 10
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": 5
+    },
+    {
+     "s": "ape-xect",
+     "p": 20
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795230000,
+   "end": 1795240800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Championship/Last_Chance_Qualifier/APAC_North",
+   "stage": "Lower Bracket Semifinals",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "Cuticle",
+     "p": 17
+    },
+    {
+     "s": "ETiAS",
+     "p": 14
+    },
+    {
+     "s": "ape-fennel",
+     "p": 6
+    },
+    {
+     "s": "FNATIC",
+     "p": 18
+    },
+    {
+     "s": "GROW Gaming",
+     "p": 11
+    },
+    {
+     "s": "GUNSO",
+     "p": 10
+    },
+    {
+     "s": "iAM",
+     "p": 2
+    },
+    {
+     "s": "ape-meteor",
+     "p": 7
+    },
+    {
+     "s": "noEND",
+     "p": 20
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 8
+    },
+    {
+     "s": "NovaCroatia",
+     "p": 13
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 5
+    },
+    {
+     "s": "REGAL RISE JYASHIN",
+     "p": 15
+    },
+    {
+     "s": "rerereta",
+     "p": 19
+    },
+    {
+     "s": "Salmon and SANMA",
+     "p": 3
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": 1
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": 9
+    },
+    {
+     "s": "SOTEN",
+     "p": 12
+    },
+    {
+     "s": "ape-syrale",
+     "p": 4
+    },
+    {
+     "s": "VAMOS",
+     "p": 16
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795248000,
+   "end": 1795258800,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Championship/Last_Chance_Qualifier/APAC_North",
+   "stage": "Lower Bracket Final",
+   "br": true,
+   "maps": 6,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "0nionz",
+     "p": 8
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": 10
+    },
+    {
+     "s": "ape-black-sheeps",
+     "p": 11
+    },
+    {
+     "s": "CAC_EST",
+     "p": 6
+    },
+    {
+     "s": "ape-fennel",
+     "p": 2
+    },
+    {
+     "s": "GUNSO",
+     "p": 19
+    },
+    {
+     "s": "iAM",
+     "p": 9
+    },
+    {
+     "s": "ape-meteor",
+     "p": 12
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 1
+    },
+    {
+     "s": "ORB GARDEN jp",
+     "p": 7
+    },
+    {
+     "s": "ape-realize",
+     "p": 14
+    },
+    {
+     "s": "ape-red-rams",
+     "p": 15
+    },
+    {
+     "s": "ape-reignite",
+     "p": 4
+    },
+    {
+     "s": "Salmon and SANMA",
+     "p": 3
+    },
+    {
+     "s": "SBI e-Sports",
+     "p": 16
+    },
+    {
+     "s": "SchweinRequiem",
+     "p": 13
+    },
+    {
+     "s": "ape-syrale",
+     "p": 5
+    },
+    {
+     "s": "ape-tie",
+     "p": 17
+    },
+    {
+     "s": "TIR GAMING",
+     "p": 20
+    },
+    {
+     "s": "ape-xect",
+     "p": 18
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
+   "vods": [],
+   "jpEvent": true
   },
   {
    "ts": 1795323600,
@@ -10260,6 +24135,114 @@ window.EOSHI.live = {
    "result": "loss",
    "bo": 3,
    "streams": [],
+   "vods": [],
+   "jpEvent": true
+  },
+  {
+   "ts": 1795334400,
+   "end": 1795350600,
+   "titleId": "apex",
+   "eventId": "apexlegends:Apex_Legends_Global_Series/2026/Championship/Last_Chance_Qualifier/APAC_North",
+   "stage": "Grand Final",
+   "br": true,
+   "maps": 9,
+   "finished": true,
+   "lobby": [
+    {
+     "s": "0nionz",
+     "p": 16
+    },
+    {
+     "s": "4QuattroFormaggi",
+     "p": 13
+    },
+    {
+     "s": "ape-alternative-gaming",
+     "p": 2
+    },
+    {
+     "s": "CAC_EST",
+     "p": 20
+    },
+    {
+     "s": "ape-fennel",
+     "p": 5
+    },
+    {
+     "s": "Function Kyoto",
+     "p": 11
+    },
+    {
+     "s": "iAM",
+     "p": 7
+    },
+    {
+     "s": "ape-kinotrope-gaming",
+     "p": 12
+    },
+    {
+     "s": "ape-lawsonticketxone",
+     "p": 4
+    },
+    {
+     "s": "ape-noez-foxx",
+     "p": 1
+    },
+    {
+     "s": "ORB GARDEN jp",
+     "p": 19
+    },
+    {
+     "s": "ape-reignite",
+     "p": 10
+    },
+    {
+     "s": "ape-riddle-one",
+     "p": 6
+    },
+    {
+     "s": "ape-riddle-zero",
+     "p": 3
+    },
+    {
+     "s": "ape-rrx",
+     "p": 15
+    },
+    {
+     "s": "Salmon and SANMA",
+     "p": 8
+    },
+    {
+     "s": "SLEEPY",
+     "p": 17
+    },
+    {
+     "s": "ape-syrale",
+     "p": 18
+    },
+    {
+     "s": "UNFAZED",
+     "p": 9
+    },
+    {
+     "s": "UNLIMIT ACADEMY",
+     "p": 14
+    }
+   ],
+   "a": null,
+   "b": null,
+   "score": null,
+   "result": null,
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/playapex"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UC87gHNI4LrmVhke9IE7VDOA/live"
+    }
+   ],
    "vods": [],
    "jpEvent": true
   },

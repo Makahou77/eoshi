@@ -79,7 +79,10 @@
       return {
         id: "m" + i, start: new Date(m.ts * 1000), titleId: m.titleId, eventId: m.eventId,
         stage: m.stage, a: side(m.a), b: side(m.b), bo: m.bo || null, score: m.score, result: m.result, tier: m.tier, type: m.type,
-        streams: m.streams || [], vods: m.vods || [], jpEvent: !!m.jpEvent
+        streams: m.streams || [], vods: m.vods || [], jpEvent: !!m.jpEvent,
+        // バトロワ：1ロビーに20チーム。lobby = [{ s: チーム, p: 順位 }]
+        br: !!m.br, maps: m.maps || null, end: m.end ? new Date(m.end * 1000) : null, finished: !!m.finished,
+        lobby: m.br ? (m.lobby || []).map(function (o) { return { s: side(o.s), p: o.p }; }) : null
       };
     });
   };

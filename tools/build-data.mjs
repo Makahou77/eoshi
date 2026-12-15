@@ -7,6 +7,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseHtml, wikitextMany, prefix, stats } from "./lp.mjs";
 import { parseBracketMatches } from "./brackets.mjs";
+import { parseBrMatches } from "./br.mjs";
 
 // どれくらい古くてよいか（秒）。試合は毎時、ロスター・大会情報は数時間おき
 // 手元での試し実行は EOSHI_AGE_SCALE=100 などで古いキャッシュを使い回せる
@@ -175,6 +176,18 @@ const teamEntries = Object.entries(LINEUP.teams);
 for (const [n, [id, t]] of teamEntries.entries()) {
   const wiki = TITLE[t.title].wiki;
   log(`[${n + 1}/${teamEntries.length}] ${wiki}/${t.page}`);
+  if (TITLE[t.title].br) {
+    // バトロワ：チームページは読まない（試合はロビーから、メンバーはリーグの参加者欄から）
+    teamsOut[id] = { id, titleId: t.title, name: t.page.replace(/_/g, " "), short: t.short, color: t.color, lpPage: t.page };
+    const srcs = Object.values(LINEUP.seasons).flatMap((s) => s.leagues).filter((lg) => lg.title === t.title && lg.teams.includes(id)).flatMap((lg) => lg.sources || []);
+    const got = srcs.length ? await wikitextMany(wiki, srcs, AGE.leagues) : {};
+    let mem = [];
+    for (const sp of srcs) { mem = membersOf(got[sp]?.text || "", teamsOut[id].name); if (mem.length) break; }
+    const FLAG = { jp: "Japan", kr: "South Korea", tw: "Taiwan", cn: "China", hk: "Hong Kong", ph: "Philippines", th: "Thailand", vn: "Vietnam", us: "United States" };
+    for (const p of mem) playersOut.push({ id: t.title + "-" + p.handle.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), teamId: id, handle: p.handle, name: null, role: null, flag: p.flag ? FLAG[p.flag] || p.flag : null, captain: false, joinDate: null, lpPage: p.handle, history: [], devices: [], settings: [], changes: [] });
+    log(`   members ${mem.length}`);
+    continue;
+  }
   const overview = await parseHtml(wiki, t.page, AGE.roster);
   // VALORANT 等は /Matches、LoL は /Played_Matches
   const matchesHtml = (await parseHtml(wiki, t.page + "/Matches", AGE.matches)) || (await parseHtml(wiki, t.page + "/Played_Matches", AGE.matches));
@@ -225,9 +238,20 @@ const amateurs = {};      // アマチュア（チームページのないチー
 const bracketRaw = [];
 const pageWikitext = {};  // 大会ページ → wikitext（参加者・配信の読み取り用）
 // "watchEvents" は日本の大会ではないが日本チームが出る大会（VCT Pacific など）。日本チームの試合だけ使う（Bo・配信のため）
+const brRaw = [];
+// "japanEventSearch": { "apex": { "prefix": "…/2026/", "match": "/APAC North$" } } … 前方一致で大会を探して japanEvents に足す
+for (const s of Object.values(LINEUP.seasons)) {
+  for (const [titleId, q] of Object.entries(s.japanEventSearch || {})) {
+    const found = (await prefix(TITLE[titleId].wiki, q.prefix, 500, AGE.leagues)).filter((p) => new RegExp(q.match).test(p));
+    s.japanEvents = s.japanEvents || {};
+    s.japanEvents[titleId] = [...new Set([...(s.japanEvents[titleId] || []), ...found])];
+    log(`   ${titleId} の日本向け大会: ${found.length}件`);
+  }
+}
 for (const s of Object.values(LINEUP.seasons)) {
   for (const [titleId, roots, jpOnly] of [...Object.entries(s.japanEvents || {}).map(([k, v]) => [k, v, false]), ...Object.entries(s.watchEvents || {}).map(([k, v]) => [k, v, true])]) {
     const wiki = TITLE[titleId].wiki;
+    const br = !!TITLE[titleId].br;
     for (const root of roots) {
       // 日本以外の大会は本体ページだけ（地域予選などの下位ページは見ない）
       const subs = jpOnly ? [] : (await prefix(wiki, root + "/", 300, AGE.leagues)).filter((p) => !/\/(Statistics|Player Stats|Champion Stats)$/i.test(p));
@@ -244,6 +268,21 @@ for (const s of Object.values(LINEUP.seasons)) {
         for (let q = p; !ib.hasInfobox && q.includes("/") && q !== root; ) { q = q.slice(0, q.lastIndexOf("/")); ib = infobox(wt[q]?.text || (q === root ? rootWt : "")); }
         // 終わって数日たった大会は週1回、それ以外は毎時取り直す
         const done = ib.edate && ib.edate < daysAgo(2);
+        if (br) {
+          // バトロワは wikitext にロビーの試合がそのまま書いてある（描画済み HTML は不要）
+          const bms = parseBrMatches(w.text);
+          if (!bms.length) continue;
+          const sub = p === root ? "" : p.slice(root.length + 1).replace(/_/g, " ");
+          for (const m of bms) {
+            const streams = [];
+            const tw = m.twitch || ib.twitch, yt = m.youtube || ib.youtube;
+            if (tw && !/\s/.test(tw.trim())) streams.push({ label: "Twitch", url: "https://www.twitch.tv/" + tw.trim() }); // 空白入りの表記はチャンネル名が分からないので出さない
+            if (yt) streams.push({ label: "YouTube", url: /^https?:/.test(yt) ? yt : "https://www.youtube.com/" + yt.split(/[|\s]/)[0] + "/live" });
+            brRaw.push({ wiki, titleId, root, evPage: root.replace(/ /g, "_"), jpOnly, sub, ...m, streams });
+          }
+          log(`   lobby ${p}: ${bms.length}試合`);
+          continue;
+        }
         const html = await parseHtml(wiki, p, done ? 7 * 86400 : AGE.matches);
         if (!html) continue;
         // 「〜/Results」は親（予選の概要ページ）にまとめる
@@ -270,7 +309,7 @@ function sideId(o, x) {
   if (!o.name) return "TBD";
   const k = knownId(o, x);
   if (k) return k;
-  if (x.jpOnly) return o.name;
+  if (x.jpOnly || x.br) return o.name;
   const id = "am-" + x.titleId.slice(0, 3) + "-" + slug(o.name);
   const a = amateurs[id] || (amateurs[id] = { id, titleId: x.titleId, name: o.name, short: o.short, lpPage: o.page, roots: new Set(), main: false });
   a.roots.add(x.root);
@@ -340,11 +379,26 @@ for (const m of rawMatches.sort((a, b) => a.ts - b.ts)) {
   log(`bracket: 追加 ${added} / まとめ ${merged} / アマチュア ${Object.keys(amateurs).length}チーム`);
 }
 
+// バトロワのロビーの試合を足す（日本チームが1つでも入っているロビー）
+{
+  let n = 0;
+  for (const x of brRaw) {
+    const lobby = x.lobby.map((o) => ({ s: sideId(o, { ...x, br: true }), p: o.placement }));
+    if (x.jpOnly && !lobby.some((o) => teamsOut[o.s])) continue; // 海外大会は日本チームのいるロビーだけ
+    matches.push({ ts: x.ts, end: x.end, titleId: x.titleId, eventId: x.wiki + ":" + x.evPage, stage: x.header || x.sub || null,
+      br: true, maps: x.maps, finished: x.finished, lobby, a: null, b: null, score: null, result: null, streams: x.streams, vods: [], jpEvent: !x.jpOnly });
+    n++;
+  }
+  matches.sort((p, q) => p.ts - q.ts);
+  log(`lobby: ${n}試合`);
+}
+
 // 大会：試合に出てくる大会＋これからの大会の Infobox をまとめて取る
 const evPages = {};
 for (const m of rawMatches) if (m.tourPage) (evPages[m.wiki] = evPages[m.wiki] || new Set()).add(m.tourPage);
 for (const u of upcomingTours) (evPages[u.wiki] = evPages[u.wiki] || new Set()).add(u.page);
 for (const x of bracketMatches) (evPages[x.wiki] = evPages[x.wiki] || new Set()).add(x.evPage);
+for (const x of brRaw) (evPages[x.wiki] = evPages[x.wiki] || new Set()).add(x.evPage);
 const events = {};
 for (const [wiki, set] of Object.entries(evPages)) {
   const titles = [...set].map((p) => p.replace(/_/g, " "));

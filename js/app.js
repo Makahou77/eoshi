@@ -23,19 +23,21 @@
     .map(function (p) { return Object.assign({ overseas: true, history: [], devices: [], settings: [], changes: [] }, p); });
   var PLAYERS = index(SEASON.players.concat(OVERSEAS));
   var EVENTS = index(window.EOSHI.events || []);
+  var FOCUS = null; // いま開いているチームページ（ロビー表示で優先する）
 
   var OVERSEAS_TEAMS = {};
   OVERSEAS.forEach(function (p) { (OVERSEAS_TEAMS[p.teamName] = OVERSEAS_TEAMS[p.teamName] || []).push(p); });
 
   function isJp(side) { return !!TEAMS[side]; }
-  function involvesJapan(m) { return m.jpEvent || isJp(m.a) || isJp(m.b) || !!OVERSEAS_TEAMS[m.a] || !!OVERSEAS_TEAMS[m.b]; }
+  function lobbyJp(m) { return (m.lobby || []).filter(function (o) { return isJp(o.s); }); }
+  function involvesJapan(m) { if (m.br) return m.jpEvent || lobbyJp(m).length > 0; return m.jpEvent || isJp(m.a) || isJp(m.b) || !!OVERSEAS_TEAMS[m.a] || !!OVERSEAS_TEAMS[m.b]; }
 
   // 表示はすべて日本時間：内部の日付を「JSTの壁時計」に寄せて扱う
   function J(d) { return new Date(d.getTime() + (d.getTimezoneOffset() + 540) * 60000); }
   function ymd(s) { var p = (s || "").split("-"); return p.length === 3 ? new Date(+p[0], +p[1] - 1, +p[2]) : null; }
   var NOW = J(new Date());
   var ALL = (window.EOSHI.buildMatches ? window.EOSHI.buildMatches(new Date()) : [])
-    .map(function (m) { m.start = J(m.start); return m; })
+    .map(function (m) { m.start = J(m.start); if (m.end) m.end = J(m.end); return m; })
     .filter(function (m) { return !!TITLES[m.titleId]; })
     .sort(function (x, y) { return x.start - y.start; });
   // 日本勢が出る試合だけ表示
@@ -71,7 +73,7 @@
     });
     return ids;
   }
-  function isOshiMatch(m) { var ids = oshiTeamIds(); return ids.indexOf(m.a) >= 0 || ids.indexOf(m.b) >= 0; }
+  function isOshiMatch(m) { var ids = oshiTeamIds(); if (m.br) return (m.lobby || []).some(function (o) { return ids.indexOf(o.s) >= 0; }); return ids.indexOf(m.a) >= 0 || ids.indexOf(m.b) >= 0; }
 
   // ---------- ユーティリティ ----------
   function h(s) {
@@ -96,9 +98,15 @@
     return CFG.source.baseUrl + (t ? t.lpWiki : "") + "/" + encodeURIComponent(page).replace(/%2F/g, "/");
   }
   function titleOk(titleId) { return state.title === "all" || state.title === titleId; }
-  function sideOf(m, key) { return m.a === key ? 0 : m.b === key ? 1 : -1; }
+  function sideOf(m, key) { if (m.br) return (m.lobby || []).some(function (o) { return o.s === key; }) ? 2 : -1; return m.a === key ? 0 : m.b === key ? 1 : -1; }
 
   function status(m) {
+    if (m.br) {
+      // バトロワは最後のマップの開始＋30分まで LIVE
+      if (NOW < m.start) return "upcoming";
+      if (m.end ? NOW < m.end : !m.finished) return "live";
+      return "finished";
+    }
     if (m.result || m.score) return NOW < m.start ? "upcoming" : "finished";
     var dur = (m.bo || 3) * 50 * 60 * 1000;
     if (NOW < m.start) return "upcoming";
@@ -115,7 +123,7 @@
     var last = ymd(ev.edate) || (ms.length && ms[ms.length - 1].start) || first;
     var st = !first ? "upcoming" : NOW < first ? "upcoming" : NOW >= addDays(last, 1) ? "finished" : "ongoing";
     var jpTeams = (ev.upcoming || []).filter(isJp);
-    jp.forEach(function (m) { [m.a, m.b].forEach(function (s) { if (isJp(s) && jpTeams.indexOf(s) < 0) jpTeams.push(s); }); });
+    jp.forEach(function (m) { (m.br ? (m.lobby || []).map(function (o) { return o.s; }) : [m.a, m.b]).forEach(function (s) { if (isJp(s) && jpTeams.indexOf(s) < 0) jpTeams.push(s); }); });
     return { ev: ev, matches: jp, state: st, first: first, last: last, jpTeams: jpTeams };
   }
   function eventsFor(titleId) {
@@ -161,10 +169,33 @@
           '<div class="meta"><span class="tag ' + h(m.titleId) + '">' + h(t.short) + "</span>" +
             (opts.hideEvent ? "" : evName) + (m.stage ? (opts.hideEvent ? "" : " ・ ") + h(m.stage) : "") + (m.type ? " ・ " + h(m.type === "Offline" ? "オフライン" : m.type === "Online" ? "オンライン" : m.type) : "") +
             (m.note ? ' <span class="tag note">' + h(m.note) + "</span>" : "") + "</div>" +
-          '<div class="versus">' + sideHtml(m.a, false, aWin) + '<div class="mid">' + scoreHtml + (m.bo ? '<span class="bo">Bo' + h(m.bo) + "</span>" : "") + "</div>" + sideHtml(m.b, true, bWin) + "</div>" + watchRow(m, st) +
+          (m.br ? lobbyHtml(m, st) : '<div class="versus">' + sideHtml(m.a, false, aWin) + '<div class="mid">' + scoreHtml + (m.bo ? '<span class="bo">Bo' + h(m.bo) + "</span>" : "") + "</div>" + sideHtml(m.b, true, bWin) + "</div>") + watchRow(m, st) +
         "</div>" +
       "</article>"
     );
+  }
+  // バトロワのロビー：日本チームを並べ、終わったら順位を出す
+  function lobbyHtml(m, st) {
+    var jp = lobbyJp(m).slice();
+    var ids = oshiTeamIds();
+    if (st === "finished") jp.sort(function (x, y) { return (x.p || 99) - (y.p || 99); });
+    // 多いときは、推し・このページのチーム・上位を優先して8チームまで
+    var MAX = 8;
+    if (jp.length > MAX) {
+      var pri = jp.filter(function (o) { return o.s === FOCUS || ids.indexOf(o.s) >= 0; });
+      var keep = pri.concat(jp.filter(function (o) { return pri.indexOf(o) < 0; }).slice(0, Math.max(0, MAX - pri.length)));
+      jp = jp.filter(function (o) { return keep.indexOf(o) >= 0; });
+    }
+    var rest = (m.lobby || []).length - jp.length;
+    var chips = jp.map(function (o) {
+      var t = TEAMS[o.s];
+      return '<a class="lb-team' + (ids.indexOf(o.s) >= 0 || o.s === FOCUS ? " oshi" : "") + '" href="#/team/' + h(t.id) + '">' + crest(o.s) + '<span class="nm">' + h(t.name) + "</span>" +
+        (st === "finished" && o.p ? '<span class="pl' + (o.p <= 3 ? " top" : "") + '">' + o.p + "位</span>" : "") + "</a>";
+    }).join("");
+    return '<div class="lobby"><div class="lb-head"><span class="lb-kind">BATTLE ROYALE</span>' +
+      ((m.lobby || []).length ? h((m.lobby || []).length) + "チーム" : "") + (m.maps ? " ・ " + h(m.maps) + "マップ" : "") +
+      (m.end ? " ・ 〜" + hm(m.end) : "") + "</div>" +
+      '<div class="lb-teams">' + (chips || '<span class="muted">日本チームは未定</span>') + (rest > 0 && jp.length ? '<span class="lb-rest">ほか' + rest + "チーム</span>" : "") + "</div></div>";
   }
   // 見る場所：試合ごとの配信 → なければ大会の配信。終わった試合はアーカイブ
   function watchLinks(m) {
@@ -283,7 +314,7 @@
   }
 
   // 日本チームも配信も絡まない予選の試合（アマチュア同士）は、大会ごとに件数だけまとめる
-  function isMinor(m) { return m.jpEvent && !isJp(m.a) && !isJp(m.b) && !watchLinks(m).length; }
+  function isMinor(m) { return m.jpEvent && (m.br ? !lobbyJp(m).length : !isJp(m.a) && !isJp(m.b)) && !watchLinks(m).length; }
   function dayMatches(list) {
     var minor = {};
     var html = list.filter(function (m) { if (!isMinor(m)) return true; (minor[m.eventId] = minor[m.eventId] || []).push(m); return false; })
@@ -439,6 +470,11 @@
   }
 
   // ---------- 画面：チームページ ----------
+  // バトロワ：直近の順位
+  function brRecent(results, id) {
+    var ps = results.map(function (m) { var o = (m.lobby || []).filter(function (x) { return x.s === id; })[0]; return o && o.p; }).filter(Boolean);
+    return ps.length ? '<div class="sub">直近' + ps.length + "試合の順位：" + ps.map(function (p) { return p + "位"; }).join(" ・ ") + "</div>" : "";
+  }
   function viewTeam(id) {
     var t = TEAMS[id];
     if (!t) return notFound("チーム");
@@ -452,13 +488,14 @@
       var s = sideOf(m, id); r[m.score[s] > m.score[1 - s] ? 0 : 1]++; return r;
     }, [0, 0]);
     var hist = (t.history || []);
+    FOCUS = id;
 
     $app.innerHTML =
       '<a class="back" href="#/game/' + h(t.titleId) + '">← ' + h(ti.name) + "</a>" +
       '<section class="hero" style="--c:' + h(t.color) + '">' + crest(id, true) +
         '<div class="info"><h1>' + h(t.name) + '</h1><div class="sub"><span class="tag ' + t.titleId + '">' + h(ti.short) + "</span> " +
         (t.kind === "amateur" ? '<span class="am-badge">チャレンジャー</span> 大会の記録から作ったページです' : h(lg ? lg.name : "") + " ・ " + h(seasonLabel(t.titleId))) + "</div>" +
-        '<div class="sub">直近' + results.length + "試合：" + rec[0] + "勝 " + rec[1] + "敗</div></div>" +
+        (mine.some(function (m) { return m.br; }) ? brRecent(results, id) : '<div class="sub">直近' + results.length + "試合：" + rec[0] + "勝 " + rec[1] + "敗</div>") + "</div>" +
         oshiBtn("teams", id) + "</section>" +
       "<h2>所属選手</h2>" +
       (roster.length ? '<div class="grid">' + roster.map(playerCard).join("") + "</div>" :
@@ -632,6 +669,7 @@
     var r = parts[0] || "week";
     var arg = decodeURIComponent(parts.slice(1).join("/") || "");
     NOW = J(new Date());
+    FOCUS = null;
     renderChrome(r, arg);
     if (r === "week") viewWeek(parseInt(parts[1], 10) || 0);
     else if (r === "game") viewGame(arg);

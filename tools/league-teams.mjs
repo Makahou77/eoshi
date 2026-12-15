@@ -39,13 +39,22 @@ function infoboxTeam(text) {
 
 const PALETTE = ["#22d3ff", "#ff2e88", "#7c5cff", "#ffb020", "#2ee6a6", "#ff6b3d", "#4f8cff", "#e05cff", "#9be22e", "#ff4f6d"];
 function colorFor(s) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return PALETTE[h % PALETTE.length]; }
-function shortFor(name) {
-  const words = name.replace(/[^A-Za-z0-9 ]/g, " ").split(/\s+/).filter((w) => w && !/^(gaming|esports|e-sports|team|club)$/i.test(w));
-  if (!words.length) return name.slice(0, 6);
-  if (words.join(" ").length <= 6) return words.join(" ").toUpperCase();
-  if (words[0].length <= 7) return words[0].toUpperCase();
-  return words.map((w) => w[0]).join("").toUpperCase().slice(0, 4);
+// 略称：短い名前はそのまま、長い名前は1語目か頭文字。同じタイトルでかぶったら2語目の頭文字などを足す
+function shortFor(name, used = new Set()) {
+  const all = name.replace(/[^A-Za-z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
+  const words = all.filter((w) => !/^(gaming|esports|e-sports|team|club)$/i.test(w));
+  const W = words.length ? words : all;
+  const cands = [];
+  if (W.join(" ").length <= 6) cands.push(W.join(" "));
+  if (W[0] && W[0].length <= 8) cands.push(W[0]);
+  if (all.length >= 2) { cands.push(all.map((w) => w[0]).join("")); cands.push(all[0].slice(0, 5) + " " + all[1][0]); }
+  cands.push(W[0] ? W[0].slice(0, 6) : name.slice(0, 6));
+  for (const c of cands.map((c) => c.toUpperCase())) if (c.length >= 2 && !used.has(c)) return c;
+  let n = 2; while (used.has(cands[0].toUpperCase() + n)) n++;
+  return cands[0].toUpperCase() + n;
 }
+
+function usedShort(L, title) { return new Set(Object.values(L.teams).filter((t) => t.title === title && t.short).map((t) => t.short.toUpperCase())); }
 
 export async function resolveLeagues(LINEUP, log = console.error, maxAge) {
   const wikiOf = Object.fromEntries(LINEUP.titles.map((t) => [t.id, t.wiki]));
@@ -82,7 +91,7 @@ export async function resolveLeagues(LINEUP, log = console.error, maxAge) {
         if (!id) {
           const page = tp.title.replace(/ /g, "_");
           id = lg.title.slice(0, 3) + "-" + page.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-          LINEUP.teams[id] = { title: lg.title, page, short: ib.abbr || shortFor(ib.name || tp.title), color: colorFor(page), auto: true };
+          LINEUP.teams[id] = { title: lg.title, page, short: shortFor(ib.abbr && ib.abbr.length >= 2 ? ib.abbr : ib.name || tp.title, usedShort(LINEUP, lg.title)), color: colorFor(page), auto: true };
           byPage[lg.title + "|" + norm(page)] = id;
           log(`  [${sid} ${lg.id}] 新しいチームを自動登録: ${page} → ${id}`);
         }

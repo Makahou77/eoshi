@@ -14,6 +14,14 @@
       "short": "LoL",
       "wiki": "leagueoflegends",
       "color": "#c8aa6e"
+    },
+    {
+      "id": "apex",
+      "name": "Apex Legends",
+      "short": "Apex",
+      "wiki": "apexlegends",
+      "color": "#f0642a",
+      "br": true
     }
   ],
   "teams": {
@@ -118,8 +126,23 @@
             "lgg",
             "newmeta"
           ]
+        },
+        {
+          "id": "algs-pl",
+          "title": "apex",
+          "name": "ALGS Pro League（APAC North）",
+          "sources": [
+            "Apex Legends Global Series/2026/Split 2/Pro League/APAC North"
+          ],
+          "teams": []
         }
-      ]
+      ],
+      "japanEventSearch": {
+        "apex": {
+          "prefix": "Apex Legends Global Series/2026/",
+          "match": "/APAC North$"
+        }
+      }
     },
     "2027": {
       "label": "2027シーズン",
@@ -147,7 +170,7 @@
         {
           "id": "ljl",
           "title": "lol",
-          "name": "LJL",
+          "name": "LJL（ELITE・RISING）",
           "sources": [
             "LJL/2027/Split 1"
           ],
@@ -164,6 +187,16 @@
         "valorant": [
           "VCT/2027/Pacific/Kickoff"
         ]
+      },
+      "japanEventSearch": {
+        "apex": {
+          "prefix": "Apex Legends Global Series/2027/",
+          "match": "/APAC North$"
+        },
+        "lol": {
+          "prefix": "LJL/2027/",
+          "match": "^LJL/2027/Split \\d+$"
+        }
       }
     }
   },
