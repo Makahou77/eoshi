@@ -604,6 +604,9 @@
     if (!inp && !dev && !set) return '<div class="empty">Liquipedia に記載がありません。</div>';
     return inp + dev + set + '<p class="small">' + (p.gearManual ? "手作業で調べて載せています（" + h(p.gearManual === true ? "" : p.gearManual.replace(/-/g, "/") + " 確認") + "）。" : "Liquipedia の選手ページに載っているものです。") + '「時点」は出典の情報がいつのものか（古いことがあります）。</p>';
   }
+  function amazonLink(q) {
+    return "https://www.amazon.co.jp/s?k=" + encodeURIComponent(String(q).replace(/[（(][^）)]*[）)]/g, " ").replace(/\s+/g, " ").trim()) + "&tag=" + encodeURIComponent(CFG.amazonTag);
+  }
   function rakutenLink(q) {
     var u = "https://search.rakuten.co.jp/search/mall/" + encodeURIComponent(String(q).replace(/[（(][^）)]*[）)]/g, " ").replace(/\s+/g, " ").trim()) + "/";
     // 楽天アフィリエイトの管理画面が作るリンクと同じ形（/ichiba/ID/?pc=行き先&link_type=hybrid_url）
@@ -617,13 +620,20 @@
       var d = (p.devices || []).filter(function (x) { return x.type === type; })[0];
       var aff = "";
       // 楽天アフィリエイト：設定（data/config.js の rakutenAffiliateId）があれば、製品名で楽天市場を検索するリンクを付ける
-      if (d && !d.affiliate && CFG.rakutenAffiliateId) d = Object.assign({}, d, { affiliate: { rakuten: rakutenLink(d.product) } });
+      // Amazon アソシエイト：設定（amazonTag）があれば、製品名で Amazon を検索するリンクも付ける
+      if (d && (CFG.rakutenAffiliateId || CFG.amazonTag)) {
+        var af = Object.assign({}, d.affiliate || {});
+        if (!af.rakuten && CFG.rakutenAffiliateId) af.rakuten = rakutenLink(d.product);
+        if (!af.amazon && CFG.amazonTag) af.amazon = amazonLink(d.product);
+        d = Object.assign({}, d, { affiliate: af });
+      }
       // 製品名そのものを楽天のリンクにする（広告なので rel=sponsored と、表の上の PR 表示）。Amazon は別のボタン
       var name = d ? h(d.product) : "";
       if (d && d.affiliate) {
         hasAff = true;
         if (d.affiliate.rakuten) name = '<a class="aff-name" href="' + h(d.affiliate.rakuten) + '" rel="sponsored noopener" target="_blank">' + name + '<span class="aff-shop">楽天</span></a>';
-        if (d.affiliate.amazon) aff = '<div class="aff"><a class="aff-btn" href="' + h(d.affiliate.amazon) + '" rel="sponsored noopener" target="_blank">Amazonで確認</a></div>';
+        if (d.affiliate.amazon) aff = ' <a class="aff-amz" href="' + h(d.affiliate.amazon) + '" rel="sponsored noopener" target="_blank">Amazon</a>';
+        if (!d.affiliate.rakuten && d.affiliate.amazon) { name = '<a class="aff-name" href="' + h(d.affiliate.amazon) + '" rel="sponsored noopener" target="_blank">' + h(d.product) + "</a>"; aff = ""; }
       }
       return "<tr><th>" + h(type) + "</th>" + (d ? "<td>" + name + aff + "</td>" : '<td class="unk">不明</td>') + srcCell(d) + "</tr>";
     }).join("");

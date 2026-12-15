@@ -384,3 +384,5 @@ table.rec td.unk { color: var(--dim); }
 .aff-name { color: inherit; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .35); text-underline-offset: 3px; }
 .aff-name:hover { color: #fff; text-decoration-color: #bf0000; }
 .aff-shop { display: inline-block; margin-left: 6px; padding: 0 5px; font-size: 10px; font-weight: 700; color: #fff; background: #bf0000; vertical-align: 1px; text-decoration: none; }
+.aff-amz { display: inline-block; margin-left: 4px; padding: 0 6px; font-size: 10px; font-weight: 700; color: #111; background: #ff9900; text-decoration: none; vertical-align: 1px; }
+.aff-amz:hover { text-decoration: none; filter: brightness(1.1); }
