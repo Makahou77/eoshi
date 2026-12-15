@@ -5178,6 +5178,110 @@
       "note": "デバイスは GAMING CAT（2026-12-09 更新。後継機に差し替えて載せることがあるサイト）",
       "siteTeam": "REJECT",
       "verifiedAt": "2026-12-15"
+    },
+    "valorant-mrtenzouez": {
+      "source": {
+        "url": "https://better-buy.jp/tenzouez-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-06-27"
+      },
+      "siteGame": "VALORANT",
+      "siteTeam": "MURASH GAMING",
+      "devices": [
+        {
+          "type": "マウス",
+          "product": "VSPO! GEAR 小雀とと マウス"
+        },
+        {
+          "type": "マウスパッド",
+          "product": "VSPO! GEAR 小雀とと"
+        },
+        {
+          "type": "キーボード",
+          "product": "VSPO! GEAR 小雀ととEdition"
+        },
+        {
+          "type": "モニター",
+          "product": "BenQ ZOWIE XL2546K"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "Logicool G PRO X G-PHS-004"
+        }
+      ],
+      "settings": [
+        {
+          "field": "DPI",
+          "value": "400"
+        },
+        {
+          "field": "eDPI",
+          "value": "164"
+        },
+        {
+          "field": "ポーリングレート",
+          "value": "1000Hz"
+        },
+        {
+          "field": "ゲーム内感度",
+          "value": "0.41"
+        },
+        {
+          "field": "ズーム感度",
+          "value": "1"
+        },
+        {
+          "field": "ADS感度",
+          "value": "1"
+        }
+      ],
+      "verifiedAt": "2026-12-15"
+    },
+    "sf6-daigo": {
+      "source": {
+        "url": "https://better-buy.jp/umehara-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-08-19"
+      },
+      "siteGame": "スト6",
+      "siteTeam": "REJECT",
+      "devices": [
+        {
+          "type": "アケコン",
+          "product": "BEAST BOX（ウメハラ選手の公式モデル）"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "HyperX Cloud Earbuds"
+        }
+      ],
+      "settings": [],
+      "verifiedAt": "2026-12-15"
+    },
+    "sf6-itabashi-zangief": {
+      "source": {
+        "url": "https://better-buy.jp/itabashizangief-device/",
+        "label": "Better Buy",
+        "checkedAt": "2026-08-19"
+      },
+      "siteGame": "スト6",
+      "siteTeam": "DetonatioN FocusMe",
+      "devices": [
+        {
+          "type": "アケコン",
+          "product": "ネオ・ガフロコン（ガフロ製）"
+        },
+        {
+          "type": "マウス",
+          "product": "Logicool G PRO G-PPD-002"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "ASTRO Gaming A50"
+        }
+      ],
+      "settings": [],
+      "verifiedAt": "2026-12-15"
     }
   }
 }
