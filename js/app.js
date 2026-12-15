@@ -640,7 +640,7 @@
       }
       return "<tr><th>" + h(type) + "</th>" + (d ? "<td>" + name + aff + "</td>" : '<td class="unk">不明</td>') + srcCell(d) + "</tr>";
     }).join("");
-    return (hasAff ? '<p class="pr">PR：このページの商品リンクには広告（アフィリエイト）を含みます。価格は各ストアでご確認ください。</p>' : "") +
+    return (hasAff ? '<p class="pr">PR：このページの商品リンクには広告（アフィリエイト）を含みます。価格は各ストアでご確認ください。' + (CFG.amazonTag ? '<br>Amazonのアソシエイトとして、e推しsportsは適格販売により収入を得ています。' : "") + '</p>' : "") +
       '<div class="table-wrap"><table class="rec"><thead><tr><th>種別</th><th>製品</th><th>時点</th><th>出典</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
   }
   function settingTable(p, titleId) {

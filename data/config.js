@@ -40,7 +40,7 @@ window.EOSHI_CONFIG = {
   rakutenAffiliateId: "5af41c15.2fc98928.5af41c16.c78f890d",
 
   // Amazon アソシエイトのトラッキングID（xxxxx-22 の形。リンクに入る公開の値）。空ならリンクを出さない
-  amazonTag: "",
+  amazonTag: "makahou-22",
 
   // モック表示中は true（公開時に false）
   sampleMode: true,
