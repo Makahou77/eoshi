@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-16T13:27:26.255Z",
+ "fetchedAt": "2026-12-16T14:42:37.367Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -1486,6 +1486,513 @@ window.EOSHI.live = {
   }
  },
  "players": [
+  {
+   "id": "valorant-absol",
+   "teamId": "zeta",
+   "handle": "Absol",
+   "name": "Kazuki Fujinoki",
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-11-27",
+   "lpPage": "Absol",
+   "history": [
+    {
+     "period": "2026/11〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Logicool G PRO X SUPERLIGHT 2 WHITE"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "ふもコレ × Nachoneko"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "Wooting 60HE v2"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566K"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "fumo TRUTH Open Air"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "176"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.22"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "1.23"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/absol-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "1"
+    }
+   ],
+   "changes": [],
+   "twitch": "absol_dayo",
+   "gearManual": "2026-12-15"
+  },
+  {
+   "id": "valorant-eko",
+   "teamId": "zeta",
+   "handle": "eKo",
+   "name": "Yeom Wang-ryong",
+   "role": null,
+   "flag": "South Korea",
+   "captain": true,
+   "joinDate": "2026-11-27",
+   "lpPage": "EKo",
+   "history": [
+    {
+     "period": "2026/11〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Razer Viper V3 Pro WHITE"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "ARTISAN 零"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "SONY INZONE KBD-H75"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566X+"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "Corsair VOID RGB Elite Wireless"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "216"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.27"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "1"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/eko-device/",
+     "sourceLabel": "Better Buy",
+     "field": "Windows感度",
+     "value": "6"
+    }
+   ],
+   "changes": [],
+   "twitch": "ekokr",
+   "gearManual": "2026-12-15"
+  },
+  {
+   "id": "valorant-ken",
+   "teamId": "zeta",
+   "handle": "KEN",
+   "name": "Kim Yun-seung",
+   "role": null,
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-11-27",
+   "lpPage": "KEN",
+   "history": [
+    {
+     "period": "2026/11〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/ken/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マウス",
+     "product": "Logicool G PRO X2 SUPERSTRIKE"
+    },
+    {
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/ken/",
+     "sourceLabel": "GAMING CAT",
+     "type": "キーボード",
+     "product": "Wooting 60HE v2"
+    },
+    {
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/ken/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マウスパッド",
+     "product": "BenQ ZOWIE G-SR-SE"
+    },
+    {
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/ken/",
+     "sourceLabel": "GAMING CAT",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566X+"
+    },
+    {
+     "checkedAt": "2026-11-01",
+     "sourceUrl": "https://gamingcat.jp/players/ken/",
+     "sourceLabel": "GAMING CAT",
+     "type": "ヘッドセット",
+     "product": "Logicool G PRO X 2 LIGHTSPEED"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/ken-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/ken-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "224"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/ken-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/ken-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.28"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/ken-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "1"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/ken-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "1"
+    }
+   ],
+   "changes": [],
+   "youtube": "@kenvlrt",
+   "gearManual": "2026-12-15"
+  },
+  {
+   "id": "valorant-syouta",
+   "teamId": "zeta",
+   "handle": "SyouTa",
+   "name": "Shota Aoki",
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-11-27",
+   "lpPage": "SyouTa",
+   "history": [
+    {
+     "period": "2026/11〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": "2026-08-07",
+     "sourceUrl": "https://gamingcat.jp/players/syouta/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マウス",
+     "product": "Logicool G PRO X2 SUPERSTRIKE"
+    },
+    {
+     "checkedAt": "2026-08-07",
+     "sourceUrl": "https://gamingcat.jp/players/syouta/",
+     "sourceLabel": "GAMING CAT",
+     "type": "キーボード",
+     "product": "Razer Huntsman V3 Pro"
+    },
+    {
+     "checkedAt": "2026-08-07",
+     "sourceUrl": "https://gamingcat.jp/players/syouta/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マウスパッド",
+     "product": "Pulsar eS PD170"
+    },
+    {
+     "checkedAt": "2026-08-07",
+     "sourceUrl": "https://gamingcat.jp/players/syouta/",
+     "sourceLabel": "GAMING CAT",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566X+"
+    },
+    {
+     "checkedAt": "2026-08-07",
+     "sourceUrl": "https://gamingcat.jp/players/syouta/",
+     "sourceLabel": "GAMING CAT",
+     "type": "ヘッドセット",
+     "product": "fumo TRUTH Open Air"
+    },
+    {
+     "checkedAt": "2026-08-07",
+     "sourceUrl": "https://gamingcat.jp/players/syouta/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マイク",
+     "product": "HyperX QuadCast 2"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/syouta-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/syouta-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "320"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/syouta-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/syouta-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.4"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/syouta-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "1"
+    }
+   ],
+   "changes": [],
+   "twitch": "syouta_fps",
+   "youtube": "@SyouTaa",
+   "gearManual": "2026-12-15"
+  },
+  {
+   "id": "valorant-yatsuka",
+   "teamId": "zeta",
+   "handle": "yatsuka",
+   "name": "Kazuya Ikeda",
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-11-27",
+   "lpPage": "Yatsuka",
+   "history": [
+    {
+     "period": "2026/11〜",
+     "team": "ZETA DIVISION"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": "2026-10-01",
+     "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マウス",
+     "product": "Finalmouse UltralightX"
+    },
+    {
+     "checkedAt": "2026-10-01",
+     "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+     "sourceLabel": "GAMING CAT",
+     "type": "キーボード",
+     "product": "Wooting 60HE+"
+    },
+    {
+     "checkedAt": "2026-10-01",
+     "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マウスパッド",
+     "product": "Pulsar Meiy Glass MousePad"
+    },
+    {
+     "checkedAt": "2026-10-01",
+     "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+     "sourceLabel": "GAMING CAT",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566X+"
+    },
+    {
+     "checkedAt": "2026-10-01",
+     "sourceUrl": "https://gamingcat.jp/players/yatsuka/",
+     "sourceLabel": "GAMING CAT",
+     "type": "ヘッドセット",
+     "product": "SONY INZONE Buds（WF-G700N）"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/yatsuka-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "1600"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/yatsuka-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "128"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/yatsuka-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "4000Hz"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/yatsuka-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.08"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/yatsuka-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "1"
+    },
+    {
+     "checkedAt": "2026-06-24",
+     "sourceUrl": "https://better-buy.jp/yatsuka-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "1"
+    }
+   ],
+   "changes": [],
+   "twitch": "y_tk_07",
+   "youtube": "@yatsuka_07",
+   "gearManual": "2026-12-15"
+  },
   {
    "id": "valorant-aace",
    "teamId": "cr",
