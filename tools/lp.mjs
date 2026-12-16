@@ -49,8 +49,25 @@ export async function api(wiki, params, maxAge) {
   await wait();
   const url = new URL(`https://liquipedia.net/${wiki}/api.php`);
   url.search = new URLSearchParams({ format: "json", formatversion: "2", ...params }).toString();
-  const res = await fetch(url, { headers: { "User-Agent": USER_AGENT, "Accept-Encoding": "gzip" } });
-  if (!res.ok) throw new Error(`${wiki} ${url.search}: HTTP ${res.status}`);
+  // 429（混雑）・5xx は待ってやり直す。それでもだめなら古いキャッシュで続ける（1時間ごとの更新を止めないため）
+  let res;
+  for (let tries = 0; ; tries++) {
+    res = await fetch(url, { headers: { "User-Agent": USER_AGENT, "Accept-Encoding": "gzip" } });
+    if (res.ok || !(res.status === 429 || res.status >= 500) || tries >= 3) break;
+    const ra = Number(res.headers.get("retry-after"));
+    const sec = ra > 0 && ra <= 300 ? ra : 60 * (tries + 1);
+    console.warn(`  ${wiki}: HTTP ${res.status}、${sec} 秒待ってやり直し`);
+    await new Promise((r) => setTimeout(r, sec * 1000));
+    last = Date.now();
+  }
+  if (!res.ok) {
+    try {
+      const stale = JSON.parse(await readFile(file, "utf8"));
+      console.warn(`  ${wiki}: HTTP ${res.status}、前回の取得分を使う`);
+      return stale;
+    } catch {}
+    throw new Error(`${wiki} ${url.search}: HTTP ${res.status}`);
+  }
   const json = await res.json();
   await writeFile(file, JSON.stringify(json));
   return json;
