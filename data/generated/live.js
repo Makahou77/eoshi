@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-17T01:37:43.572Z",
+ "fetchedAt": "2026-12-17T02:38:30.692Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -12197,6 +12197,484 @@ window.EOSHI.live = {
    ],
    "changes": [],
    "youtube": "@Pkmfps",
+   "gearManual": "2026-12-15"
+  },
+  {
+   "id": "valorant-hals",
+   "teamId": "val-fennel",
+   "handle": "Hals",
+   "name": "Haruto Uehara",
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2024-10-30",
+   "lpPage": "Hals",
+   "history": [
+    {
+     "period": "2024/10〜",
+     "team": "FENNEL"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "Razer DeathAdder V4 Pro WHITE"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "Lethal Gaming Gear Saturn Pro"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "HyperX Origins 2 Pro 65"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566X+"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "SHURE SE215SPE-A"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "200"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.25"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "0.789"
+    },
+    {
+     "checkedAt": "2026-06-25",
+     "sourceUrl": "https://better-buy.jp/hals-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "0.506"
+    }
+   ],
+   "changes": [],
+   "twitch": "halsblue666",
+   "gearManual": "2026-12-15"
+  },
+  {
+   "id": "valorant-joxjo",
+   "teamId": "val-fennel",
+   "handle": "JoxJo",
+   "name": "Cho Byung-yeon",
+   "role": null,
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-11-20",
+   "lpPage": "JoxJo",
+   "history": [
+    {
+     "period": "2026/11〜",
+     "team": "FENNEL"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/joxjo/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マウス",
+     "product": "Logicool G PRO X SUPERLIGHT 2"
+    },
+    {
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/joxjo/",
+     "sourceLabel": "GAMING CAT",
+     "type": "キーボード",
+     "product": "Wooting 80HE"
+    },
+    {
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/joxjo/",
+     "sourceLabel": "GAMING CAT",
+     "type": "マウスパッド",
+     "product": "ARTISAN NINJA FX ゼロ 2000FUN 夜行"
+    },
+    {
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/joxjo/",
+     "sourceLabel": "GAMING CAT",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566X+"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-28",
+     "sourceUrl": "https://better-buy.jp/joxjo-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": "2026-06-28",
+     "sourceUrl": "https://better-buy.jp/joxjo-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "284"
+    },
+    {
+     "checkedAt": "2026-06-28",
+     "sourceUrl": "https://better-buy.jp/joxjo-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-28",
+     "sourceUrl": "https://better-buy.jp/joxjo-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.355"
+    },
+    {
+     "checkedAt": "2026-06-28",
+     "sourceUrl": "https://better-buy.jp/joxjo-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "1"
+    },
+    {
+     "checkedAt": "2026-06-28",
+     "sourceUrl": "https://better-buy.jp/joxjo-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "1"
+    }
+   ],
+   "changes": [],
+   "twitch": "joxjovlrt",
+   "youtube": "UCqLR7JNmFwCF8tTg3zA-VIw",
+   "gearManual": "2026-12-15"
+  },
+  {
+   "id": "valorant-magnyi",
+   "teamId": "val-fennel",
+   "handle": "Magnyi",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-11-20",
+   "lpPage": null,
+   "history": [
+    {
+     "period": "2026/11〜",
+     "team": "FENNEL"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウス",
+     "product": "Razer Viper V3 Pro"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "マウスパッド",
+     "product": "Pulsar Meiy Glass Mousepad 2nd Edition"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "type": "キーボード",
+     "product": "SteelSeries Apex Pro TKL"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ゲーム内感度",
+     "value": "0.216"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "eDPI",
+     "value": "172.8"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ズーム感度",
+     "value": "0.9"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ADS感度",
+     "value": "0.9"
+    },
+    {
+     "checkedAt": null,
+     "sourceUrl": "https://b-gamers.net/",
+     "sourceLabel": "B-GAMERS",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    }
+   ],
+   "changes": [],
+   "gearManual": "2026-12-16"
+  },
+  {
+   "id": "valorant-muto",
+   "teamId": "val-fennel",
+   "handle": "muto",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-11-20",
+   "lpPage": "Muto",
+   "history": [
+    {
+     "period": "2026/11〜",
+     "team": "FENNEL"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "LAMZU MAYA X REJECTモデル"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "STORIA Greed Ruby"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "Wooting 60 HE"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "type": "モニター",
+     "product": "BenQ ZOWIE XL2566K"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "SHURE SE215SPE-A"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "800"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "208"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.26"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "1"
+    },
+    {
+     "checkedAt": "2026-06-29",
+     "sourceUrl": "https://better-buy.jp/muto-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "1"
+    }
+   ],
+   "changes": [],
+   "twitch": "jdt_muto",
+   "gearManual": "2026-12-15"
+  },
+  {
+   "id": "valorant-yutaro",
+   "teamId": "val-fennel",
+   "handle": "Yutaro",
+   "name": null,
+   "role": null,
+   "flag": "Japan",
+   "captain": false,
+   "joinDate": "2026-11-20",
+   "lpPage": "Yutaro",
+   "history": [
+    {
+     "period": "2026/11〜",
+     "team": "FENNEL"
+    }
+   ],
+   "devices": [
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウス",
+     "product": "LAMZU Maya X"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "マウスパッド",
+     "product": "ARTISAN 疾風 乙 V2"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "キーボード",
+     "product": "Wooting 60HE"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "type": "ヘッドセット",
+     "product": "HyperX Cloud III"
+    }
+   ],
+   "settings": [
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "DPI",
+     "value": "1600"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "eDPI",
+     "value": "320"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ポーリングレート",
+     "value": "1000Hz"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ゲーム内感度",
+     "value": "0.2"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ズーム感度",
+     "value": "1"
+    },
+    {
+     "checkedAt": "2026-06-22",
+     "sourceUrl": "https://better-buy.jp/yutaro-device/",
+     "sourceLabel": "Better Buy",
+     "field": "ADS感度",
+     "value": "1"
+    }
+   ],
+   "changes": [],
+   "twitch": "yutarovlr",
+   "youtube": "@yutarovlr",
    "gearManual": "2026-12-15"
   },
   {
