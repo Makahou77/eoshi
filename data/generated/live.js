@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-17T08:27:24.056Z",
+ "fetchedAt": "2026-12-17T09:38:25.880Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -44118,8 +44118,8 @@ window.EOSHI.live = {
    "jpEvent": false
   },
   {
-   "ts": 1801195200,
-   "end": 1801206000,
+   "ts": 1801210500,
+   "end": 1801221300,
    "titleId": "apex",
    "eventId": "apexlegends:Apex_Legends_Global_Series/2027/Championship",
    "stage": "A vs D",
