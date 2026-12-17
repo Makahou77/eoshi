@@ -41,6 +41,10 @@ function cacheName(wiki, params) {
   return (safe.length <= 180 ? safe : safe.slice(0, 150) + "_" + hash) + ".json";
 }
 
+const START = Date.now();
+let degraded = false;
+async function stale(file) { try { return JSON.parse(await readFile(file, "utf8")); } catch { return undefined; } }
+
 export async function api(wiki, params, maxAge) {
   await mkdir(CACHE_DIR, { recursive: true });
   const file = join(CACHE_DIR, cacheName(wiki, params));
@@ -49,24 +53,28 @@ export async function api(wiki, params, maxAge) {
   await wait();
   const url = new URL(`https://liquipedia.net/${wiki}/api.php`);
   url.search = new URLSearchParams({ format: "json", formatversion: "2", ...params }).toString();
-  // 429（混雑）・5xx は待ってやり直す。それでもだめなら古いキャッシュで続ける（1時間ごとの更新を止めないため）
-  let res;
-  for (let tries = 0; ; tries++) {
-    res = await fetch(url, { headers: { "User-Agent": USER_AGENT, "Accept-Encoding": "gzip" } });
-    if (res.ok || !(res.status === 429 || res.status >= 500) || tries >= 3) break;
-    const ra = Number(res.headers.get("retry-after"));
-    const sec = ra > 0 && ra <= 300 ? ra : 60 * (tries + 1);
-    console.warn(`  ${wiki}: HTTP ${res.status}、${sec} 秒待ってやり直し`);
+  // 429（混雑）・5xx・つながらない ときは1回だけ待ってやり直す。だめなら「断られモード」に入り、
+  // 以降は取りに行かず前回の取得分で続ける（待ち続けて40分の制限を超えないように）。開始から25分過ぎても同じ
+  let res = null;
+  if (!degraded && Date.now() - START > 25 * 60 * 1000) { degraded = true; console.warn("  取得開始から25分経過、以降は前回の取得分を使う"); }
+  if (degraded) { const st = await stale(file); if (st !== undefined) return st; }
+  for (let tries = 0; tries < 2; tries++) {
+    try {
+      res = await fetch(url, { headers: { "User-Agent": USER_AGENT, "Accept-Encoding": "gzip" } });
+      if (res.ok || !(res.status === 429 || res.status >= 500)) break;
+    } catch (e) { res = { ok: false, status: e.cause?.code || e.message }; }
+    if (degraded || tries) break;
+    const ra = Number(res.headers?.get?.("retry-after"));
+    const sec = ra > 0 && ra <= 120 ? ra : 60;
+    console.warn(`  ${wiki}: ${res.status}、${sec} 秒待ってやり直し`);
     await new Promise((r) => setTimeout(r, sec * 1000));
     last = Date.now();
   }
   if (!res.ok) {
-    try {
-      const stale = JSON.parse(await readFile(file, "utf8"));
-      console.warn(`  ${wiki}: HTTP ${res.status}、前回の取得分を使う`);
-      return stale;
-    } catch {}
-    throw new Error(`${wiki} ${url.search}: HTTP ${res.status}`);
+    if (!degraded) { degraded = true; console.warn(`  ${wiki}: ${res.status}、以降は前回の取得分を使う`); }
+    const st = await stale(file);
+    if (st !== undefined) return st;
+    throw new Error(`${wiki} ${url.search}: ${res.status}`);
   }
   const json = await res.json();
   await writeFile(file, JSON.stringify(json));
@@ -91,6 +99,7 @@ export async function parseHtml(wiki, page, maxAge) {
   const file = join(CACHE_DIR, cacheName(wiki, params));
   const hit = await fromCache(file, maxAge);
   if (hit !== undefined) { stats.cached++; return hit?.parse?.text ?? null; }
+  if (degraded) { const st = await stale(file); if (st !== undefined) { stats.cached++; return st?.parse?.text ?? null; } }
   stats.fetched++;
   const d = lastParse + 31000 - Date.now();
   if (d > 0) await new Promise((r) => setTimeout(r, d));
