@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-18T16:27:30.021Z",
+ "fetchedAt": "2026-12-18T17:37:50.221Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -15268,6 +15268,29 @@ window.EOSHI.live = {
    "upcoming": [
     "zeta",
     "cr",
+    "val-qt-dig"
+   ]
+  },
+  {
+   "id": "valorant:Gwangju_Esports_Series/Asia/2026",
+   "titleId": "valorant",
+   "lpPage": "Gwangju_Esports_Series/Asia/2026",
+   "name": "Gwangju Esports Series Asia 2026",
+   "sdate": "2026-12-19",
+   "edate": "2026-12-20",
+   "tier": "B-Tier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/gj_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/광주이스포츠경기장"
+    }
+   ],
+   "official": null,
+   "upcoming": [
     "val-qt-dig"
    ]
   },
