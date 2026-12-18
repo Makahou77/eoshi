@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-18T14:17:39.757Z",
+ "fetchedAt": "2026-12-18T15:32:35.077Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -9102,67 +9102,13 @@ window.EOSHI.live = {
    "lpPage": "Bernar",
    "history": [
     {
-     "period": "2016/09〜2017/06",
-     "team": "BK Stars"
+     "period": "2024/06〜",
+     "team": "ZETA DIVISION"
     }
    ],
-   "devices": [
-    {
-     "type": "マウス",
-     "product": "Logitech G703 Wireless",
-     "checkedAt": "2020-07-22",
-     "sourceUrl": "https://www.twitch.tv/bernarow",
-     "sourceLabel": "twitch.tv"
-    },
-    {
-     "type": "キーボード",
-     "product": "Logitech G PRO",
-     "checkedAt": "2020-07-22",
-     "sourceUrl": "https://www.twitch.tv/bernarow",
-     "sourceLabel": "twitch.tv"
-    },
-    {
-     "type": "マウスパッド",
-     "product": "Logitech G640",
-     "checkedAt": "2020-07-22",
-     "sourceUrl": "https://www.twitch.tv/bernarow",
-     "sourceLabel": "twitch.tv"
-    }
-   ],
-   "settings": [
-    {
-     "field": "DPI",
-     "value": "800",
-     "checkedAt": "2020-07-22",
-     "sourceUrl": "https://www.twitch.tv/bernarow",
-     "sourceLabel": "twitch.tv"
-    },
-    {
-     "field": "ゲーム内感度",
-     "value": "12",
-     "checkedAt": "2020-07-22",
-     "sourceUrl": "https://www.twitch.tv/bernarow",
-     "sourceLabel": "twitch.tv"
-    },
-    {
-     "field": "eDPI",
-     "value": "9600",
-     "checkedAt": "2020-07-22",
-     "sourceUrl": "https://www.twitch.tv/bernarow",
-     "sourceLabel": "twitch.tv"
-    },
-    {
-     "field": "ズーム感度",
-     "value": "33",
-     "checkedAt": "2020-07-22",
-     "sourceUrl": "https://www.twitch.tv/bernarow",
-     "sourceLabel": "twitch.tv"
-    }
-   ],
-   "changes": [],
-   "twitch": "bernarow",
-   "youtube": "@bernar.52",
-   "historyFull": true
+   "devices": [],
+   "settings": [],
+   "changes": []
   },
   {
    "id": "overwatch-mealgaru",
