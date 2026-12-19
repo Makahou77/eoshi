@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-19T16:31:36.947Z",
+ "fetchedAt": "2026-12-19T17:38:42.602Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -8168,7 +8168,7 @@ window.EOSHI.live = {
     }
    ],
    "changes": [],
-   "twitch": "rightfeariess",
+   "twitch": "rightfearless",
    "input": "パッド",
    "gearManual": "2026-12-15"
   },
