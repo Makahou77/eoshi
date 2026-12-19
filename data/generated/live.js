@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-19T13:27:32.645Z",
+ "fetchedAt": "2026-12-19T14:35:21.052Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -9089,26 +9089,6 @@ window.EOSHI.live = {
    ],
    "changes": [],
    "twitch": "proper_ow"
-  },
-  {
-   "id": "overwatch-bernar",
-   "teamId": "ove-zeta-division",
-   "handle": "Bernar",
-   "name": "Shin Se-won",
-   "role": "Tank",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2024-06-13",
-   "lpPage": "Bernar",
-   "history": [
-    {
-     "period": "2024/06〜",
-     "team": "ZETA DIVISION"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
   },
   {
    "id": "overwatch-mealgaru",
