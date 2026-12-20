@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-20T15:28:43.085Z",
+ "fetchedAt": "2026-12-20T16:41:47.695Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -15220,9 +15220,7 @@ window.EOSHI.live = {
     }
    ],
    "official": null,
-   "upcoming": [
-    "val-qt-dig"
-   ]
+   "upcoming": []
   },
   {
    "id": "valorant:VCT/2027/Pacific/Kickoff",
