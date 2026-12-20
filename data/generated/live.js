@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-20T11:20:08.354Z",
+ "fetchedAt": "2026-12-20T12:38:35.573Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -43486,6 +43486,23 @@ window.EOSHI.live = {
    "b": "Gen.G Esports",
    "score": [
     1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3
+  },
+  {
+   "ts": 1797756000,
+   "titleId": "valorant",
+   "eventId": "valorant:Gwangju_Esports_Series/Asia/2026",
+   "stage": "Detailed Results",
+   "tourText": "Gwangju Esports Series Asia 2026 - Detailed Results",
+   "tier": "B-Tier",
+   "type": "Offline",
+   "a": "val-qt-dig",
+   "b": "Nongshim RedForce",
+   "score": [
+    0,
     2
    ],
    "result": "loss",
