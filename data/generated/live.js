@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-20T09:25:26.935Z",
+ "fetchedAt": "2026-12-20T10:27:30.923Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -15202,6 +15202,29 @@ window.EOSHI.live = {
    "upcoming": []
   },
   {
+   "id": "valorant:Gwangju_Esports_Series/Asia/2026",
+   "titleId": "valorant",
+   "lpPage": "Gwangju_Esports_Series/Asia/2026",
+   "name": "Gwangju Esports Series Asia 2026",
+   "sdate": "2026-12-19",
+   "edate": "2026-12-20",
+   "tier": "B-Tier",
+   "streams": [
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/gj_esports"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/광주이스포츠경기장"
+    }
+   ],
+   "official": null,
+   "upcoming": [
+    "val-qt-dig"
+   ]
+  },
+  {
    "id": "valorant:VCT/2027/Pacific/Kickoff",
    "titleId": "valorant",
    "lpPage": "VCT/2027/Pacific/Kickoff",
@@ -15233,7 +15256,7 @@ window.EOSHI.live = {
    "name": "VCT 2027: Pacific Stage 1: Japan - Qualifier Play-Ins",
    "sdate": "2027-02-10",
    "edate": "2027-02-18",
-   "tier": "A-Tier|liquipediatiertype=qualifier",
+   "tier": "B-Tier|liquipediatiertype=qualifier",
    "streams": [
     {
      "label": "Twitch",
@@ -15248,29 +15271,6 @@ window.EOSHI.live = {
    "upcoming": [
     "zeta",
     "cr",
-    "val-qt-dig"
-   ]
-  },
-  {
-   "id": "valorant:Gwangju_Esports_Series/Asia/2026",
-   "titleId": "valorant",
-   "lpPage": "Gwangju_Esports_Series/Asia/2026",
-   "name": "Gwangju Esports Series Asia 2026",
-   "sdate": "2026-12-19",
-   "edate": "2026-12-20",
-   "tier": "B-Tier",
-   "streams": [
-    {
-     "label": "Twitch",
-     "url": "https://www.twitch.tv/gj_esports"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/광주이스포츠경기장"
-    }
-   ],
-   "official": null,
-   "upcoming": [
     "val-qt-dig"
    ]
   },
@@ -43473,6 +43473,23 @@ window.EOSHI.live = {
     13
    ],
    "result": "loss"
+  },
+  {
+   "ts": 1797670200,
+   "titleId": "valorant",
+   "eventId": "valorant:Gwangju_Esports_Series/Asia/2026",
+   "stage": "Detailed Results",
+   "tourText": "Gwangju Esports Series Asia 2026 - Detailed Results",
+   "tier": "B-Tier",
+   "type": "Offline",
+   "a": "val-qt-dig",
+   "b": "Gen.G Esports",
+   "score": [
+    1,
+    2
+   ],
+   "result": "loss",
+   "bo": 3
   },
   {
    "ts": 1799661600,
