@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-23T21:22:32.139Z",
+ "fetchedAt": "2026-12-23T22:27:43.035Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -28981,6 +28981,91 @@ window.EOSHI.live = {
    "jpEvent": true
   },
   {
+   "ts": 1783072200,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 2 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1783079400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 2 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    0,
+    3
+   ],
+   "result": "loss",
+   "bo": 5
+  },
+  {
+   "ts": 1783151100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 2 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "T1",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1783158600,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 2 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "Team Falcons",
+   "score": [
+    3,
+    2
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
+   "ts": 1783238100,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "Playoffs Seeding Decider Matches",
+   "tourText": "OWCS Korea Stage 2 - Playoffs Seeding Decider Matches",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    3,
+    1
+   ],
+   "result": "win",
+   "bo": 5
+  },
+  {
    "ts": 1783250100,
    "titleId": "valorant",
    "eventId": "valorant:VCL/2026/Japan/Season_Finals",
@@ -28996,6 +29081,74 @@ window.EOSHI.live = {
    ],
    "result": "win",
    "bo": 3
+  },
+  {
+   "ts": 1783671000,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 2 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "O2 Blast",
+   "score": [
+    4,
+    0
+   ],
+   "result": "win",
+   "bo": 7
+  },
+  {
+   "ts": 1783749900,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 2 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ZANSIDE GAMING",
+   "score": [
+    4,
+    1
+   ],
+   "result": "win",
+   "bo": 7
+  },
+  {
+   "ts": 1783758300,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 2 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-zeta-division",
+   "b": "T1",
+   "score": [
+    4,
+    1
+   ],
+   "result": "win",
+   "bo": 7
+  },
+  {
+   "ts": 1783844400,
+   "titleId": "overwatch",
+   "eventId": "overwatch:Overwatch_Champions_Series/2026/Asia/Stage_2/Korea",
+   "stage": "Regional Playoffs",
+   "tourText": "OWCS Korea Stage 2 - Regional Playoffs",
+   "tier": "A-Tier",
+   "type": null,
+   "a": "ove-crazy-raccoon",
+   "b": "ove-zeta-division",
+   "score": [
+    2,
+    4
+   ],
+   "result": "loss",
+   "bo": 7
   },
   {
    "ts": 1784188800,
