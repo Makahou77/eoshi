@@ -2932,7 +2932,7 @@ window.EOSHI.live = {
      "sourceUrl": null,
      "sourceLabel": "運営が確認",
      "type": "マウスパッド",
-     "product": "Pulsar Meiy Glass MousePad"
+     "product": "Pulsar Meiy Glass Mousepad 2nd Edition"
     },
     {
      "checkedAt": "2026-06-24",
