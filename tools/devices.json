@@ -198,7 +198,10 @@
         },
         {
           "type": "マウスパッド",
-          "product": "AbyssGaming 炎珀"
+          "product": "Pulsar Meiy Glass MousePad",
+          "sourceUrl": null,
+          "sourceLabel": "運営が確認",
+          "checkedAt": "2026-12-26"
         },
         {
           "type": "キーボード",
@@ -243,7 +246,8 @@
           "value": "0.9"
         }
       ],
-      "verifiedAt": "2026-12-15"
+      "verifiedAt": "2026-12-26",
+      "note": "マウスパッドはユーザーが伝えた値（2026-12-26）。Better Buy の記事（2026-06-24）では AbyssGaming 炎珀。他は Better Buy"
     },
     "valorant-sugarz3ro": {
       "source": {

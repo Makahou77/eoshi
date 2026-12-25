@@ -2928,11 +2928,11 @@ window.EOSHI.live = {
      "product": "Razer Viper V3 Pro WHITE"
     },
     {
-     "checkedAt": "2026-06-24",
-     "sourceUrl": "https://better-buy.jp/meiy-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-12-26",
+     "sourceUrl": null,
+     "sourceLabel": "運営が確認",
      "type": "マウスパッド",
-     "product": "AbyssGaming 炎珀"
+     "product": "Pulsar Meiy Glass MousePad"
     },
     {
      "checkedAt": "2026-06-24",
@@ -3010,7 +3010,7 @@ window.EOSHI.live = {
    "changes": [],
    "twitch": "meiy_vl",
    "youtube": "Meiyzz",
-   "gearManual": "2026-12-15"
+   "gearManual": "2026-12-26"
   },
   {
    "id": "valorant-sugarz3ro",
