@@ -3,7 +3,7 @@
 import { writeFile, mkdir } from "node:fs/promises";
 const root = new URL("../", import.meta.url);
 const GA = "G-TH9SKZRJH0";
-const UPDATED = "2026年12月16日";
+const UPDATED = "2026年12月26日";
 const head = (title, desc, path) => `<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -56,7 +56,7 @@ const PAGES = {
     </ul>
 
     <h2>2. アクセス解析（Google アナリティクス）</h2>
-    <p>当サイトは、サイトの使われ方を知って改善するために、Google LLC の「Google アナリティクス」を使っています。Google アナリティクスは Cookie を使って、見たページ、滞在時間、おおよその地域、使っている端末やブラウザの種類などを、個人を特定しない形で集めます。集められた情報は Google のプライバシーポリシーに基づいて管理されます。</p>
+    <p>当サイトは、サイトの使われ方を知って改善するために、Google LLC の「Google アナリティクス」を使っています。Google アナリティクスは Cookie を使って、見たページ、滞在時間、押した商品リンク、おおよその地域、使っている端末やブラウザの種類などを、個人を特定しない形で集めます。集められた情報は Google のプライバシーポリシーに基づいて管理されます。</p>
     <ul>
       <li><a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></li>
       <li><a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google プライバシーポリシー</a></li>

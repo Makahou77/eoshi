@@ -835,6 +835,19 @@
     else if (el.hasAttribute("data-clear")) { if (!confirm("推し登録をすべて解除しますか？")) return; state.teams = []; state.players = []; save(); }
     var y = window.scrollY; route(); window.scrollTo(0, y);
   });
+  // 商品リンク（広告）が押されたら Google アナリティクスに記録する（affiliate_click_amazon / affiliate_click_rakuten）。auxclick は中クリック
+  function trackAff(e) {
+    if (e.type === "auxclick" && e.button !== 1) return;
+    var el = e.target.closest('a[rel~="sponsored"]');
+    if (!el || typeof gtag !== "function") return;
+    var name = el.closest("tr") && el.closest("tr").querySelector(".aff-name");
+    gtag("event", "affiliate_click_" + (/(^|\.)amazon\./.test(el.hostname) ? "amazon" : "rakuten"), {
+      product: (name || el).textContent.slice(0, 100),
+      page_location: location.origin + "/" + location.hash.replace(/^#\/?/, "")
+    });
+  }
+  document.addEventListener("click", trackAff);
+  document.addEventListener("auxclick", trackAff);
   document.addEventListener("change", function (e) {
     if (e.target.hasAttribute("data-only-oshi")) { state.onlyOshi = e.target.checked; save(); route(); }
   });
