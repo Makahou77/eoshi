@@ -2928,11 +2928,11 @@ window.EOSHI.live = {
      "product": "Razer Viper V3 Pro WHITE"
     },
     {
-     "checkedAt": "2026-12-26",
+     "checkedAt": "2026-12-24",
      "sourceUrl": null,
-     "sourceLabel": "運営が確認",
+     "sourceLabel": "本人の配信（12/24）",
      "type": "マウスパッド",
-     "product": "Pulsar Meiy Glass Mousepad 2nd Edition"
+     "product": "Pulsar Meiy Glass MousePad（1st・青）"
     },
     {
      "checkedAt": "2026-06-24",
