@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-27T03:21:58.626Z",
+ "fetchedAt": "2026-12-27T04:22:00.354Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
