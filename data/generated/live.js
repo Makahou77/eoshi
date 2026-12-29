@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-29T14:21:50.630Z",
+ "fetchedAt": "2026-12-29T15:37:47.265Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -8859,6 +8859,29 @@ window.EOSHI.live = {
    "devices": [],
    "settings": [],
    "changes": [],
+   "historyFull": true
+  },
+  {
+   "id": "overwatch-peppi",
+   "teamId": "ove-murash-gaming",
+   "handle": "PEPPI",
+   "name": "Kim Noah",
+   "role": "Tank",
+   "flag": "South Korea",
+   "captain": false,
+   "joinDate": "2026-05-31",
+   "lpPage": "PEPPI",
+   "history": [
+    {
+     "period": "2020/03〜2020/12",
+     "team": "PraHa GraPPlinG"
+    }
+   ],
+   "devices": [],
+   "settings": [],
+   "changes": [],
+   "twitch": "peppi_ow",
+   "youtube": "peppi15",
    "historyFull": true
   },
   {
