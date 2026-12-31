@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-31T09:27:27.966Z",
+ "fetchedAt": "2026-12-31T10:38:37.612Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -9069,27 +9069,6 @@ window.EOSHI.live = {
    ],
    "changes": [],
    "twitch": "proper_ow"
-  },
-  {
-   "id": "overwatch-mealgaru",
-   "teamId": "ove-zeta-division",
-   "handle": "Mealgaru",
-   "name": "Lee Jeong-hwan",
-   "role": "Tank",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2026-02-28",
-   "lpPage": "Mealgaru",
-   "history": [
-    {
-     "period": "2026/02〜",
-     "team": "ZETA DIVISION"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": [],
-   "youtube": "@Mealgaru"
   },
   {
    "id": "overwatch-shu",
