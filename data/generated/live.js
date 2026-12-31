@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2026-12-31T05:31:43.011Z",
+ "fetchedAt": "2026-12-31T06:38:35.205Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -8862,29 +8862,6 @@ window.EOSHI.live = {
    "historyFull": true
   },
   {
-   "id": "overwatch-peppi",
-   "teamId": "ove-murash-gaming",
-   "handle": "PEPPI",
-   "name": "Kim Noah",
-   "role": "Tank",
-   "flag": "South Korea",
-   "captain": false,
-   "joinDate": "2026-05-31",
-   "lpPage": "PEPPI",
-   "history": [
-    {
-     "period": "2020/03〜2020/12",
-     "team": "PraHa GraPPlinG"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": [],
-   "twitch": "peppi_ow",
-   "youtube": "peppi15",
-   "historyFull": true
-  },
-  {
    "id": "overwatch-epic",
    "teamId": "ove-murash-gaming",
    "handle": "epic",
@@ -8904,26 +8881,6 @@ window.EOSHI.live = {
    "settings": [],
    "changes": [],
    "twitch": "ep1c_ow"
-  },
-  {
-   "id": "overwatch-orca",
-   "teamId": "ove-murash-gaming",
-   "handle": "orca",
-   "name": "Sagesaka Mitsuki",
-   "role": "Support",
-   "flag": "Japan",
-   "captain": false,
-   "joinDate": "2026-05-31",
-   "lpPage": "Orca",
-   "history": [
-    {
-     "period": "2026/05〜",
-     "team": "MURASH GAMING"
-    }
-   ],
-   "devices": [],
-   "settings": [],
-   "changes": []
   },
   {
    "id": "overwatch-kurulenedamon",
