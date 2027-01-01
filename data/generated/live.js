@@ -2,7 +2,7 @@
 // 出典：Liquipedia（CC BY-SA 3.0） https://liquipedia.net/
 window.EOSHI = window.EOSHI || {};
 window.EOSHI.live = {
- "fetchedAt": "2027-01-01T01:27:30.940Z",
+ "fetchedAt": "2027-01-01T02:21:45.027Z",
  "source": "Liquipedia (CC BY-SA 3.0) via MediaWiki API",
  "titles": [
   {
@@ -1787,7 +1787,7 @@ window.EOSHI.live = {
    ],
    "changes": [],
    "youtube": "@kenvlrt",
-   "gearManual": "2026-12-15"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "valorant-syouta",
@@ -1889,7 +1889,7 @@ window.EOSHI.live = {
    "changes": [],
    "twitch": "syouta_fps",
    "youtube": "@SyouTaa",
-   "gearManual": "2026-12-15"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "valorant-yatsuka",
@@ -1991,7 +1991,7 @@ window.EOSHI.live = {
    "changes": [],
    "twitch": "y_tk_07",
    "youtube": "@yatsuka_07",
-   "gearManual": "2026-12-15"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "valorant-gyen",
@@ -2623,9 +2623,9 @@ window.EOSHI.live = {
      "product": "Razer Viper V3 Pro Faker Edition"
     },
     {
-     "checkedAt": "2026-06-25",
-     "sourceUrl": "https://better-buy.jp/aace-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/aace/",
+     "sourceLabel": "GAMING CAT",
      "type": "マウスパッド",
      "product": "SONY INZONE Mat-F"
     },
@@ -2644,11 +2644,11 @@ window.EOSHI.live = {
      "product": "BenQ ZOWIE XL2566K"
     },
     {
-     "checkedAt": "2026-06-25",
-     "sourceUrl": "https://better-buy.jp/aace-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/aace/",
+     "sourceLabel": "GAMING CAT",
      "type": "ヘッドセット",
-     "product": "HyperX Cloud III"
+     "product": "SONY INZONE H9 II"
     }
    ],
    "settings": [
@@ -2705,7 +2705,7 @@ window.EOSHI.live = {
    "changes": [],
    "twitch": "aaceful",
    "youtube": "@Aaceful",
-   "gearManual": "2026-12-15"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "valorant-akame",
@@ -2725,25 +2725,25 @@ window.EOSHI.live = {
    ],
    "devices": [
     {
-     "checkedAt": "2026-06-22",
-     "sourceUrl": "https://better-buy.jp/akame-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-09-25",
+     "sourceUrl": "https://gamingcat.jp/players/akame/",
+     "sourceLabel": "GAMING CAT",
      "type": "マウス",
-     "product": "Lamzu Maya X Purple"
+     "product": "LAMZU Maya X Light Pink"
     },
     {
-     "checkedAt": "2026-06-22",
-     "sourceUrl": "https://better-buy.jp/akame-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-09-25",
+     "sourceUrl": "https://gamingcat.jp/players/akame/",
+     "sourceLabel": "GAMING CAT",
      "type": "マウスパッド",
-     "product": "ARTISAN 99式 抹茶"
+     "product": "ARTISAN NINJA FX 99式 抹茶"
     },
     {
-     "checkedAt": "2026-06-22",
-     "sourceUrl": "https://better-buy.jp/akame-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-09-25",
+     "sourceUrl": "https://gamingcat.jp/players/akame/",
+     "sourceLabel": "GAMING CAT",
      "type": "キーボード",
-     "product": "Geon Venom 60 HE"
+     "product": "Wooting 60HE+"
     },
     {
      "checkedAt": "2026-06-22",
@@ -2751,6 +2751,13 @@ window.EOSHI.live = {
      "sourceLabel": "Better Buy",
      "type": "モニター",
      "product": "BenQ ZOWIE XL2566K"
+    },
+    {
+     "checkedAt": "2026-09-25",
+     "sourceUrl": "https://gamingcat.jp/players/akame/",
+     "sourceLabel": "GAMING CAT",
+     "type": "ヘッドセット",
+     "product": "SHURE SE846（第2世代）"
     }
    ],
    "settings": [
@@ -2799,7 +2806,7 @@ window.EOSHI.live = {
    ],
    "changes": [],
    "twitch": "akame_o3",
-   "gearManual": "2026-12-15"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "valorant-clz",
@@ -2901,7 +2908,7 @@ window.EOSHI.live = {
    "changes": [],
    "twitch": "cluzqhi3",
    "youtube": "@cluzqhi_3",
-   "gearManual": "2026-12-15"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "valorant-meiy",
@@ -2935,11 +2942,11 @@ window.EOSHI.live = {
      "product": "Pulsar Meiy Glass MousePad（1st・青）"
     },
     {
-     "checkedAt": "2026-06-24",
-     "sourceUrl": "https://better-buy.jp/meiy-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-09-25",
+     "sourceUrl": "https://gamingcat.jp/players/meiy/",
+     "sourceLabel": "GAMING CAT",
      "type": "キーボード",
-     "product": "Wooting 60HE"
+     "product": "Pulsar PCMK 3HE 60"
     },
     {
      "checkedAt": "2026-06-24",
@@ -2949,11 +2956,11 @@ window.EOSHI.live = {
      "product": "BenQ ZOWIE XL2566X+"
     },
     {
-     "checkedAt": "2026-06-24",
-     "sourceUrl": "https://better-buy.jp/meiy-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-09-25",
+     "sourceUrl": "https://gamingcat.jp/players/meiy/",
+     "sourceLabel": "GAMING CAT",
      "type": "ヘッドセット",
-     "product": "Logicool G PRO X"
+     "product": "SONY INZONE Buds（WF-G700N）"
     },
     {
      "checkedAt": "2026-06-24",
@@ -2989,13 +2996,6 @@ window.EOSHI.live = {
      "checkedAt": "2026-06-24",
      "sourceUrl": "https://better-buy.jp/meiy-device/",
      "sourceLabel": "Better Buy",
-     "field": "ゲーム内感度",
-     "value": "0.35"
-    },
-    {
-     "checkedAt": "2026-06-24",
-     "sourceUrl": "https://better-buy.jp/meiy-device/",
-     "sourceLabel": "Better Buy",
      "field": "ズーム感度",
      "value": "0.9"
     },
@@ -3010,7 +3010,7 @@ window.EOSHI.live = {
    "changes": [],
    "twitch": "meiy_vl",
    "youtube": "Meiyzz",
-   "gearManual": "2026-12-26"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "valorant-sugarz3ro",
@@ -3030,39 +3030,39 @@ window.EOSHI.live = {
    ],
    "devices": [
     {
-     "checkedAt": "2026-06-29",
-     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+     "sourceLabel": "GAMING CAT",
      "type": "マウス",
      "product": "Razer Viper V4 Pro"
     },
     {
-     "checkedAt": "2026-06-29",
-     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+     "sourceLabel": "GAMING CAT",
      "type": "マウスパッド",
-     "product": "ARTISAN 99式 MID"
+     "product": "Pulsar eS Saturn Pro Soft"
     },
     {
-     "checkedAt": "2026-06-29",
-     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+     "sourceLabel": "GAMING CAT",
      "type": "キーボード",
      "product": "Wooting 60HE v2"
     },
     {
-     "checkedAt": "2026-06-29",
-     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+     "sourceLabel": "GAMING CAT",
      "type": "モニター",
-     "product": "BenQ ZOWIE XL2566K"
+     "product": "BenQ ZOWIE XL2566X+"
     },
     {
-     "checkedAt": "2026-06-29",
-     "sourceUrl": "https://better-buy.jp/sugarz3ro-device/",
-     "sourceLabel": "Better Buy",
+     "checkedAt": "2026-11-21",
+     "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+     "sourceLabel": "GAMING CAT",
      "type": "ヘッドセット",
-     "product": "Logicool G PRO X G-PHS-003"
+     "product": "SHURE SE846（第2世代）"
     },
     {
      "checkedAt": "2026-06-29",
@@ -3119,7 +3119,7 @@ window.EOSHI.live = {
    "changes": [],
    "twitch": "sugarz3ro",
    "youtube": "sugarz3ro",
-   "gearManual": "2026-12-15"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "apex-phony",
@@ -5497,7 +5497,7 @@ window.EOSHI.live = {
    "changes": [],
    "twitch": "iq200yukaf",
    "youtube": "channel/UCdaGu5igJrhTBgi7rKSTLzA",
-   "gearManual": "2026-12-15"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "apex-mike",
@@ -10253,10 +10253,19 @@ window.EOSHI.live = {
      "team": "Fudoh"
     }
    ],
-   "devices": [],
+   "devices": [
+    {
+     "checkedAt": "2026-09-07",
+     "sourceUrl": "https://johotaxi.com/sf6-evo2025-player-device/",
+     "sourceLabel": "JohoTaxi",
+     "type": "アケコン",
+     "product": "Victrix Pro FS-12"
+    }
+   ],
    "settings": [],
    "changes": [],
-   "historyFull": true
+   "historyFull": true,
+   "gearManual": "2027-01-01"
   },
   {
    "id": "sf6-menard",
@@ -12082,7 +12091,7 @@ window.EOSHI.live = {
    ],
    "changes": [],
    "youtube": "@Pkmfps",
-   "gearManual": "2026-12-15"
+   "gearManual": "2027-01-01"
   },
   {
    "id": "valorant-hals",
