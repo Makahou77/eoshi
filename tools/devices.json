@@ -14,7 +14,10 @@
         },
         {
           "type": "マウスパッド",
-          "product": "SONY INZONE Mat-F"
+          "product": "SONY INZONE Mat-F",
+          "sourceUrl": "https://gamingcat.jp/players/aace/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-21"
         },
         {
           "type": "キーボード",
@@ -26,7 +29,10 @@
         },
         {
           "type": "ヘッドセット",
-          "product": "HyperX Cloud III"
+          "product": "SONY INZONE H9 II",
+          "sourceUrl": "https://gamingcat.jp/players/aace/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-21"
         }
       ],
       "settings": [
@@ -59,7 +65,8 @@
           "value": "6"
         }
       ],
-      "verifiedAt": "2026-12-15"
+      "verifiedAt": "2027-01-01",
+      "note": "マウスパッド・ヘッドセットは GAMING CAT（2026-11-21 更新。後継機に差し替えて載せることがあるサイト）、他は Better Buy（2026-06-25）。GAMING CAT はマウス LAMZU Maya X・キーボード Wooting 60HE+ だが、マウスは使用時期の記載がなく、キーボードは 2024〜2025年の大会での使用とあるため差し替えていない"
     },
     "valorant-akame": {
       "source": {
@@ -70,19 +77,35 @@
       "devices": [
         {
           "type": "マウス",
-          "product": "Lamzu Maya X Purple"
+          "product": "LAMZU Maya X Light Pink",
+          "sourceUrl": "https://gamingcat.jp/players/akame/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-09-25"
         },
         {
           "type": "マウスパッド",
-          "product": "ARTISAN 99式 抹茶"
+          "product": "ARTISAN NINJA FX 99式 抹茶",
+          "sourceUrl": "https://gamingcat.jp/players/akame/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-09-25"
         },
         {
           "type": "キーボード",
-          "product": "Geon Venom 60 HE"
+          "product": "Wooting 60HE+",
+          "sourceUrl": "https://gamingcat.jp/players/akame/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-09-25"
         },
         {
           "type": "モニター",
           "product": "BenQ ZOWIE XL2566K"
+        },
+        {
+          "type": "ヘッドセット",
+          "product": "SHURE SE846（第2世代）",
+          "sourceUrl": "https://gamingcat.jp/players/akame/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-09-25"
         }
       ],
       "settings": [
@@ -111,7 +134,8 @@
           "value": "0.7"
         }
       ],
-      "verifiedAt": "2026-12-15"
+      "verifiedAt": "2027-01-01",
+      "note": "マウス・キーボード・マウスパッド・ヘッドセットは GAMING CAT（2026-09-25 更新。後継機に差し替えて載せることがあるサイト。マウスは VCT 2026 Pacific Stage 2 で使用と記載、キーボードは使用時期の記載なし）、モニターと感度は Better Buy（2026-06-22）"
     },
     "valorant-clz": {
       "source": {
@@ -182,7 +206,7 @@
           "value": "6"
         }
       ],
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2027-01-01",
       "note": "デバイスは GAMING CAT（2026-11-01 更新。後継機に差し替えて載せることがあるサイト。マウスは VCJ 2026 Season Finals で使用と記載）、感度は Better Buy（2026-06-25）"
     },
     "valorant-meiy": {
@@ -205,7 +229,10 @@
         },
         {
           "type": "キーボード",
-          "product": "Wooting 60HE"
+          "product": "Pulsar PCMK 3HE 60",
+          "sourceUrl": "https://gamingcat.jp/players/meiy/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-09-25"
         },
         {
           "type": "モニター",
@@ -213,7 +240,10 @@
         },
         {
           "type": "ヘッドセット",
-          "product": "Logicool G PRO X"
+          "product": "SONY INZONE Buds（WF-G700N）",
+          "sourceUrl": "https://gamingcat.jp/players/meiy/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-09-25"
         },
         {
           "type": "マイク",
@@ -234,10 +264,6 @@
           "value": "4000Hz"
         },
         {
-          "field": "ゲーム内感度",
-          "value": "0.35"
-        },
-        {
           "field": "ズーム感度",
           "value": "0.9"
         },
@@ -246,8 +272,8 @@
           "value": "0.9"
         }
       ],
-      "verifiedAt": "2026-12-26",
-      "note": "マウスパッドは 2026-12-24 の本人の配信でユーザーが確認（1st の青。2nd Edition ではない）。Better Buy の記事（2026-06-24）では AbyssGaming 炎珀。他は Better Buy"
+      "verifiedAt": "2027-01-01",
+      "note": "マウスパッドは 2026-12-24 の本人の配信でユーザーが確認（1st の青。2nd Edition ではない）。キーボード・ヘッドセットは GAMING CAT（2026-09-25 更新。後継機に差し替えて載せることがあるサイト。キーボードは VCT 2026 Pacific Stage 2 で使用と記載）。他は Better Buy（2026-06-24）。Better Buy のゲーム内感度 0.35 は DPI 800・eDPI 140 と計算が合わないため外した"
     },
     "valorant-sugarz3ro": {
       "source": {
@@ -258,23 +284,38 @@
       "devices": [
         {
           "type": "マウス",
-          "product": "Razer Viper V4 Pro"
+          "product": "Razer Viper V4 Pro",
+          "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-21"
         },
         {
           "type": "マウスパッド",
-          "product": "ARTISAN 99式 MID"
+          "product": "Pulsar eS Saturn Pro Soft",
+          "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-21"
         },
         {
           "type": "キーボード",
-          "product": "Wooting 60HE v2"
+          "product": "Wooting 60HE v2",
+          "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-21"
         },
         {
           "type": "モニター",
-          "product": "BenQ ZOWIE XL2566K"
+          "product": "BenQ ZOWIE XL2566X+",
+          "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-21"
         },
         {
           "type": "ヘッドセット",
-          "product": "Logicool G PRO X G-PHS-003"
+          "product": "SHURE SE846（第2世代）",
+          "sourceUrl": "https://gamingcat.jp/players/sugarz3ro/",
+          "sourceLabel": "GAMING CAT",
+          "checkedAt": "2026-11-21"
         },
         {
           "type": "マイク",
@@ -307,7 +348,8 @@
           "value": "0.8"
         }
       ],
-      "verifiedAt": "2026-12-15"
+      "verifiedAt": "2027-01-01",
+      "note": "デバイスは GAMING CAT（2026-11-21 更新。後継機に差し替えて載せることがあるサイト。マウスパッドは VCT 2026 Pacific Stage 2 で使用と記載、モニター・ヘッドセットは使用時期の記載なし）、マイクと感度は Better Buy（2026-06-29）"
     },
     "apex-phony": {
       "source": {
@@ -734,7 +776,7 @@
           "value": "1"
         }
       ],
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2027-01-01",
       "note": "デバイスは GAMING CAT（2026-11-01 更新。後継機に差し替えて載せることがあるサイト）、感度は Better Buy（2026-06-22）"
     },
     "valorant-syouta": {
@@ -809,7 +851,7 @@
           "value": "1"
         }
       ],
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2027-01-01",
       "note": "デバイスは GAMING CAT（2026-08-07 更新。後継機に差し替えて載せることがあるサイト）、感度は Better Buy（2026-06-29）"
     },
     "valorant-yatsuka": {
@@ -881,7 +923,7 @@
           "value": "1"
         }
       ],
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2027-01-01",
       "note": "デバイスは GAMING CAT（2026-10-01 更新。後継機に差し替えて載せることがあるサイト）、感度は Better Buy（2026-06-24）"
     },
     "apex-satuki": {
@@ -1031,7 +1073,7 @@
       ],
       "settings": [],
       "note": "デバイスは GAMING CAT（2026-10-01 更新。後継機に差し替えて載せることがあるサイト）、感度は Liquipedia",
-      "verifiedAt": "2026-12-15"
+      "verifiedAt": "2027-01-01"
     },
     "apex-mike": {
       "source": {
@@ -5181,7 +5223,7 @@
       "settings": [],
       "note": "デバイスは GAMING CAT（2026-12-09 更新。後継機に差し替えて載せることがあるサイト）",
       "siteTeam": "REJECT",
-      "verifiedAt": "2026-12-15"
+      "verifiedAt": "2027-01-01"
     },
     "valorant-mrtenzouez": {
       "source": {
@@ -5776,6 +5818,22 @@
       ],
       "note": "ユーザーが B-GAMERS で確認して伝えた値（2026-12-16）。記事に更新日の記載なし。B-GAMERS は掲示板への投稿をもとに反映する形のサイト（AI の読み取りを拒否しているので読みに行かない）",
       "verifiedAt": "2026-12-16"
+    },
+    "sf6-yamaguchi": {
+      "source": {
+        "url": "https://johotaxi.com/sf6-evo2025-player-device/",
+        "label": "JohoTaxi",
+        "checkedAt": "2026-09-07"
+      },
+      "devices": [
+        {
+          "type": "アケコン",
+          "product": "Victrix Pro FS-12"
+        }
+      ],
+      "settings": [],
+      "note": "EVO 2025（2025年8月）で使用したものとして JohoTaxi に記載（記事の更新は 2026-09-07）。今も同じかは未確認",
+      "verifiedAt": "2027-01-01"
     }
   }
 }
